@@ -1,0 +1,1834 @@
+[
+ {
+  "files": null,
+  "source": "datacite record",
+  "formats": [
+   "SQLite, CSV"
+  ],
+  "sizes": [],
+  "description": "This dataset supports a large-scale Mining Software Repositories study characterising how Domain-Driven Design (DDD) is adopted and implemented in open-source software on GitHub. Candidate repositories were discovered through DDD-related GitHub topics and README keyword matching, filtered by structural inclusion criteria (non-fork, minimum commit history, non-zero lines of code, general-purpose language), and semantically validated with an agentic GPT-4o pipeline executed three times per repository with majority-vote consolidation, validated against a manually labelled sample of 50 repositories (Cohen's kappa 0.77). The dataset contains a SQLite database with repository metadata for the full candidate pool of 11,742 repositories, the identifiers of the 2,502 repositories verified as DDD, the per-run LLM verdicts and architectural style labels, GitHub topics, lines-of-code statistics, and sanitised commit, issue, and pull request activity records (timestamps and counts only), plus a CSV listing the verified repositories. Third-party source code content and personal identifiers are excluded for licensing and privacy reasons; the full corpus can be regenerated with the mining tools in the linked replication package. A README file documents every table and column.",
+  "related": [
+   [
+    "IsSupplementTo",
+    "10.48550/arxiv.2607.06471"
+   ]
+  ],
+  "url": "https://data.4tu.nl/datasets/c4371d7c-6023-4460-b8ba-0c482654b082/1",
+  "creators": [
+   "Ozan Özkan",
+   "Önder Babur",
+   "Mark van den Brand"
+  ],
+  "rights": [
+   "cc-by-4.0"
+  ],
+  "doi": "10.4121/c4371d7c-6023-4460-b8ba-0c482654b082.v1",
+  "title": "Data for the article: \"Domain-Driven Design in Practice: A Large-Scale Empirical Characterisation of the Open-Source Ecosystem\"",
+  "publisher": "4TU.ResearchData",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": null,
+  "source": "datacite record",
+  "formats": [],
+  "sizes": [],
+  "description": "This folder contains the full set of code and data for the CompuCrawl database. The database contains the archived websites of publicly traded North American firms listed in the Compustat database between 1996 and 2020\\u2014representing 11,277 firms with 86,303 firm/year observations and 1,617,675 webpages in the final cleaned and selected set. The files are ordered by moment of use in the work flow. For example, the first file in the list is the input file for code files 01 and 02, which create and update the two tracking files \\\"scrapedURLs.csv\\\" and \\\"URLs_1_deeper.csv\\\" and which write HTML files to its folder. \\\"HTML.zip\\\" is the resultant folder, converted to .zip for ease of sharing. Code file 03 then reads this .zip file and is therefore below it in the ordering. The full set of files, in order of use, is as follows: Compustat_2021.xlsx : The input file containing the URLs to be scraped and their date range. 01 Collect frontpages.py : Python script scraping the front pages of the list of URLs and generating a list of URLs one page deeper in the domains. URLs_1_deeper.csv : List of URLs one page deeper on the main domains. 02 Collect further pages.py : Python script scraping the list of URLs one page deeper in the domains. scrapedURLs.csv : Tracking file containing all URLs that were accessed and their scraping status. HTML.zip : Archived version of the set of individual HTML files. 03 Convert HTML to plaintext.py : Python script converting the individual HTML pages to plaintext. TXT_uncleaned.zip : Archived version of the converted yet uncleaned plaintext files. input_categorization_allpages.csv : Input file for classification of pages using GPT according to their HTML title and URL. 04 GPT application.py : Python script using OpenAI\\u2019s API to classify selected pages according to their HTML title and URL. categorization_applied.csv : Output file containing classification of selected pages. exclusion_list.xlsx : File containing three sheets: 'gvkeys' containing the GVKEYs of duplicate observations (that need to be excluded), 'pages' containing page IDs for pages that should be removed, and 'sentences' containing (sub-)sentences to be removed. 05 Clean and select.py : Python script applying data selection and cleaning (including selection based on page category), with setting and decisions described at the top of the script. This script also combined individual pages into one combined observation per GVKEY/year. metadata.csv : Metadata containing information on all processed HTML pages, including those not selected. TXT_cleaned.zip : Archived version of the selected and cleaned plaintext page files. This file serves as input for the word embeddings application. TXT_combined.zip : Archived version of the combined plaintext files at the GVKEY/year level. This file serves as input for the data description using topic modeling. 06 Topic model.R : R script that loads up the combined text data from the folder stored in \\\"TXT_combined.zip\\\", applies further cleaning, and estimates a 125-topic model. TM_125.RData: RData file containing the results of the 125-topic model. loadings125.csv : CSV file containing the loadings for all 125 topics for all GVKEY/year observations that were included in the topic model. 125_topprob.xlsx : Overview of top-loading terms for the 125 topic model. 07 Word2Vec train and align.py : Python script that loads the plaintext files in the \\\"TXT_cleaned.zip\\\" archive to train a series of Word2Vec models and subsequently align them in order to compare word embeddings across time periods. Word2Vec_models.zip : Archived version of the saved Word2Vec models, both unaligned and aligned. 08 Word2Vec work with aligned models.py : Python script which loads the trained Word2Vec models to trace the development of the embeddings for the terms \\u201csustainability\\u201d and \\u201cprofitability\\u201d over time. 99 Scrape further levels down.py : Python script that can be used to generate a list of unscraped URLs from the pages that themselves were one level deeper than the front page. URLs_2_deeper.csv : CSV file containing unscraped URLs from the pages that themselves were one level deeper than the front page. For those only interested in downloading the final database of texts, the files \\\"HTML.zip\\\", \\\"TXT_uncleaned.zip\\\", \\\"TXT_cleaned.zip\\\", and \\\"TXT_combined.zip\\\" contain the full set of HTML pages, the processed but uncleaned texts, the selected and cleaned texts, and combined and cleaned texts at the GVKEY/year level, respectively. The following webpage contains answers to frequently asked questions: https://haans-mertens.github.io/faq/. More information on the database and the underlying project can be found here: https://haans-mertens.github.io/ and the following article: \\u201c The Internet Never Forgets: A Four-Step Scraping Tutorial, Codebase, and Database for Longitudinal Organizational Website Data \\u201d, by Richard F.J. Haans and Marc J. Mertens in Organizational Research Methods . The full paper can be accessed here . Online resource. https://doi.org/10.25397/eur.17136383",
+  "related": [],
+  "url": "https://dataverse.nl/citation?persistentId=doi:10.34894/OBVAOY",
+  "creators": [
+   "Haans, Richard"
+  ],
+  "rights": [
+   null,
+   "cc-by-4.0"
+  ],
+  "doi": "10.34894/obvaoy",
+  "title": "CompuCrawl: Full database and code",
+  "publisher": "DataverseNL",
+  "year": "2025",
+  "type": "dataset"
+ },
+ {
+  "files": null,
+  "source": "datacite record",
+  "formats": [],
+  "sizes": [
+   "389540 bytes"
+  ],
+  "description": "This dataset documents the surface water sources, including sales and transfers from other utilities or entities, of California community water systems. The data covers 849 community water systems as well as 3 non-transient non-community water systems and 6 non-public water systems that provide wholesale water to one or more community water systems and their surface water sources. Surface water sources include springs (regardless of the water type classification of those springs by the California State Water Resources Control Board, i.e., groundwater or surface water), streams, rivers, canals, and lakes in addition to entities that are not public water systems or wholesale drinking water providers but do sell water to community water systems such as local governments and independent special districts. # Surface water sources, sales, and transfers for California community water systems Dataset DOI: [10.5061/dryad.z08kprrw2](https://doi.org/10.5061/dryad.z08kprrw2) ## Description of the data and file structure This dataset documents the surface water sources, including sales and transfers from other utilities or entities, of California community water systems. The data covers 849 community water systems as well as 3 non-transient non-community water systems and 6 non-public water systems that provide wholesale water to one or more community water systems and their surface water sources. Surface water sources include springs (regardless of the water type classification of those springs by the California State Water Resources Control Board, i.e., groundwater or surface water), streams, rivers, canals and lakes in addition to entities that are not public water systems or wholesale drinking water providers but do sell water to community water systems such as local governments and independent special districts. ### Files and variables #### File: Data_dictionary_V3.csv **Description:** Data dictionary #### File: Supplemental_data_methods_V3.pdf **Description:** Data methodology description #### File: Final_dryad_data_V3.csv **Description:** Data csv **Number of variables:** 26 **Number of rows (not counting column headers):** 1096 **Missing data codes:** NA (see data dictionary for specific usage by variable) **Variables** (See data dictionary and data methodology description for more information) * system_name: Name of water system * pwsid: Unique identifier for included water systems * county: Principal county served * provider_type: Whether water system provides retail or wholesale water or both * is_wholesaler: Whether water system provides wholesale water * state_classification: California state classification for water system type * pop_served: Retail population served * gw_access: Whether a system has direct groundwater access (not counting consecutive connections) * gw_compliant_w_dw_standards: Whether a system with direct groundwater access has one or more wells in compliance with regulatory standards * num_sw_sources: Number of surface water sources for this system * source_name: Name of water source * source_id: Unique identified for sources * source_type: Water type of source * num_systems_served: Number of water systems served by this water system including itself * connection_id: Unique identifier for system-source connection * purchased: Whether source is secured from another water system or other supplier (e.g. county, irrigation district, USBR, DWR) via sale or contract * x2020_ccr_percent: Percent of water systems supply this source represented according to 2020 CCR * x2021_percent: Percent of water systems supply this source represented according to 2021 CCR * x2020_uwmp_percent: Percent of water systems supply this source represented according to 2020 UWMP * x2022_percent: Percent of water systems supply this source represented according to 2022 CCR * x2023_percent: Percent of water systems supply this source represented according to 2023 CCR * average_source_usage: Average of 2020-2023 usage columns, for systems without data imputed assuming equal usage of all surface water sources plus 1 source if system has groundwater access * average_source_method: Whether average_source_usage value is calculated based on data or imputed * swp_text: Whether source is associated with the State Water Project (SWP) * cvp_text: Whether source is associated with the Central Valley Project (CVP) * colorado_text: Whether source is associated with the Colorado River. ## Code/software ChatGPT4.0 mini, R version 4.5.2, R Studio version 2025.09.0+387, Microsoft Excel version 16.101 ## Methods for processing data The base dataset was compiled by triangulating between two primary sources: 1) water sources extracted from Consumer Confidence Reports and Urban Water Management Plans using ChatGPT4.0 mini; and 2) the 2025 SAFER clearinghouse dataset. Additional variables were then summarized from other sources by water system ID and joined to the base dataset. See included supplemental methods for further details. ## Access information Other publicly accessible locations of the data: * [https://github.com/benjilrm/ca-surface-water-sources](https://github.com/benjilrm/ca-surface-water-sources) Data was derived from the following sources: * *CA SDWIS (Safe Drinking Water Information System): State Water Resources Control Board Drinking Water Watch dashboard ([https://sdwis.waterboards.ca.gov/PDWW/](https://sdwis.waterboards.ca.gov/PDWW/)). Query for all active public water systems. Retrieved November 18, 2025.* * *Consumer Confidence Reports (CCRs): Annual Consumer Confidence Reports retrieved from California’s Public Drinking Water Watch dashboard ([https://sdwis.waterboards.ca.gov/PDWW/](https://sdwis.waterboards.ca.gov/PDWW/)). All available 2022 and 2023 reports for the initial system list were webscraped in September 2024. Then in February 2025 reports for 2020 and 2021 were collected manually where available for systems without either a 2022 or 2023 report available.* * *EPA SDWIS (Safe Drinking Wate",
+  "related": [
+   [
+    "IsDerivedFrom",
+    "https://github.com/benjilrm/ca-surface-water-sources"
+   ]
+  ],
+  "url": "https://datadryad.org/dataset/doi:10.5061/dryad.z08kprrw2",
+  "creators": [
+   "Dobbin, Kristin",
+   "Zamora-Olivares, Alondra",
+   "Cohen, Margot",
+   "Reade-Malagueño, Benji",
+   "Rempel, Jenny",
+   "Gomez-Cervantes, Aneesa"
+  ],
+  "rights": [
+   "cc0-1.0"
+  ],
+  "doi": "10.5061/dryad.z08kprrw2",
+  "title": "Surface water sources, sales, and transfers for California community water systems",
+  "publisher": "Dryad",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": null,
+  "source": "datacite record",
+  "formats": [],
+  "sizes": [],
+  "description": "This study examined how U.S. political leaders publicly framed disability during calendar year 2025, using a systematic discourse analysis of public statements and federal legislation. It also examined how this discourse was reflected in federal education policy, including statements by the Secretary of Education and education-related bills. The study analyzed 121 public statements about people with disabilities made by White House and Cabinet officials, and 32 federal bills introduced in 2025 that could affect the rights, services, or educational opportunities of individuals with disabilities. Statements were identified through a two-stage process that combined a custom Python-based web-scraping tool, which extracted verbatim, attributed quotations from news articles, press releases, interview transcripts, official speeches, and social media posts using the OpenAI GPT-4 API, with manual verification searches conducted in ChatGPT Plus and Perplexity AI Pro. Federal bills were identified through Congress.gov. All statements were reviewed by the authors to confirm accuracy, attribution, and date. Each statement and bill was independently scored by two human coders and by GPT-4 using an author-developed four-point rubric grounded in the social and human rights models of disability, ranging from 1 (dehumanizing) to 4 (affirming). The data contain one record per statement, including the speaker's name and title, date, verbatim quotation, source, context, an analysis of the framing, a score from 1 (dehumanizing) to 4 (affirming), and the rationale for the score. The bills data are available on the project website and are not included in this deposit. The study was approved by the university Institutional Review Board (March 2025) and was preregistered on the Open Science Framework ( https://osf.io/hbfe5/ ).",
+  "related": [],
+  "url": "https://www.icpsr.umich.edu/sites/aera/view/studies/307656",
+  "creators": [
+   "Michael McCarthy",
+   "Christina Cipriano"
+  ],
+  "rights": [],
+  "doi": "10.3886/icpsr307656",
+  "title": "A systematic discourse analysis of how U.S. political leaders frame disability: Implications for students with disabilities",
+  "publisher": "ICPSR - Interuniversity Consortium for Political and Social Research",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": null,
+  "source": "datacite record",
+  "formats": [],
+  "sizes": [],
+  "description": "\"The dataset contains Directors reports of Nifty 50 Companies extracted from Annual Reports. The reports were extracted for period of 5 years from 2020 to 2024. The dataset is useful for sentiment analysis and has a financial value. Four different natural language models namely, FinBERT, RoBERTa, Gemini, and ChatGPT are used to identify the sentiments of the directors' report. Results are obtained and the statistically significant tests namely ANOVA and paired T-Test are performed. The dataset can be used for wide variety of applications including sentiment analysis, language translation, Annotations, Building of financial dictionary in Indian context. The data is cleaned and preprocessed and sentiment analysis is performed.\"",
+  "related": [],
+  "url": "https://ieee-dataport.org/documents/financial-annual-reports-insights",
+  "creators": [
+   "Prakash K. Aithal",
+   "Navya Sinha"
+  ],
+  "rights": [
+   "cc-by-4.0"
+  ],
+  "doi": "10.21227/hpt6-8r75",
+  "title": "\"Financial Annual Reports Insights\"",
+  "publisher": "IEEE DataPort",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": null,
+  "source": "datacite record",
+  "formats": [],
+  "sizes": [],
+  "description": "This dataset comprises 216,132 annotated travel reviews associated with 48 tourist attractions across six geographic areas of the Kansai region of Japan: Kyoto, Osaka, Kobe, Nara, Mie, and Shiga. The reviews cover the period from 2020 to 2024 and were collected from Google Maps and Tripadvisor for educational and academic research purposes. The dataset was constructed through a systematic workflow involving data collection, English-language standardization, data cleaning, record consolidation, duplicate removal, human sentiment annotation, and taxonomy-based topic annotation. A total of 24 human annotators worked in pairs to independently assign sentiment labels and resolve disagreements through consensus. Each review was additionally classified into one of twelve predefined tourism-related topic categories using GPT-5 mini through the OpenAI Batch API. The dataset is provided as a CSV file containing ten attributes: star rating, review text, review year, attraction name, geographic area, assigned topic, human sentiment, machine-predicted sentiment, sentiment score, and confidence score. The human sentiment annotations comprise 150,481 positive, 39,356 neutral, and 26,295 negative reviews after normalization of label formatting. Data validation identified no missing values across the ten attributes and no duplicate records under the five-field matching criterion based on rating, review text, year, attraction, and geographic area. The dataset supports research in natural language processing, sentiment analysis, topic classification, tourism informatics, and computational social science. Its geographic and temporal coverage enables comparative analyses of visitor experiences across attractions, regions, and years. To reduce privacy risks, the original review identifiers and reviewer-profile URLs were excluded from the released dataset. Removal of these fields does not guarantee complete anonymization of free-text content. Reuse of third-party review texts remains subject to applicable copyright and platform policies.",
+  "related": [
+   [
+    "HasVersion",
+    "10.17632/r642rsgv2n.1"
+   ]
+  ],
+  "url": "https://data.mendeley.com/datasets/r642rsgv2n",
+  "creators": [
+   "Dinh, Tai"
+  ],
+  "rights": [
+   null,
+   "cc-by-4.0"
+  ],
+  "doi": "10.17632/r642rsgv2n",
+  "title": "Kansai Annotated Travel Reviews (2020–2024)",
+  "publisher": "Mendeley Data",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": null,
+  "source": "datacite record",
+  "formats": [
+   "text/csv",
+   "text/plain",
+   "image/jpeg"
+  ],
+  "sizes": [
+   "3 files",
+   "1 MB"
+  ],
+  "description": "This metadata-only corpus contains 245,827 annotated speech blocks extracted from over 13,000 anonymized Latter-day Saint (LDS) worship services across the United States from 2024. Captured via the YouTube API and processed through a validated LLM pipeline (Gemini 2.5 Pro), the dataset categorizes liturgical genres—including talks, testimonies, and prayers—alongside attributed speaker demographics (gender and age). Each record is enriched with county-level (FIPS) metadata, joining religious participation rates with socioeconomic indicators and 2024 presidential election results. By removing raw transcript text and anonymizing congregational IDs, this dataset provides a privacy-preserving resource for the large-scale quantitative study of \"lived religion,\" institutional correlation, and the impact of local political geography on religious discourse. Metadata for 245,827 speech blocks from 13k+ anonymized LDS services in 2024. Categorized by genre and demographics. Enriched with FIPS socioeconomic and 2024 election data to study lived religion and institutional correlation. No transcript text.",
+  "related": [],
+  "url": "https://purr.purdue.edu/publications/5067/1",
+  "creators": [
+   "Stewart, Spencer"
+  ],
+  "rights": [
+   "cc0-1.0"
+  ],
+  "doi": "10.4231/raqa-3x85",
+  "title": "Contemporary LDS Worship Services Metadata Corpus (2024)",
+  "publisher": "Purdue University Research Repository",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "classification_openalex_2026aug.zip",
+    1630104413
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-zero",
+  "access": "open",
+  "description": "This dataset contains an algorithmic classification of research publications based on data from OpenAlex. The classification is based on the OpenAlex snapshot of August 31, 2026. To build the classification, we used the so-called extended direct citation approach in combination with the Leiden algorithm . The source code of our software is available here . The classification covers the 95 million journal articles and reviews, proceedings papers, preprints, and book chapters in OpenAlex that were published between 2000 and 2025 and that are connected to each other by citation links. Based on 2731 million citation links, we built a three-level hierarchical classification. Each publication was assigned to a cluster at each of the three levels of the classification. Clusters consist of publications that are relatively strongly connected by citation links and that can therefore be expected to be topically related. At each level of the classification, a publication was assigned to only one cluster, which means clusters do not overlap. The classification consists of 4521 micro clusters at the lowest (most granular) level, 917 meso clusters at the middle level, and 20 macro clusters at the highest (least granular) level. We also algorithmically linked each cluster in the classification to one or more of the following five broad main fields: biomedical and health sciences, life and earth sciences, mathematics and computer science, physical sciences and engineering, and social sciences and humanities. We used the Updated GPT 3.5 Turbo large language model , developed by OpenAI, to label the 4521 micro clusters at the lowest level in the classification. The source code of our software can be found here . See this blog post for more information about the classification. The classification, including the labels of the micro clusters, is available in the following tab-delimited files. clustering.tsv work_id doi macro_cluster_id meso_cluster_id micro_cluster_id main_field.tsv main_field_id main_field macro_cluster.tsv macro_cluster_id macro_cluster n_works macro_cluster_main_field.tsv macro_cluster_id main_field_seq main_field_id weight is_primary_main_field meso_cluster.tsv meso_cluster_id meso_cluster parent_macro_cluster_id n_works meso_cluster_main_field.tsv meso_cluster_id main_field_seq main_field_id weight is_primary_main_field meso_cluster_source.tsv meso_cluster_id source_seq source_id n_works micro_cluster.tsv micro_cluster_id micro_cluster short_label long_label keywords summary wikipedia_url parent_macro_cluster_id parent_meso_cluster_id n_works micro_cluster_main_field.tsv micro_cluster_id main_field_seq main_field_id weight is_primary_main_field micro_cluster_keyword.tsv micro_cluster_id keyword_seq keyword micro_cluster_source.tsv micro_cluster_id source_seq source_id n_works",
+  "pubdate": "2026-11-04",
+  "related": [],
+  "creators": [
+   "Van Eck, Nees Jan"
+  ],
+  "record_doi": "10.5281/zenodo.23890489",
+  "doi": "10.5281/zenodo.10560275",
+  "title": "Classification of research publications based on data from OpenAlex",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "make_concordances_run_LLM_lapp.html",
+    875362
+   ],
+   [
+    "Korpus_same_kven.xlsx",
+    11950
+   ],
+   [
+    "Analyze_data_from_luminons.html",
+    482804
+   ],
+   [
+    "all_etnonyms_after_llm_luminon_omkodet.xlsx",
+    253334
+   ],
+   [
+    "Readme.md",
+    1578
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "Dataset underpinning the article “Fornorsking og fjernlesing. Annengjøring av samisk og kvensk kultur og identitet i norsk prosa og drama (1850–1950)”. Contains: – Korpus_same_kven.xlsx (list of 40 works, metadata, NB links) – all_etnonyms_after_llm_luminon_omkodet.xlsx (concordances and GPT-4 results recodet in this version) – Analyze_data_from_luminons.html (semantic groupings, chi-square analysis) – make_concordances_run_LLM_lapp.html (example of concordance extraction and LLM run) – README.md (metadata and citation) Built using the NB DH-Lab API and analyzed with OpenAI GPT-4 for classification into four categories: annengjøring , innlemming , nøytral , and uklart . The dataset documents corpus, concordances, and quantitative results supporting the published study.",
+  "pubdate": "2026-10-25",
+  "related": [],
+  "creators": [
+   "Reed, Beatrice Marlen Unn Gustafsson",
+   "Johnsen, Lars Gunnarsønn Bagøien"
+  ],
+  "record_doi": "10.5281/zenodo.23648776",
+  "doi": "10.5281/zenodo.17380168",
+  "title": "Fornorsking og fjernlesing",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": null,
+  "source": "datacite record",
+  "api_error": "TimeoutError('The read operation timed out')",
+  "formats": [],
+  "sizes": [],
+  "description": "This repository provides a comprehensive resource for bibliometric and topic modeling analyses of Robotic Process Automation (RPA) research. It includes the raw and processed data, as well as the analytical scripts used to extract and validate the 100 latent research topics. 1. Bibliometric and Topic Modeling Data The dataset consists of primary Excel/CSV files alongside text files for preprocessing. data.xlsx: Includes multiple sheets containing Scopus bibliographic data, topic distributions, and derived metrics, enabling detailed exploration of thematic structures and trends. Data from Scopus: Contains bibliographic metadata exported from Scopus, designed for use in Latent Dirichlet Allocation (LDA) analyses. Key fields include authors, abstracts, publication years, and other relevant publication information. Each paper is annotated with manually or algorithmically assigned categories and topics. Figures 8A and 9A: Provides a detailed table of all identified topics, including associated terms, total paper counts, and citation counts per topic. Calculation of Combined Score: Topics are ranked according to a calculated combined score, which reflects their relative importance or influence within the dataset (aggregating research interest and impact). RPA_LDA_RESULTS_(k=100).xlsx: Contains the results of the LDA analysis with 100 topics, organized into two sheets: top_100_terms_in_each_topic: Lists the top 100 most representative terms for each topic, facilitating interpretation of thematic content. probabilities_with_each_topic: Provides the topic probabilities for all 3,275 documents across the 100 topics, enabling exploration of topic distributions at the document level. Human Validation & Stratification Data (New): topic_stratified_20%_origin.xlsx (and its CSV equivalent filtered_abstracts_lda_sample20.csv): Contains a 20% stratified sample of the original abstracts. This dataset ensures proportional representation across all LDA topics to create a balanced dataset for human and LLM validation. finalTableLDA+HumanLabels.csv: A ground-truth validation dataset containing the sampled abstracts mapped against their algorithmically assigned LDA topics and manually annotated human labels. Preprocessing Files: Elimination terms (extended stopwords) for the LDA analysis are provided in stopwords.txt, and general words are listed in general_words.txt. 2. Analytical Scripts and Validation Datasets The analytical code is separated into dedicated repositories and scripts, each containing detailed execution structures for reproducibility. LDA Analysis R Scripts: This repository (Supplementary files R.zip) contains the R scripts used for the end-to-end Latent Dirichlet Allocation (LDA) topic modeling pipeline. It includes the code for the systematic data preprocessing, statistical determination of the optimal number of topics, model training (Gibbs sampling), and posterior inference for new documents. Human Validation & Stratification Scripts (New): sample_stratified.py: A Python script used to group the baseline data by LDA topic and extract a reproducible 20% stratified sample (using a fixed random seed), generating the subset used for manual review. cohens_kappa_analysis.py: A Python script designed to process finalTableLDA+HumanLabels.csv and calculate the Cohen's kappa (κ) agreement coefficient. It evaluates the inter-rater reliability between the automated LDA model topic assignments and the human labels, outputting both the score and a cross-tabulation matrix. LLM Validation Scripts: This repository (CohensKappaLLMValidation.zip) contains the scripts and the dataset used to validate the robustness of the identified topics via Large Language Models (LLMs). It includes the zero-shot classification prompts provided to the LLMs (GPT-4o, Mistral Large, and Claude Haiku), the resulting LLM labeling dataset, and the scripts used to calculate the Cohen’s kappa (κ) agreement coefficients between the probabilistic LDA allocations and the LLM assignments.",
+  "related": [
+   [
+    "HasVersion",
+    "10.5281/zenodo.18281209"
+   ],
+   [
+    "HasVersion",
+    "10.5281/zenodo.17478284"
+   ],
+   [
+    "HasVersion",
+    "10.5281/zenodo.17385444"
+   ],
+   [
+    "HasVersion",
+    "10.5281/zenodo.17478267"
+   ],
+   [
+    "HasVersion",
+    "10.5281/zenodo.18800160"
+   ],
+   [
+    "HasVersion",
+    "10.5281/zenodo.19160224"
+   ]
+  ],
+  "url": "https://zenodo.org/doi/10.5281/zenodo.17385443",
+  "creators": [
+   "Průcha, Petr",
+   "Martínez Rojas, Antonio",
+   "Falat, Lukas",
+   "Madzik, Peter"
+  ],
+  "rights": [
+   "cc-by-4.0"
+  ],
+  "doi": "10.5281/zenodo.17385443",
+  "title": "Where Is the Automation Discourse Heading? Exploring Evolution and Trends of RPA Research Through Topic Modeling",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "restricted",
+  "description": "This dataset contains the raw and annotated data supporting the findings of the research paper: \"The direct democracy paradox: Microtargeting and issue ownership in Swiss online political ads .\" Switzerland's system of direct democracy, with its frequent popular referenda, offers a unique context for studying online political advertising. This study presents a large-scale analysis of approximately 40,000 political ads published on Facebook and Instagram in Switzerland between 2021 and 2025 . The research examines demographic microtargeting, partisan strategies in referenda and. federal elections. Data Files The repository includes the following four files: ads.zip : A compressed archive containing the raw text and metadata of the collected advertisements. The data is organized into three sub-folders by language: German (DE), French (FR), and Italian (IT). federal_elections_authors_annotation.csv : A manually curated list of authors who published at least one ad in the 30 days preceding the 2023 Swiss federal elections. Each author is labeled with: Political affiliation. Relevance to the federal election. Entity type (Party, NGO, Newspaper, Committee, Union, or Association). Specific linkage to a political party or individual politician. federal_gpt_answ.json : Results of an automated annotation process using GPT-4o for ads published within the 30-day window of the federal election. It identifies whether an ad is election-relevant and provides up to three thematic keywords describing the ad's topic. referendum_gpt_answ.json : Annotated data for ads published within 30 days of the 42 referenda held during the study period. This file identifies the ad's relevance to a specific referendum and its stance (\"Yes\", \"No\", or \"Neutral\") as determined by GPT-4o. referendums_topic.json : Official dataset containing the title, date, and description for each referendum. refimp_with_results_and_participation.csv : Official dataset detailing the results and voter turnout for each referendum. topic_mapping.json : A classification of referendums into 12 primary categories, clustered using GPT-4o. The data collection was initiated via the Meta Ad Library API using election-related keywords in three national languages. For full transparency, manual label verification on a random sample of 100 ads confirmed a 100% accuracy rate for referendum stance and 96% for federal election topic related keywords. Terms of Use & Attribution If you use this dataset or the associated code for your research or data projects, you are required to cite the following paper: Capozzi, A. (2025). The direct democracy paradox: Microtargeting and issue ownership in Swiss online political ads. arXiv preprint arXiv:2512.14564 . Additionally, please cite this Zenodo repository using the DOI provided on this page.",
+  "pubdate": "2026-02-19",
+  "related": [],
+  "creators": [
+   "Capozzi, Arthur Thomas Edward"
+  ],
+  "record_doi": "10.5281/zenodo.18702491",
+  "doi": "10.5281/zenodo.18256329",
+  "title": "The direct democracy paradox: Microtargeting and issue ownership in Swiss online political ads",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "categorize_units.py",
+    5953
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "This Python script automates the qualitative coding of peer review comments using the OpenAI API. It processes a dataset of semantic units and classifies them based on a dual-coding scheme: CodeA (Aspects): Identifies the specific aspect of the research being discussed (e.g., Design/Method, Analysis, Interpretation). CodeF (Feedback): Classifies the nature of the reviewer's feedback (e.g., Criticism, Suggestion, Praise).",
+  "pubdate": "2026-01-22",
+  "related": [],
+  "creators": [
+   "He, Jiangen"
+  ],
+  "record_doi": "10.5281/zenodo.18331955",
+  "doi": "10.5281/zenodo.18331954",
+  "title": "Code for categorizing semantic units in peer review comments",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "software"
+ },
+ {
+  "files": [
+   [
+    "System-prompt_L-attitude.txt",
+    21496
+   ],
+   [
+    "Keywords_Tiktok-scraper.txt",
+    4828
+   ],
+   [
+    "System-prompt_code-switching.txt",
+    8008
+   ],
+   [
+    "dataset_tiktok-comments-scraper_2025-12-12.xlsx",
+    4718752
+   ],
+   [
+    "dataset_tiktok-comments-scraper_2025-12-12.csv",
+    14311370
+   ],
+   [
+    "dataset_tiktok-scraper-ppr-videos-tiktok_2025-11-08_FR.csv",
+    94428775
+   ],
+   [
+    "dataset_tiktok-scraper-ppr-videos-tiktok_2025-11-08_FR.xlsx",
+    29425939
+   ],
+   [
+    "dataset_tiktok-scraper-ppr-videos-tiktok_2025-11-08_ES.csv",
+    95000819
+   ],
+   [
+    "dataset_tiktok-scraper-ppr-videos-tiktok_2025-11-08_ES.xlsx",
+    29621233
+   ],
+   [
+    "TikTok_Basque-keyword-list_ZENODO.txt",
+    5816
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "This repository contains source datasets and methodological materials supporting the study “Basque-language interaction on TikTok: Convergence, divergence and platform-mediated participation” . The data comprise four initial collections of TikTok videos retrieved through keyword-based searches related to Basque language, culture and territory. Data collection was conducted using the Apify TikTok scraping service and covered two geographical contexts, Spain and France. The collections are provided in CSV and Excel formats, and the corresponding collection dates are indicated in the file names. The repository also includes two source datasets containing comments posted in response to TikTok videos identified during the study as containing Basque-language speech. These files, likewise provided in CSV and Excel formats, contain the comment text and associated structured metadata used to construct the video–comment interaction corpus. Two complementary keyword-list files document the data-collection strategy. Keywords_Tiktok-scraper.txt contains the exact ordered sequence of search terms and hashtags used in the scraper workflow. TikTok_Basque-keyword-list_ZENODO.txt presents the same search vocabulary in a human-readable, categorised format, grouping the terms into thematic fields and pairing standard strings with their hashtag variants. Together, these files preserve both the operational order used for collection and the conceptual organisation of the search strategy. The video datasets include publicly available structured metadata such as video identifiers, publication timestamps, captions and engagement metrics. The comment datasets include comment text, identifiers and associated metadata. These files constitute the source material from which the cleaned and validated analytical corpus described in the article was constructed; they do not represent the final author-adjudicated analytical dataset. In addition, the repository contains the final system prompts used with DeepSeek-V4-Flash for the full-corpus linguistic-attitude and code-switching audits. These prompts document the operational definitions, classification boundaries, evidence requirements, exclusions and structured output specifications applied during the automated annotation stages. The resulting classifications were subsequently subjected to the human-validation and author-adjudication procedures described in the article. The GPT-4o mini prompt used for multimodal thematic and visual-context classification is reproduced in the article and is therefore not included as a separate file in this repository.",
+  "pubdate": "2026-07-21",
+  "related": [],
+  "creators": [
+   "Perez-de-Arriluzea-Madariaga, Amaia"
+  ],
+  "record_doi": "10.5281/zenodo.21470029",
+  "doi": "10.5281/zenodo.18940015",
+  "title": "Basque-language interaction on TikTok: Convergence, divergence and platform-mediated participation_datasets",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "replication_package.zip",
+    215170
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "Replication data and code for the PLOS ONE manuscript \"Auditing the Impact of Social Media's Policy Shift on Anti-Vaccine Discourse: A Large Language Model-Driven Empirical Study.\" This package contains: (1) tweet IDs and derived annotation labels (vaccine stance, anti-vaccine theme, and stance consistency) for 15,788 tweets from November 16–30, 2022; (2) the three GPT-4o classification prompts used for annotation; and (3) a Python script reproducing the logistic regression analyses. No tweet text or user information is included, in compliance with Twitter/X's Terms of Service. Researchers may rehydrate tweet text using the Twitter/X API. The original tweet IDs were drawn from the COVID-19 Twitter dataset by Banda et al. (2021).",
+  "pubdate": "2026-03-14",
+  "related": [],
+  "creators": [
+   "Li, Yufei",
+   "Chen, Tianhao",
+   "Zhao, Yanjie",
+   "Ke, Wei",
+   "Pang, Patrick",
+   "McKay, Dana"
+  ],
+  "record_doi": "10.5281/zenodo.19019934",
+  "doi": "10.5281/zenodo.19019933",
+  "title": "Replication data and code for: Auditing the Impact of Social Media's Policy Shift on Anti-Vaccine Discourse",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "spain_502_FINAL_v5_salcorrected.json",
+    445360
+   ],
+   [
+    "inter_model_reliability.png",
+    285663
+   ],
+   [
+    "ia-empleo-espana-metodologia-v17.pdf",
+    532567
+   ],
+   [
+    "index.html",
+    45361
+   ],
+   [
+    "empleo-ia-standalone.html",
+    2329421
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "AI Exposure of Jobs in Spain — Complete Dataset, Methodology & Interactive Dashboard This deposit contains the complete dataset, methodology, and interactive visualisation tool for assessing the theoretical exposure of 502 Spanish occupations to artificial intelligence. The analysis covers 22.46 million workers (EPA Q4 2025, INE) and assigns each occupation a calibrated exposure score on a 0–10 scale, cross-referenced with salary data, EU AI Act risk classification, and impact typology. The interactive dashboard is available at: https://alvarodenicolas.com/interactive/empleos-ia/index.html Dataset The core dataset ( spain_502_FINAL_v5_salcorrected.json ) contains 502 records corresponding to the complete CNO-11 occupational taxonomy (SEPE expansion). Each record includes 11 fields: Field Type Description cno string 4-digit CNO-11 occupation code nombre string Official occupation name (Spanish) sector string Assigned economic sector (12 categories) empleo integer Estimated employment (EPA Q4 2025, redistributed via Census 2021 weights) salario_medio_eur float Estimated mean gross annual salary (EUR), based on INE EES 2023 + educational premia + FR/PT proxies (128 unique values; MAPE 4.96% vs 16 INE reference groups) vulnerabilidad_ia_score float AI exposure score (0–10), calibrated with 5 Spain-specific structural factors eu_ai_act string EU AI Act risk classification: \"Alto riesgo\" (Annex III), \"Riesgo limitado\", or \"Riesgo mínimo\" tipo_impacto string Impact typology: \"Sustitución\" (29 occupations), \"Híbrido\" (184), or \"Aumentación\" (289) justificacion string 3–4 sentence justification in Spanish explaining the automation vector and human-protective factors census_2021_employed float Census 2021 employment figure used for intra-group weighting employment_method string Employment estimation method identifier Key Findings Indicator Value Note Occupations analysed 502 Complete CNO-11 (SEPE taxonomy) Workers represented 22.46 million EPA Q4 2025 (final data) Weighted mean exposure 4.0 / 10 Calibrated for Spain (5 factors); unweighted mean: 4.3 High-exposure occupations (score ≥7) 122 occupations 4,690,622 jobs (20.9% of total employment) Wage-exposure index 278,200M EUR Employment × Salary × Score/10 — a weighted index, not a prediction of wage losses Score range 1.0 – 9.0 1.0: hairdressers, cleaners, firefighters; 9.0: data-entry clerks Salary range 12,985 – 79,282 EUR/year 128 unique estimated values Inter-model validation (r) 0.715 100 occupations, Gemini 2.5 Pro vs GPT-4o blind Salary validation (MAPE) 4.96% 16 INE EES 2023 groups, post-correction Employment validation (1-digit) ±0.00% EPA Q4 2025 exact (API Tempus table 65134) Methodology Exposure scores were generated by Gemini 2.5 Pro (temperature 0.2, structured rubric prompts) following the methodological lineage of Brynjolfsson et al. (2018) and Eloundou et al. (2023), adapted to the Spanish CNO-11 taxonomy with structural calibration. Five Spain-specific calibration factors are applied: DESI digitalisation index — DESI 2023, 69.8 points (3rd in EU). Note: the European Commission no longer publishes the composite DESI score after 2023. Spain ranks 11th in enterprise digital technology integration; only 8–21% of Spanish firms use AI depending on source (INE TIC 2025 ~21%, Banco de España 2025 ~20%). Sector moderation factor: 0.80 (agriculture) to 0.95 (technology/banking). Services sector weight — 74% of GDP (vs 68% EU average); tourism 12.4% of GDP. Employment protection — 3rd strictest in OECD. Unfair dismissal severance: 33 days/year (max 24 monthly payments). Friction factor: 1–5% by sector. EU AI Act — Regulation (EU) 2024/1689 classifies AI systems by use-case context, not occupations. Annex III high-risk contexts map to 71 occupations (5.13M workers). Moderation factor: 2–8% for high-risk categories. AESIA supervision — Spain is the first EU country with an operational national AI supervisory agency (A Coruña, Real Decreto 729/2023). Fines up to 35M EUR or 7% of global turnover. The combined calibration produces an 11–12% reduction from base LLM scores. Formula: score_adjusted = score_base × factor_DESI × (1 - regulatory_friction) × (1 - labour_friction) Employment data: EPA Q4 2025 microdata (INE, published 27/01/2026), 22,463,286 total employed. EPA publishes employment at 1-digit CNO level only; 4-digit figures are proportional estimates redistributed using Census 2021 structural weights (145 subgroups at 3-digit CNO). 4-digit employment figures are estimates, not observed data. Salary data: Encuesta de Estructura Salarial 2023 (INE, table 28186) at 2-digit CNO level, adjusted with educational premia (INE) and intra-group variance proxies from France (INSEE) and Portugal (INE-PT). Post-correction MAPE: 4.96% against 16 INE reference groups. Self-employed workers (~3.3M) are excluded from the salary survey by design. Validation Stack Employment validation (1-digit) EPA Q4 2025 totals reproduced with ±0.00% deviation (API Tempus, table 65134). Maximum difference: 47 persons over 22.46M. AI score validation (inter-model) 100 stratified occupations blind-rescored by GPT-4o without access to original Gemini scores. Results: Metric Value Interpretation Pearson correlation r = 0.715 Good (inter-rater reliability) Intraclass correlation ICC(2,1) = 0.701 Good — consistent agreement between models Weighted kappa κw = 0.667 Substantial agreement (Landis-Koch convention) Systematic bias (GPT − Gemini) +0.28 points GPT scores slightly higher Mean absolute deviation 1.0 point Excellent on a 0–10 scale Agreement within ±1.0 points 61% Narrow agreement Agreement within ±2.0 points 84% Broad agreement Bland-Altman 95% limits −2.77 to +3.33 No proportional bias confirmed Disagreement pattern: GPT compresses toward the centre, scoring manual/physical occupations higher (+1.07 in the 0–3 band) and knowledge occupations lower (−1.00 in the 7+ band). The 16 large disagreements (>2.0 points) cluster in two interpretable groups: (1) GPT overestim",
+  "pubdate": "2026-03-16",
+  "related": [],
+  "creators": [
+   "de Nicolas, Alvaro",
+   "sureda, miguel"
+  ],
+  "record_doi": "10.5281/zenodo.19076798",
+  "doi": "10.5281/zenodo.19076798",
+  "title": "Vulnerabilidad de Empleos a la Inteligencia Artificial en España: Dataset, Metodología y Dashboard Interactivo (v11a)",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "content_analysis_pilot.xlsx",
+    383297
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "This dataset is part of an ongoing study aimed at identifying the specific types of contributions made by papers published by Metascience Observatories (MOs), retrieved from OpenAlex, to policy documents indexed in Overton that mention those papers. It is part of an article currently being written by Cesar Pereira, Sergio Salles-Filho, and Cassidy Sugimoto, within the project Investigating the relationship between science diplomacy and global DGT: the role of inclusive metascience observatories, coordinated by Prof. Cassidy Sugimoto at the Georgia Institute of Technology, United States. This spreadsheet contains the results of a pilot qualitative content analysis conducted to examine how articles published by MOs were mobilized in policy documents. For this pilot, four observatories were selected: BELSPO (Belgium), CONACYT (Paraguay), NISTEP (Japan), and OCyT (Colombia). The selection sought to ensure diversity among observatories while maintaining a manageable corpus of publications and policy documents for methodological validation. The pilot was carried out in two analytical stages using Gemini 2.5 Pro via API. In the first stage, selected Overton fields - especially highlight doi, highlight text, and highlight context - were analyzed in order to classify the type of contribution made by the cited article to the policy document. In the second stage, the interpretation was deepened by combining the article abstract, the description of the policy document, and the results of the first classification stage, producing an analytical synthesis of the article’s contribution and its thematic alignment with a predefined set of axes. The prompts used in these stages were previously deposited in Zenodo and constitute the methodological basis of this dataset. This spreadsheet corresponds to the structured results produced through the application of those prompts in the pilot stage. The prompts are available at: Pereira, C. A. (2026). Prompt to Gemini 2.5 to match articles with policy documents. Zenodo. https://doi.org/10.5281/zenodo.19255312 . Each row in the spreadsheet represents one analytical instance of a cited article in relation to a specific policy document. Therefore, the unit of analysis is not the article alone, but the pair cited article X citing policy document. For this reason, the same value in the doi_cited column may appear more than once whenever the same scientific article was cited in different policy documents identified by distinct policy_document_id values. The spreadsheet includes bibliographic and institutional identification fields, textual inputs used in the LLM-assisted analysis, the exact prompts applied in each stage, and the structured outputs generated by Gemini 2.5 Pro. The main columns are: mo : abbreviated name of the Metascience Observatory. name : full name of the Metascience Observatory. ror_id : ROR identifier of the observatory. doi_cited : DOI of the scientific article cited in the policy document. article_title : title of the cited scientific article. article_abstract : abstract of the cited scientific article. policy_document_id : unique identifier of the citing policy document in Overton. policy_document_title : title of the citing policy document. llm_document_description : description or summary of the policy document used as analytical input. highlight_text : bibliographic reference or cited text segment extracted from Overton. highlight_context : excerpt of the policy document showing the context in which the article was mentioned. prompt_a : full prompt used in the first analytical stage. contribution_category_(gemini_prompt_a) : classification generated in the first stage regarding the type of contribution of the article to the policy document. prompt_b : full prompt used in the second analytical stage. contribution_assessment_(gemini_prompt_b) : synthetic qualitative assessment generated in the second stage on the substantive contribution of the article to the policy document. adherence_overall_(gemini_prompt_b) : overall indication of whether the contribution was considered adherent to at least one predefined thematic axis. adherence_terms_(gemini_prompt_b) : list of thematic axes identified as relevant in the assessment. adherence_explanation_(gemini_prompt_b) : short explanation justifying the thematic adherence assessment. This dataset was organized to support transparency, traceability, and reproducibility of the pilot procedure, allowing readers to examine how the qualitative analysis was operationalized and how the outputs generated by the language model were structured for subsequent interpretation. This record should be read in conjunction with the Zenodo records containing the prompts, since the spreadsheet stores the empirical results derived from their application.",
+  "pubdate": "2026-03-28",
+  "related": [],
+  "creators": [
+   "Pereira, Cesar Antonio"
+  ],
+  "record_doi": "10.5281/zenodo.19289479",
+  "doi": "10.5281/zenodo.19289478",
+  "title": "Pilot qualitative analysis dataset on the contribution of Metascience Observatory articles to policy documents",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "SYJKim/Ethical-Risk-Pipeline-v1.0.1.zip",
+    3551482
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "mit-license",
+  "access": "open",
+  "description": "Replication materials for: Kim, S., Kim, S. H., & Lee, B. G. (2026). A Reproducible and Human-Validated LLM-Assisted Pipeline for Detecting Ethical Risk Discourse in Early ChatGPT-Related Twitter Data. PeerJ Computer Science. (under review) Includes classification scripts, prompt templates, prompt variants, parameter configurations, tweet IDs, classification labels, topic-to-category mapping results, and environment specifications.",
+  "pubdate": "2026-04-14",
+  "related": [
+   [
+    "isSupplementTo",
+    "https://github.com/SYJKim/Ethical-Risk-Pipeline/tree/v1.0.1"
+   ]
+  ],
+  "creators": [
+   "SYJKim"
+  ],
+  "record_doi": "10.5281/zenodo.19570768",
+  "doi": "10.5281/zenodo.19570768",
+  "title": "SYJKim/Ethical-Risk-Pipeline: v1.0.1",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "software"
+ },
+ {
+  "files": [
+   [
+    "GenAI-Risk-Discourse-main.zip",
+    1793666
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "mit-license",
+  "access": "open",
+  "description": "Replication materials for the manuscript: Kim, S., Kim, S. H., & Lee, B. G. (2026). An LLM-Assisted Approach for Identifying and Analyzing Ethical Risk Discourse on Generative AI in Social Media. Systems (under review). This repository contains the code, prompts, tweet IDs, classification labels, and topic-to-category mapping results that reproduce the results reported in the paper. The framework consists of two stages: (1) LLM-based contextual classification using GPT-4.1, GPT-3.5-turbo, Claude Sonnet 4.6, and Gemini 2.5 Pro, evaluated against a human annotation set and supervised baselines; and (2) BERTopic-based topic structure analysis with a topic-to-category mapping protocol. GitHub repository: https://github.com/SYJKim/GenAI-Risk-Discourse",
+  "pubdate": "2026-05-15",
+  "related": [
+   [
+    "isSupplementTo",
+    "https://github.com/SYJKim/GenAI-Risk-Discourse"
+   ]
+  ],
+  "creators": [
+   "Kim, Soyon",
+   "Kim, Soo Hyung",
+   "Lee, Bong Gyou"
+  ],
+  "record_doi": "10.5281/zenodo.20193064",
+  "doi": "10.5281/zenodo.20193063",
+  "title": "GenAI-Risk-Discourse: Replication package",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "software"
+ },
+ {
+  "files": [
+   [
+    "LFCD dataset.xlsx",
+    893334
+   ],
+   [
+    "LFCD dataset.csv",
+    2463747
+   ],
+   [
+    "LFCD dataset - report.pdf",
+    1980247
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "The LSFD (Lessons from Crises and Disasters) dataset was developed as part of an experimental study on data collection methods conducted within the research project \"Lessons from Crises and Disasters: The Role of Information Flows between Individuals, Communities, and Institutions. Comparative Case Studies between Italy and Poland (16th–19th Century).\" The project is carried out under the Joint Bilateral Agreement between the National Research Council of Italy (CNR) and the Polish Academy of Sciences (PAN). The purpose of the experimental study was to evaluate and refine methods for collecting, coding, and analyzing heterogeneous historical data on crises and disasters. The resulting dataset compiles information from selected case studies. The attached materials include 1) the LFCD Dataset, which contains the records collected and structured during the experimental phase, and 2) methodological report describing the research design, data collection procedures, source selection criteria, data structure, quality assurance processes, and limitations of the dataset. Description : The LSFD (Lessons from Crises and Disasters) dataset integrates heterogeneous historical sources – manuscript, printed, and structured – within a single analytical infrastructure. The project unites archives from Palermo, Venice, Naples, Lisbon, Kraków, Lublin, and Portugal, treating them as a unified corpus for comparative study of epidemics and administration in the early modern period. The objective is to combine diverse archival sources – handwritten images, printed or typed PDFs, and individual spreadsheets – into one navigable corpus and analysis. The material is accessible to a global readership by pairing the original text with an English translation and adding per-entry topic tags and higher-level groupings, enabling researchers to search, navigate, and catalog consistently across collections. Methodology: Handwritten images are transcribed with a vision LLM (ChatGPT), then processed by a structuring LLM to extract fields (Date, Location when present, Entry Text), preserving on-page numbering as separate entries. Printed or typed PDFs are processed with pdfplumber and light NLP (line joining, de-hyphenation, header/footer removal) and split into numbered entries. Spreadsheets from collaborators are mapped to a canonical schema through header normalisation and date parsing, while retaining all original columns for provenance. Across all streams, original date strings and orthography are preserved, source text is paired with an English gloss, overlaps are de-duplicated, and concise topic labels are assigned using Google Gemini 2.5 Pro (Reasoning); topics are then aggregated into parent–child families.",
+  "pubdate": "2026-06-03",
+  "related": [],
+  "creators": [
+   "Błoch, Agata",
+   "Fusco, Idamaria",
+   "Avallone, Paola",
+   "Cecchini, Isabella",
+   "Horeczy, Anna",
+   "Hussain, Saddam"
+  ],
+  "record_doi": "10.5281/zenodo.20529206",
+  "doi": "10.5281/zenodo.20529205",
+  "title": "Lessons from Crises and Disasters: An Experimental Study of Data Collection Methods",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "ssm-phenotypes.pdf",
+    2777291
+   ],
+   [
+    "README.md",
+    8855
+   ],
+   [
+    "stigma_phenotypes_reddit_public.csv",
+    19895827
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "This dataset contains 61,941 Reddit posts in which people who use drugs (PWUD) express, perceive, or comment on stigma related to substance use. Posts were drawn from six substance-related subreddits — r/Drugs, r/opiates, r/kratom, r/LSD, r/Stims, and r/benzodiazepines — covering the period 2008–2022 (Pushshift Reddit archive). The posts were identified from a corpus of over one million quality-filtered posts using a mixed-methods pipeline that combined human annotation of a ground-truth set with large language model (GPT-4o) labeling validated against human judgments. Each post is annotated with a theory-grounded framework for characterizing stigma among PWUD. Labels capture the type of stigma expressed, the source and setting of the stigmatizing experience, narrative and agency dimensions, treatment-access barriers, stereotype endorsement, intersectional stigma, and the substance(s) discussed. To reduce re-identification risk, raw post text (titles, bodies), usernames, timestamps, and free-text rationales are not included. The dataset provides the Reddit post identifier and derived annotations only, in accordance with platform policies and ethical research practices. The post identifier (id) can be used to retrieve the original post via Reddit where it remains publicly available, so that content removed by its author disappears from any reconstruction. The dataset comprises 61,941 posts. Of these, 56,296 are classified into one of five stigma types and carry a Reddit post identifier; the remaining are non-stigma baseline posts (used in the unsupervised clustering analysis) identified by their stigmaType label. Citation If you use this dataset, please cite the associated paper: Bouzoubaa, L., Aghakhani, E., & Rezapour, R. (2026). Phenotypes of stigma expressed by people who use drugs on Reddit. Social Science & Medicine, 390, 118889. ISSN 0277-9536. https://doi.org/10.1016/j.socscimed.2025.118889",
+  "pubdate": "2026-06-29",
+  "related": [],
+  "creators": [
+   "Bouzoubaa, Layla",
+   "Aghakhani, Elham",
+   "Rezapour, Rezvaneh"
+  ],
+  "record_doi": "10.5281/zenodo.21045848",
+  "doi": "10.5281/zenodo.21045847",
+  "title": "Stigma Phenotypes Among People Who Use Drugs on Reddit: An Annotated Dataset of 61,941 Posts (2008–2022)",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "dados_autores_disponibilizar.xlsx",
+    676150
+   ],
+   [
+    "dados_artigos_disponibilizar.xlsx",
+    1237718
+   ],
+   [
+    "README.md",
+    7032
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "Bibliometric dataset accompanying the article \"Um Estudo Bibliométrico do Simpósio Brasileiro de Informática na Educação (2001-2025)\". It covers 3,353 papers (full and short) published in the annual SBIE proceedings between 2001 and 2025, after removal of editorial entries. Two files are provided: dados_artigos_disponibilizar.xlsx (3,353 rows, one per paper) with identifier, year, sequence, language (pt/en/es), section type (ART-C = full paper, ART-R = short paper), original title, abstract and keywords, and topic classification (main topic, two secondary topics, macro-topic); and dados_autores_disponibilizar.xlsx (12,258 rows, one per paper x author x affiliation) with the normalized author name, declared affiliation, institution acronym, country, Brazilian state (or continental region for foreign authors) and Brazilian region. Author names were normalized through a four-step procedure: middle-initial expansion, diacritic removal, manual review of residual cases, and cluster-based consolidation. Topics were extracted from title and abstract using GPT-5-mini via the OpenAI API with a constrained prompt, then mapped to 10 predefined macro-categories (plus \"Outros\"): Jogos e Gamificação; Inteligência Artificial na Educação; Ensino de Programação e Pensamento Computacional; Acessibilidade e Educação Inclusiva; EaD, AVA e MOOCs; Realidade Virtual, Aumentada e Imersão; Mineração de Dados e Learning Analytics; Robótica Educacional e Computação Física; Avaliação Educacional e Feedback Automático; Formação de Professores e Letramento Digital. Please refer to the README.md file included in the deposit for the full data dictionary, caveats, and reproducibility notes.",
+  "pubdate": "2026-07-19",
+  "related": [],
+  "creators": [
+   "Xavier, Cleon",
+   "Jaques, Patricia",
+   "Nunes, João Ângelo",
+   "Silva, Leonardo",
+   "Costa, Newarney",
+   "Rodrigues, Luiz"
+  ],
+  "record_doi": "10.5281/zenodo.21442629",
+  "doi": "10.5281/zenodo.21442628",
+  "title": "SBIE Bibliometric Dataset (2001-2025): Papers, Authors, Affiliations and Topic Classifications",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "fig1_aspect_satisfaction.png",
+    80300
+   ],
+   [
+    "ra_annotation_subsample_75.csv",
+    12267
+   ],
+   [
+    "primary_8671_reviews.csv",
+    1384246
+   ],
+   [
+    "blind_300_for_gpt5_v2.csv",
+    50389
+   ],
+   [
+    "classification_prompt_v1.md",
+    3204
+   ],
+   [
+    "run_consistency_test.py",
+    13043
+   ],
+   [
+    "Supplementary_Material_C_precision_recall_f1.xlsx",
+    9994
+   ],
+   [
+    "llm_classify_v2.py",
+    13443
+   ],
+   [
+    "Supplementary_Material_A_Protocol.md",
+    7949
+   ],
+   [
+    "validate_schema.py",
+    2777
+   ],
+   [
+    "ra1_results.csv",
+    2902
+   ],
+   [
+    "fig2_complaint_taxonomy.png",
+    128502
+   ],
+   [
+    "README.md",
+    10137
+   ],
+   [
+    "gold_standard_300_v2.csv",
+    60279
+   ],
+   [
+    "Supplementary_Material_B_confusion_matrices.xlsx",
+    6776
+   ],
+   [
+    "score_ra_annotations.py",
+    2912
+   ],
+   [
+    "generate_figures.py",
+    4105
+   ],
+   [
+    "validate_annotations.py",
+    3844
+   ],
+   [
+    "ra2_results.csv",
+    6116
+   ],
+   [
+    "full_annotated_dataset_8671.csv",
+    1667096
+   ],
+   [
+    "gpt5_annotations_300_v1.csv",
+    11362
+   ],
+   [
+    "full_annotated_dataset_8671.xlsx",
+    602339
+   ],
+   [
+    "blind_300_for_gpt5_v2_annotated.csv",
+    60213
+   ],
+   [
+    "original_gold_standard_75.csv",
+    2932
+   ],
+   [
+    "held_out_100_for_review.csv",
+    16955
+   ],
+   [
+    "ra_annotation_instructions.md",
+    5886
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "This repository contains the dataset, annotation protocol, validation materials, code, and analytical outputs supporting a study of aspect-based sentiment analysis of Jordanian-Arabic restaurant reviews. The dataset comprises 8,671 restaurant reviews collected from Google Maps and classified according to Sentiment, Aspect, and a detailed 10-category Theme taxonomy designed to identify specific sources of customer satisfaction and dissatisfaction. The repository documents the development and validation of the annotation protocol, including the Theme codebook, tie-break hierarchy for multi-theme reviews, worked examples, human-coded reference annotations, independent LLM annotations, and inter-annotator agreement analyses. The final protocol was applied using Claude Sonnet 4.6, with GPT-5 used as an independent annotator during protocol validation. The deposited materials include the original review dataset, final annotated dataset, validation datasets, annotation protocol, classification and validation scripts, confusion matrices, precision/recall/F1 results, schema-validation materials, and figures used in the study. These materials are provided to support transparency, reproducibility, and future research on aspect-based sentiment analysis, dialectal Arabic restaurant reviews, and LLM-assisted annotation.",
+  "pubdate": "2026-08-22",
+  "related": [],
+  "creators": [
+   "Sammour, George"
+  ],
+  "record_doi": "10.5281/zenodo.22061934",
+  "doi": "10.5281/zenodo.22061933",
+  "title": "Jordanian-Arabic Restaurant Review Dataset with Annotation Protocol and Validation Materials",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "historical_battle_games_dataset.csv",
+    114240
+   ],
+   [
+    "historical_battle_games_dataset.xlsx",
+    55304
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-zero",
+  "access": "open",
+  "description": "Dieser Datensatz entstand im Zusammenhang mit dem Vortrag: \"Ad Armas! Authenticity versus Accuracy: Thinking about Depictions of Historical Battles in Digital Games\". Die Kategorisierung in vier Typen basiert auf der Beschäftigung mit einzelnen Titeln und wurde dann in einer online Recherche auf insgesamt 278 Spiele mit historischen Inhalten und Schlachten angewendet. Die Durchführung der Zusammenstellung des Datensatzes wurde an einen KI-Agenten übergeben, nämlich OpenAI ChatGPT (GPT-6, https://chatgpt.com/). Die einzelnen Einträge wurden nicht vollständig manuell überprüft, daher kann die Zusammenstellung Fehler enthalten. Bei der Verwendung ist unbedingt zuvor der Prompt (Prompt.txt) zu beachten.",
+  "pubdate": "2026-10-27",
+  "related": [],
+  "creators": [
+   "Lammers, Lukas"
+  ],
+  "record_doi": "10.5281/zenodo.23685449",
+  "doi": "10.5281/zenodo.23685448",
+  "title": "Historical Battles in Digital Games",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "privacypr_results.zip",
+    715505
+   ],
+   [
+    "privacypr_data.zip",
+    11980656
+   ],
+   [
+    "privacypr_code.zip",
+    106126
+   ],
+   [
+    "README.md",
+    15895
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "PrivacyPR contains 4,131 merged GitHub pull requests (June 2018 to January 2024) from 1,469 repositories, each annotated by an LLM (Gemini 2.5 Flash-Lite) for whether it fixes a privacy issue, its fix types, and the GDPR Art. 5(1) principles it serves; only the privacy label of the Verified split is human-certified. It has three splits: Full (2,819 PRs: the 1,169 fixes labeled with the highest confidence, 1,643 non-fix PRs and 7 unlabeled ones; the 1,312 lower-confidence fixes are released separately), Verified (250 privacy fixes and 250 non-fix PRs whose privacy label two human annotators accepted) and Small (the first 100 per class of Verified). Patch text is replaced by SHA-256 digests and can be re-fetched from GitHub and verified with the included script; contributor logins and names are removed, and e-mail addresses and the names written next to them are replaced. privacypr_data.zip holds the data (JSON Lines) and the annotators' verdicts; privacypr_code.zip holds the collection pipeline and the evaluation harness with all prompts; privacypr_results.zip holds the reviews, judge verdicts and analysis of the paper's example evaluation on Small. See README.md.",
+  "pubdate": "2026-10-29",
+  "related": [],
+  "creators": [
+   "Yang, Hua"
+  ],
+  "record_doi": "10.5281/zenodo.23744765",
+  "doi": "10.5281/zenodo.23744764",
+  "title": "PrivacyPR: A Dataset of Real-World Privacy Fixes and Their Review Discussions in GitHub Pull Requests",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "KBO_Zenodo_Update.zip",
+    813006
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "This repository documents a study of psychological momentum, outcome expectations, and sentiment in Korean professional baseball. The study combines 2024 KBO League game results and bookmaker-implied win probabilities with 96,470 public YouTube comments on game-highlight videos. The principal regression sample comprises 86,544 comments, scored using GPT-5.6 Luna (OpenAI API, August 30, 2026) and, as a robustness measure, KoELECTRA. Materials include the Korean GPT sentiment-classification prompt, output-field documentation, analysis scripts, aggregate descriptive statistics, coefficient extracts, figures, a variable dictionary, and supplementary methods. The primary loss-aversion specification compares upset losses and upset wins within their respective ex ante expectation categories, controlling for predicted-win status. Raw comment text, direct YouTube identifiers, source bookmaker files, and third-party KBO copyrighted texts are not redistributed. A candidate numerical pseudonymized analytical dataset exists separately and is not included pending the authors' privacy, rights, and verification review. Accordingly, this deposit is currently a methodological and result-documentation package, not a self-contained complete replication dataset.",
+  "pubdate": "2026-11-12",
+  "related": [],
+  "creators": [
+   "Anonymous"
+  ],
+  "record_doi": "10.5281/zenodo.24154959",
+  "doi": "10.5281/zenodo.24154958",
+  "title": "History and Unexpected Outcomes Shape Emotion in the Wild: Research Materials, Code, and Results from the 2024 KBO League",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "README.md",
+    1221
+   ],
+   [
+    "Kruchten's_Classification_Ch2.zip",
+    172307
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "This research package accompanies the PhD thesis Code-to-Contributor Mapping for Contributor-Based Development-View Architecture Recovery at the University of Limerick. It contains the researcher-led and ChatGPT-assisted classifications of 94 canonical Software Architecture Recovery (SAR) approaches using Kruchten’s 4+1 architectural view model, including a specific distinction for contributor/team-oriented Development-View information. Contents: - Final_Results_94_approaches_Kappa_Analysis workbook: Final workbook with approach-wise comparison, Confusion Matrix, and Kappa Analysis; 4 incorrectly recognised papers' PDFs by AI were reviewed manually in the final audit. - Researcher-led classification workbook: architectural-view classifications of 94 canonical SAR approaches. - ChatGPT-assisted classification workbook: corresponding AI-assisted classifications. - Original first-batch prompt: instructions for the AI-assisted classification.",
+  "pubdate": "2026-12-07",
+  "related": [],
+  "creators": [
+   "Qayum, Abdul"
+  ],
+  "record_doi": "10.5281/zenodo.24938613",
+  "doi": "10.5281/zenodo.24938612",
+  "title": "Classification of Software Architecture Recovery Approaches Using Kruchten's 4+1 Architectural View Model",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "software"
+ },
+ {
+  "files": [
+   [
+    "institution_sector.csv",
+    287984
+   ],
+   [
+    "institution_sector_README.md",
+    2437
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "This dataset assigns 2,680 research institutions to six institutional sectors: university, research institute, healthcare, government, company, and other. Each institution is identified by its Research Organization Registry (ROR) ID. The institutions form the institutional coverage frame of a study on cross-sector boundary-spanners, researchers who hold affiliations in more than one institutional sector. The frame includes institutions with at least 100 Web of Science articles and reviews in every year from 2013 to 2022. Sectors were assigned using the organization types in ROR and the institution classification in Clarivate InCites, supplemented by keyword matching and AI-assisted classification (GPT-4o). All assignments were checked manually against institutional websites, ROR, and InCites records. The sector reflects each institution's main function. The file institution_sectors.csv contains the ROR ID, the assigned sector, and the ROR display name, country, city, and organization types (ROR data version [v1.51]). The accompanying README describes the columns and the sector definitions. The classification is used in: Tong, S., & Yang, L. (2026). Beyond Team Collaboration and Multiple Affiliations: The Citation Premium of Cross-Sector Boundary-Spanners. Manuscript submitted for publication.",
+  "pubdate": "2026-12-09",
+  "related": [],
+  "creators": [
+   "Tong, Sichao"
+  ],
+  "record_doi": "10.5281/zenodo.25023334",
+  "doi": "10.5281/zenodo.25023333",
+  "title": "Institution–Sector Classification for Research on Cross-Sector Boundary-Spanners",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "REVREVMedia_Literacy_Deepfakes_2018-2026.xlsx",
+    45663
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "This dataset accompanies the research article “How policy documents frame media literacy and assign responsibility for responding to deepfakes”. The dataset was developed from policy documents indexed in Overton between 2018 and 2026. The initial search retrieved 2,104 records, of which 384 were retained following screening and document consolidation. Content analysis was conducted on available passages from 267 documents, identifying 119 explicit and 104 implicit connections between media literacy and synthetic media. The coding framework covers problem definition, causal attribution, moral evaluation, policy interventions, allocation of responsibility, regulatory status and conceptions of media literacy. It distinguishes individual responses, including awareness, verification and educational interventions, from structural measures involving platform accountability, technological detection, transparency and regulatory mechanisms. The workbook contains seven worksheets covering methodological documentation, document-level classifications, annual coverage, screening decisions, paired coding, agreement statistics and sensitivity analyses. It also includes an exploratory comparison of classifications generated by two large language models, Claude and ChatGPT. The dataset provides derived research variables and document identifiers. Original database exports and copyrighted full-text documents are excluded. The data support further research on media literacy, synthetic media, disinformation, public policy and digital platform governance. This research was funded by Universidad Politécnica Salesiana, Ecuador, through the project “Narrativas con inteligencia artificial para el desarrollo del pensamiento crítico”, Resolution No. 056-003-2026-04-16.",
+  "pubdate": "2026-12-15",
+  "related": [],
+  "creators": [
+   "Morejón-Vallejo, Jaime Ramiro",
+   "Torres-Toukoumidis, Angel",
+   "De-Santis, Andrea"
+  ],
+  "record_doi": "10.5281/zenodo.25253668",
+  "doi": "10.5281/zenodo.25253667",
+  "title": "Media literacy and synthetic media governance: A comparative dataset of public policy documents on deepfakes (2018–2026)",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "FactSpan.csv",
+    11002369
+   ],
+   [
+    "FactSpan_annotated.csv",
+    14098260
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "The FactSpan dataset is an extension of the X-Fact dataset, designed to support multilingual fact-checking research. This dataset overcomes limitations in existing datasets by incorporating recent data from the ClaimReview Markup for Data Commons Feed and providing detailed annotations. Key Features: Data Source: Claims are sourced from both the X-Fact dataset (up to 2020) and the Data Commons Feed (post-2020). Validity: Claims are filtered to include only those from organizations recognized by the International Fact-Checking Network (IFCN) and Duke Reporters’ Lab, ensuring high reliability. Standardized Labels: Verdict labels are standardized into five categories: False, Mostly False, Partly False/Misleading, Mostly True, and True. Annotations (Annotated Dataset Only): The FactSpan_annotated.csv dataset includes rich annotations generated using GPT-3.5: label : The standardized verdict label. claim : The fact-checked claim. claimDate : The date of the claim. claim_year : The year of the claim. language : The language of the claim. Position Statements : Indicates the presence of position statements. Entity/Event Properties : Indicates the presence of entity or event properties. Quote : Indicates the presence of quotes. Numerical Data : Indicates the presence of numerical data. claim type : Categorizes the claim as factual or opinion. topics : Categorizes the claim into one of five predefined topics (Health and Pandemics, Politics and Governance, Society and Culture, Economy and Environment, Conflict and Security). mapped_label : An additional mapped label, for edge cases or further label mappings. Unannotated Dataset: The FactSpan.csv dataset includes: label : The standardized verdict label. claim : The fact-checked claim. claimDate : The date of the claim. language : The language of the claim. Purpose: This dataset aims to facilitate research in multilingual fact-checking, providing a comprehensive and up-to-date resource for developing and evaluating fact-checking models. Repository: The dataset is maintained in the GitHub repository . The repository also contains scripts for expanding and updating the dataset. This work was supported by the German Research Foundation (DFG, project no. 504226141).",
+  "pubdate": "2025-03-25",
+  "related": [],
+  "creators": [
+   "Saju, Lorraine"
+  ],
+  "record_doi": "10.5281/zenodo.15084388",
+  "doi": "10.5281/zenodo.15084388",
+  "title": "FactSpan: Multilingual Fact-Checking Dataset",
+  "publisher": "Zenodo",
+  "year": "2025",
+  "type": "dataset"
+ },
+ {
+  "files": [],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "restricted",
+  "description": "Dataset Description: This dataset was created for the study Israel’s Strategic Ontology of Victimhood in News Media Coverage of the 2024 Maccabi Tel Aviv Football Violence in Amsterdam . It relates to how Western European and North American English-language media framed the violence surrounding the November 7, 2024, football match between Ajax Amsterdam and Maccabi Tel Aviv. Articles were retrieved from the Nexis Uni and ProQuest databases using the keywords Israel and Amsterdam for the period November 6–20, 2024. The geographical scope included Europe and North America. A total of 464 articles from approximately 142 unique news sources were collected, though some sources (e.g., BBC, CNN, Wall Street Journal) were heavily overrepresented. The data collection represents a census of indexed English-language news coverage within the search parameters. The dataset contains two major components: Framing Analysis: Each article was coded for its primary frame (Israeli Victimhood, Non-Israeli Victimhood, or Mutual Aggression) and up to five thematic sub-frames based on a developed dictionary. The coding prioritized the first 10 words of the article's headline and lead paragraph. Source Analysis: The first ten sources cited per article were documented along with their institutional affiliation and the stance taken (whether the source emphasized Israeli victimhood or acknowledged alternative perspectives). AI-assisted qualitative coding was conducted using OpenAI’s GPT-4 model, supplemented with manual intercoder reliability testing (Cohen’s Kappa ≈ 0.7). Key Metadata: Timeframe Covered: November 6–20, 2024 Source Databases: Nexis Uni, ProQuest Regions Covered: Europe, North America Number of Articles: 464 articles analyzed; 452 usable for final coding Number of News Sources: Approximately 142 Dominant Outlets: BBC, CNN, Wall Street Journal, New York Times, Daily Mail, Guardian, GB News, Canadian Press, AFP, DPA Primary Frames: Israeli Victimhood (IV), Non-Israeli Victimhood (NI), Mutual Aggression (MA) Sub-frames: 33 distinct sub-frames identified Intercoder Reliability: 90% overlap on sample manual coding (Cohen's Kappa ~ 0.7) Tools Used: OpenAI GPT-4 for content coding; manual verification Use and Access: This dataset is intended for researchers examining media framing, strategic ontologies, international conflict reporting, and political communication. It can support studies in journalism studies, media sociology, Middle East politics, conflict studies, and AI-assisted content analysis.",
+  "pubdate": "2025-05-11",
+  "related": [],
+  "creators": [
+   "Youmans, William",
+   "Jones, Marc Owen"
+  ],
+  "record_doi": "10.5281/zenodo.15381875",
+  "doi": "10.5281/zenodo.15381874",
+  "title": "Israel's Strategic Ontology of Victimhood in News Media Coverage of the 2024 Maccabi Tel Aviv Football Violence in Amsterdam",
+  "publisher": "Zenodo",
+  "year": "2025",
+  "type": "dataset"
+ },
+ {
+  "files": null,
+  "source": "datacite record",
+  "api_error": "TimeoutError('The read operation timed out')",
+  "formats": [],
+  "sizes": [],
+  "description": "README – Elite Twitter Polarization Dataset (2010–2021) Overview This dataset contains annotated Twitter activity from nine globally influential public figures spanning the period 1 January 2010 to 31 December 2021. Each record represents either an original tweet or a retweet authored by one of the selected individuals and includes sentiment metrics, polarization classification, and topic assignments. Five of the nine figures are among the most-followed users on the platform, each with over 100 million followers, ensuring coverage of both the highest-reach accounts and diverse professional domains. Sample The sample includes globally recognized individuals from politics, business, sports, music, and philanthropy. Selection criteria were: Global public recognition. High follower counts (ranging from 0.19 million to 200 million as of July 2024). Active presence on Twitter between 2010 and 2021. The nine individuals in this dataset are: No. Name ID Followers (Million, July 2024) Profession Tweets Retweets 1 Elon Musk @elonmusk 200 Businessman 2,309 1,687 2 Barack Obama @BarackObama 131.7 44th President of the US 14,032 1,886 3 Cristiano Ronaldo @Cristiano 112.1 Football Player 3,383 117 4 Katy Perry @katyperry 106.3 Musician 8,073 378 5 Narendra Modi @narendramodi 100 Prime Minister of India 26,807 1,458 6 Bill Gates @BillGates 66.3 Businessman 3,540 295 7 Melinda Gates @melindagates 2.4 Philanthropist 3,283 365 8 Marc Benioff @Benioff 1.1 Businessman 9,316 23,189 9 John Collison @collision 0.196 Entrepreneur 1,899 1,566 Folder Structure The dataset is organised by individual. Each individual has a dedicated folder containing two Excel files: /[Person_Name]/ Tweets.xlsx Retweets.xlsx Tweets.xlsx – All original tweets posted by the individual between 2010-01-01 and 2021-12-31. Retweets.xlsx – All retweets posted by the individual during the same period. File Structure Each Excel file contains the following 10 columns: Creation Date – Date of tweet/retweet creation. ID – Unique tweet/retweet ID issued by Twitter. Sentiment Negative Score – Negative sentiment score (VADER algorithm). Sentiment Positive Score – Positive sentiment score (VADER algorithm). Sentiment Compound Score – Compound sentiment score (VADER; range -1 to 1). Head Topic – Higher-level thematic topic (e.g., “Politics and Governance”, “Sports and Leisure”) generated via Grok 3 large language model. Topic – Surface-level topic extracted via GPT-3.5 (e.g., “Call to Action for Disaster Relief in Haiti”). Stance – Indicates whether the author expresses a clear opinion or position on an issue (stance-taking). Controversy – Indicates whether the topic is likely to provoke disagreement or debate (controversial). Is Polarized – Boolean classification based on the two criteria above: Yes (Polarized): Content meets both criteria (stance-taking and controversial). No (Non-Polarized): Content meets neither criterion. NLA (No Label Assigned): Content meets only one of the two criteria (excluded in order to maintain a clear distinction between polarized and non-polarized posts). Data Collection and Annotation Source: Collected using Twitter API v2 with Academic Research access. Period: 1 January 2010 – 31 December 2021. Preprocessing: Removal of URLs, emojis, and non-text characters prior to entity and topic extraction. Polarization Annotation: GPT-3.5-Turbo was applied with a standardized prompt to detect both controversy and stance-taking. Posts meeting both criteria were classified as Polarized. Posts meeting neither criterion were classified as Non-Polarized. Posts meeting only one criterion were excluded (NLA – No Label Assigned) to ensure a strict separation between categories. To validate accuracy, 558 posts were manually reviewed (with Grok 4 as aid). Agreement with GPT-3.5 was 94.4% for topic assignment and 99.5% for polarization status, confirming high reliability. Topic Modeling: Stage 1: GPT-3.5 extracted surface-level topics. Stage 2: Grok 3 clustered these into thematic “Head Topics.” Stage 3: Manual validation on 270 posts (with Grok 4 as aid) showed 77.8% agreement with Grok 3’s thematic clustering, indicating substantial alignment. Sentiment Analysis: Conducted using VADER (Valence Aware Dictionary and sEntiment Reasoner). Negative, Positive, and Compound scores calculated for each post. Ethics and Compliance This dataset complies with Twitter’s Developer Policy by including only tweet IDs and derived annotations, not full tweet text. Users must hydrate tweet IDs using the Twitter API to retrieve original content, subject to Twitter’s terms of service. This structure ensures ethical sharing and reproducibility.",
+  "related": [
+   [
+    "HasVersion",
+    "10.5281/zenodo.16780327"
+   ],
+   [
+    "IsPartOf",
+    "0894-4393"
+   ]
+  ],
+  "url": "https://zenodo.org/doi/10.5281/zenodo.16780326",
+  "creators": [
+   "Bodaghi, Amirhosein"
+  ],
+  "rights": [
+   "cc-by-4.0",
+   "Copyright © 2025 The Authors. This dataset includes tweet IDs and derived annotations produced by the authors. All annotations, sentiment scores, and topic classifications are © 2025 The Authors and licensed under CC BY 4.0. Original tweet content is not included and remains the property of Twitter, Inc. and the respective tweet authors, and must be accessed in compliance with Twitter's Developer Policy."
+  ],
+  "doi": "10.5281/zenodo.16780326",
+  "title": "Elite Twitter Polarization Dataset",
+  "publisher": "Zenodo",
+  "year": "2025",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "xLiMe-MELT statistics.txt",
+    1676
+   ],
+   [
+    "validation_agreement_strict.csv",
+    258898
+   ],
+   [
+    "validation_adjudicated.csv",
+    139633
+   ],
+   [
+    "Annotation _Validation_Guidelines.txt",
+    2580
+   ],
+   [
+    "xLiMe-MELT.csv",
+    1550459
+   ],
+   [
+    "examples.txt",
+    1098
+   ],
+   [
+    "prompt.txt",
+    1194
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "We present xLiMe-MELT (Multi-layer, Explainable, Linguistically-Theorized), a new dataset extending the Italian xLiMe Twitter Corpus (Rei et al 2016) with multi-layer sentiment annotations enriched by Systemic Functional Linguistics (SFL) theory (Halliday et al 2004) and the Appraisal Framework (Martin & White 2005) explainability. Building on the original manually annotated 8,601 tweets, we provide three additional parallel annotation layers: (i) transformer-based predictions (XLM-RoBERTa - Barbieri et al 2022), (ii) GPT-5 standard prompting, and (iii) SFL-GPT-5. The SFL-guided layer introduces fine-grained categories (e.g., cautionary, neutral with humour, slight sadness) that systematically unpack cases otherwise collapsed into “neutral.” Each of these annotations is further accompanied by a natural-language explanation, linking the label to explicit linguistic cues such as evaluative lexis, intensifiers, or irony. With over 34,000 annotations and explanations, xLiMe-MELT provides a rich resource for studying the limitations of polarity-based schemes, the interpretive gains of linguistic theory, and the comparative behaviour of transformer versus LLM-based classification. Beyond sentiment classification, the dataset contributes to explainable and sustainable NLP as well as NLP for languages other than English. We release xLiMe-MELT to support future research in sentiment analysis, stance and emotion detection, explainable AI, and theory-driven annotation workflows in Italian and beyond.",
+  "pubdate": "2025-09-24",
+  "related": [
+   [
+    "isNewVersionOf",
+    "https://api.semanticscholar.org/CorpusID:64033009"
+   ]
+  ],
+  "creators": [
+   "Viola, Lorella"
+  ],
+  "record_doi": "10.5281/zenodo.17193247",
+  "doi": "10.5281/zenodo.17193246",
+  "title": "xLiMe-MELT: A Multi-layer Italian Twitter Dataset for Explainable Sentiment Analysis with Systemic Functional Linguistics",
+  "publisher": "Zenodo",
+  "year": "2025",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "labelled_reddit_sample_observations.csv",
+    1088727
+   ],
+   [
+    "reddit_observations_jun24_to_aug25.pkl",
+    137693580
+   ],
+   [
+    "bluesky_posts_jun24_to_aug25.pkl",
+    1016682990
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "This dataset accompanies the Master of Statistics thesis “Temporal Profiling of Antisemitism on Social Media (June 2024 – August 2025)” and contains the full set of Reddit and BlueSky text observations used for large-scale longitudinal analysis. The data were collected, processed, and annotated between June 2024 and August 2025 using custom pipelines built with AWS Lambda, Step Functions, and platform-specific extraction protocols. All data were cleaned and prepared exclusively for academic research into antisemitic discourse, temporal variation, and platform-specific dynamics. The associated thesis and manuscript are forthcoming. A link to the published version (arXiv) will be added to this record upon release. The upload includes three files: 1. labelled_reddit_sample_observations.csv A manually curated and model-assisted labelled dataset containing 2,413 Reddit observations . These samples were generated through a stratified sampling regimen and annotated using a hybrid workflow combining GPT-5 and Perplexity Pro classification, followed by iterative human verification. Columns include: observation_month – Month of the Reddit observation subreddit – Source subreddit theme – Assigned thematic bucket (e.g., overt, conspiracy, identity, zionism) keyword – Extracted keyword used to map the observation cleaned_text – Pre-processed text used for classifier development label – Binary indicator of antisemitic content (1 = antisemitic, 0 = non-antisemitic) This file served as the core training and audit sample for iterative classifier refinement (HateBERT domain adaptation, Audit 1–3). 2. reddit_observations_jun24_to_aug25.pkl A comprehensive dataset of 171,000 Reddit observations , collected using a three-dimensional stratification schema (month × subreddit group × keyword theme) designed to ensure balanced and representative coverage across time periods, communities, and thematic categories. The dataset includes posts, comments, and replies collected from June 2024 to August 2025. Columns include (abridged): observation_month , subreddit , subreddit_group , theme , keyword Timestamps ( created_utc ) Metadata ( post_title , scores for posts/comments/replies) Full text fields ( body_text , comment_text , reply_text , combined text ) Derived features ( word_count , cleaned_text ) This file underpins the Reddit-based temporal trend analysis and classifier inference presented in the thesis. 3. bluesky_posts_jun24_to_aug25.pkl A complete corpus of 2,717,306 BlueSky posts , collected via a two-layer network expansion protocol seeded from a curated list of journalist, academic, community, progressive, conservative, and far-right accounts. The dataset captures all public text posts authored or reshared by accounts reachable within two network hops of the seed accounts between June 2024 and August 2025. Columns include: created_at , text , Pre-processed text ( cleaned_text ) Keyword-based thematic tags ( keyword_tags ) Boolean thematic indicators ( overt_flag , conspiracy_flag , zionism_flag , identity_flag ) This dataset forms the basis for the BlueSky temporal antisemitism analysis, thematic prevalence estimates, and keyword-mapped trend comparisons. Usage and Licensing All data have been processed to remove platform-specific identifiers where possible, retaining only information necessary for reproducible academic study. The dataset is intended solely for research, auditing, and methodological replication. Users should comply with the respective platform terms of service and relevant ethical guidelines when using these data.",
+  "pubdate": "2025-12-03",
+  "related": [],
+  "creators": [
+   "Duffy, Thomas"
+  ],
+  "record_doi": "10.5281/zenodo.17798789",
+  "doi": "10.5281/zenodo.17798788",
+  "title": "Reddit and BlueSky Observations pertaining to Antisemitism Research (June 2024 to August 2025)",
+  "publisher": "Zenodo",
+  "year": "2025",
+  "type": "dataset"
+ },
+ {
+  "files": [],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "restricted",
+  "description": "This repository contains a tabular dataset of 4,739 self-reported height and shoe-size entries posted on the Spanish online forum Forocoches between 2010 and 2025 . The data were extracted from ten public discussion threads in which users explicitly reported both measurements. Posts were collected by web scraping and processed with ChatGPT 5.1 as an LLM-based text parser to identify numerical values. Height entries were converted to centimetres when expressed in metres; shoe sizes correspond to EU sizing . No validation, plausibility filtering, or external correction was applied. The dataset includes the following fields: date — post timestamp thread — numeric thread identifier post — position of the post within the thread user — username string height — reported height (cm) shoe_size — reported EU shoe size Missing and extreme values are retained as reported. The dataset is provided as a CSV file .",
+  "pubdate": "2025-12-22",
+  "related": [],
+  "creators": [
+   "Quesada Granja, Carlos"
+  ],
+  "record_doi": "10.5281/zenodo.18020013",
+  "doi": "10.5281/zenodo.18020012",
+  "title": "Self-Reported Height and Shoe Size Data from Forocoches (2010–2025)",
+  "publisher": "Zenodo",
+  "year": "2025",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "ELGO_Survey_Questions_English.docx",
+    24659
+   ],
+   [
+    "ELGO_Survey_Visualizations.zip",
+    767732
+   ],
+   [
+    "README.txt",
+    3795
+   ],
+   [
+    "ELGO_Survey_Data.zip",
+    1010864
+   ],
+   [
+    "ELGO_Survey_Logs_GPT.zip",
+    824779
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "This is a comprehensive data repository of the data management survey carried out in Autumn of 2023 through a collaboration between the PHIL_OS project and the Research Directorate of the Hellenic Agricultural Organization ELGO-DIMITRA . Please cite as: Tsiroukis F., Leonelli S. and ELGO-DIMITRA (2024) Dataset for ELGO-DIMITRA Data Management Practices & Requirements: A Scoping Report. PHIL_OS Report. DOI: 10.5281/zenodo.14003418",
+  "pubdate": "2024-10-28",
+  "related": [
+   [
+    "isSupplementTo",
+    "10.5281/zenodo.13999260"
+   ]
+  ],
+  "creators": [
+   "Tsiroukis, Fotis",
+   "Leonelli, Sabina",
+   "ELGO-DIMITRA"
+  ],
+  "record_doi": "10.5281/zenodo.14003418",
+  "doi": "10.5281/zenodo.14003417",
+  "title": "Dataset for ELGO-DIMITRA Data Management Practices & Requirements: A Scoping Report",
+  "publisher": "Zenodo",
+  "year": "2024",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "Quick start guide.pdf",
+    93537
+   ],
+   [
+    "Ground Truth.csv",
+    467785
+   ],
+   [
+    "NLP4REIDCard.pdf",
+    247570
+   ],
+   [
+    "Annotation Guidelines.pdf",
+    887686
+   ],
+   [
+    "Ground Truth.xlsx",
+    260484
+   ],
+   [
+    "LICENSE.md",
+    35823
+   ],
+   [
+    "Replication Package.zip",
+    31156470
+   ],
+   [
+    "README.md",
+    19519
+   ]
+  ],
+  "source": "figshare api",
+  "license": null,
+  "description": "Emotion analysis from app reviews - Replication package Please read the README file for a full description of the artifact. 📚 Summary of artifact This artifact supports the replication of the study presented in the paper \"What About Emotions? Guiding Fine-Grained Emotion Extraction from Mobile App Reviews\", accepted at the 33rd IEEE International Requirements Engineering 2025 conference. It provides a comprehensive framework for conducting fine-grained emotion analysis from mobile app reviews using both human and large language model (LLM)-based annotations. The artifact includes: Input : A dataset of user reviews, emotion annotation guidelines, and ground truth annotations from human annotators. Process : Scripts for generating emotion annotations via LLMs (GPT-4o, Mistral Large 2, and Gemini 2.0 Flash), splitting annotations into iterations, computing agreement metrics (e.g., Cohen’s Kappa), and evaluating correctness and cost-efficiency. Output : Annotated datasets (human and LLM-generated), agreement analyses, emotion statistics, and evaluation metrics including accuracy, precision, recall, and F1 score. The artifact was developed to ensure transparency, reproducibility, and extensibility of the experimental pipeline. It enables researchers to replicate, validate, or extend the emotion annotation process across different LLMs and configurations, contributing to the broader goal of integrating emotional insights into requirements engineering practices. Complementarily, the artifact is described using the NLP4RE ID-Card template . More details available at: Sallam Abualhaija, F. Basak Aydemir, Fabiano Dalpiaz, Davide Dell'Anna, Alessio Ferrari, Xavier Franch, and Davide Fucci. 2024. Replication in Requirements Engineering: The NLP for RE Case. ACM Trans. Softw. Eng. Methodol. 33, 6, Article 151 (July 2024), 33 pages. https://doi.org/10.1145/3658669 🔎 Artifact Location The artifact is available at https://doi.org/10.6084/m9.figshare.28548638 . 📂 Description of Artifact The root folder of the artifact contains the following materials: Quick Start Guide : PDF containing a simplified description of the artifact for first-time users. README : README file containing the description of the artifact. LICENSE : License of the artifact and its resources (including code and datasets). Annotation Guidelines : PDF document containing the detailed, extended guidelines for emotion annotation. Ground Truth : XLSX and CSV files containing the dataset of app reviews annotated with emotions. NLP4REIDCard : PDF document containing the metadata of the NLP4RE ID-Card used to document the artifact within the scope of NLP4RE tools and artifacts. Replication package : ZIP file containing the code, datasets and evaluation reports generated through the research. This includes the following: -- Literature review : results from the literature review on opinion mining and emotion analysis within the context of software-based reviews. -- Data : data used in the study, including user reviews (input), human annotations (ground truth), and LLM-based annotations (generated by the assistants). -- Code : code used in the study, including the generative annotation, data processing, and evaluation. For more details, please refer to the README file.",
+  "pubdate": "2025-07-03T08:41:18Z",
+  "related": [],
+  "creators": [
+   "Quim Motger",
+   "Marc Oriol",
+   "Max Tiessler",
+   "Xavier Franch",
+   "Jordi Marco"
+  ],
+  "doi": "10.6084/m9.figshare.28548638",
+  "title": "What About Emotions? Guiding Fine-Grained Emotion Extraction from Mobile App Reviews - Replication Package",
+  "publisher": "figshare",
+  "year": "2025",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "Supplementary Material 2 - Analysis.csv",
+    283901
+   ]
+  ],
+  "source": "figshare api",
+  "license": null,
+  "description": "Social media is reshaping the future of tourism, and travel brands are shifting budgets toward travel influencers, many of whom happen to use surprise posts. However, how travel influencers deploy surprise in practice is varied and academically not understood. A novel methodology is utilised, incorporating human analysis for inter-coding travel influencers’ social media posts, and corroborated by artificial intelligence (ChatGPT). Our analysis validates that travel influencers’ surprise posts significantly differ from non-surprise posts. Furthermore, a typology of surprise strategies in travel influencers’ social media posts is developed that articulates how surprise is constructed and used in travel influencer marketing.",
+  "pubdate": "2025-10-07T01:33:19Z",
+  "related": [],
+  "creators": [
+   "Lukman Waluyo"
+  ],
+  "doi": "10.6084/m9.figshare.30291274",
+  "title": "Supplementary Material 2 - Analysis",
+  "publisher": "figshare",
+  "year": "2025",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "Coding for Target Analysis.xlsx",
+    52113
+   ],
+   [
+    "Coding for Thematic Analysis.xlsx",
+    235324
+   ]
+  ],
+  "source": "figshare api",
+  "license": null,
+  "description": "This dataset contains thematic and target analyses of 2,056 Pakistani newspaper cartoons (2023–2024) from five national dailies. Using Attardo’s General Theory of Verbal Humor, thematic coding was conducted with GPT-4o, while manual analysis identified political targets and aggressive versus non-aggressive humor to examine media bias and electoral framing.",
+  "pubdate": "2025-10-11T07:52:06Z",
+  "related": [],
+  "creators": [
+   "Nasir Ali"
+  ],
+  "doi": "10.6084/m9.figshare.30335854",
+  "title": "Coded data for thematic and target analysis of Pakistani Newspaper Cartoons",
+  "publisher": "figshare",
+  "year": "2025",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "Deep_Enough_On_the_Effectiveness_of_Deep_Learning_in_Phishing_Email_Detection.pdf",
+    426936
+   ]
+  ],
+  "source": "figshare api",
+  "license": null,
+  "description": "gggg",
+  "pubdate": "2026-04-23T21:37:17Z",
+  "related": [],
+  "creators": [
+   "Anonymous Author"
+  ],
+  "doi": "10.6084/m9.figshare.30418735.v1",
+  "title": "Replication Package: \"Classifying Code Review Comments\"",
+  "publisher": "figshare",
+  "year": "2025",
+  "type": "dataset"
+ },
+ {
+  "files": null,
+  "source": "datacite record",
+  "formats": [
+   "image/png",
+   "image/png",
+   "application/json",
+   "text/tab-separated-values",
+   "image/png",
+   "application/json",
+   "application/json",
+   "application/json",
+   "application/zip",
+   "application/zip",
+   "application/json",
+   "image/png",
+   "application/json",
+   "text/tab-separated-values",
+   "text/tab-separated-values",
+   "text/tab-separated-values",
+   "image/png",
+   "application/zip",
+   "text/plain",
+   "application/zip",
+   "text/tab-separated-values",
+   "application/json",
+   "image/png",
+   "text/tab-separated-values",
+   "text/tab-separated-values",
+   "text/plain",
+   "image/png",
+   "application/json",
+   "text/tab-separated-values",
+   "application/json",
+   "application/json",
+   "image/png",
+   "image/png",
+   "text/tab-separated-values",
+   "application/zip",
+   "application/zip",
+   "application/json",
+   "application/json",
+   "application/zip",
+   "application/json",
+   "text/tab-separated-values",
+   "text/tab-separated-values",
+   "application/json",
+   "text/tab-separated-values",
+   "image/png",
+   "application/zip",
+   "text/tab-separated-values",
+   "text/tab-separated-values",
+   "image/png",
+   "image/png",
+   "text/markdown",
+   "application/zip",
+   "application/json",
+   "application/octet-stream",
+   "application/zip",
+   "text/tab-separated-values",
+   "application/octet-stream",
+   "application/json",
+   "application/json",
+   "application/json",
+   "application/json",
+   "image/png",
+   "application/octet-stream",
+   "application/json",
+   "application/zip",
+   "application/zip",
+   "text/markdown",
+   "text/tab-separated-values",
+   "text/tab-separated-values",
+   "text/tab-separated-values",
+   "text/tab-separated-values",
+   "text/tab-separated-values",
+   "text/markdown",
+   "application/octet-stream",
+   "text/plain",
+   "text/tab-separated-values",
+   "image/png",
+   "application/json",
+   "text/tab-separated-values",
+   "image/png",
+   "application/zip",
+   "text/tab-separated-values",
+   "text/tab-separated-values",
+   "text/tab-separated-values",
+   "application/zip",
+   "application/json",
+   "application/zip",
+   "image/png",
+   "application/json",
+   "image/png",
+   "application/zip",
+   "application/json",
+   "text/markdown",
+   "text/tab-separated-values",
+   "application/json",
+   "application/octet-stream",
+   "text/markdown",
+   "application/zip",
+   "application/zip",
+   "image/png",
+   "application/octet-stream",
+   "application/octet-stream",
+   "application/json",
+   "application/octet-stream",
+   "application/json",
+   "application/octet-stream",
+   "application/octet-stream",
+   "application/json",
+   "application/json"
+  ],
+  "sizes": [
+   "86849",
+   "831324",
+   "920",
+   "46056",
+   "211094",
+   "272",
+   "2016",
+   "4809",
+   "6595322",
+   "1860370",
+   "282",
+   "75131",
+   "693",
+   "28005",
+   "32198",
+   "84653",
+   "598427",
+   "20160415",
+   "16",
+   "4138421",
+   "139",
+   "4809",
+   "662624",
+   "71013",
+   "189298",
+   "16",
+   "662624",
+   "693",
+   "189298",
+   "2016",
+   "282",
+   "831324",
+   "210998",
+   "46056",
+   "4137764",
+   "6563198",
+   "4809",
+   "4809",
+   "20160415",
+   "272",
+   "71013",
+   "84653",
+   "920",
+   "28005",
+   "86849",
+   "1860370",
+   "139",
+   "32198",
+   "598427",
+   "75131",
+   "4958",
+   "405362",
+   "272",
+   "18473",
+   "176546",
+   "2871",
+   "614",
+   "4481",
+   "29861",
+   "106131",
+   "28202",
+   "76850",
+   "5602",
+   "283",
+   "3314396",
+   "279713",
+   "76355",
+   "72841",
+   "9712",
+   "1275777",
+   "21148",
+   "1630",
+   "352",
+   "42254",
+   "16",
+   "4297",
+   "845096",
+   "11252",
+   "254233",
+   "719915",
+   "25744",
+   "17600",
+   "140",
+   "6332",
+   "162609",
+   "2412",
+   "24906",
+   "694583",
+   "1885",
+   "75208",
+   "250919",
+   "434079",
+   "4333",
+   "64267",
+   "4481",
+   "2504721",
+   "20166",
+   "279713",
+   "16659932",
+   "599972",
+   "129888",
+   "86797",
+   "921",
+   "471",
+   "40104",
+   "1209",
+   "22328",
+   "580",
+   "2286"
+  ],
+  "description": "This dataset accompanies the paper “Orchestrating Black-Box Schema Converters: An Empirical Study of Automated, Quality-Ranked Conversion Across Heterogeneous Schema Languages” and provides source code snapshots, evaluation inputs and outputs, LLM-based conversion annotations, and derived analyses. It includes the Schema Conversion Orchestrator, a Python/Flask service that discovers, executes, and ranks paths through heterogeneous schema converters, and MetaConfigurator, the web application into which the orchestrator is integrated. The broad evaluation covers JSON Schema, XSD, SHACL, LinkML, and MD-Models, using three input schemas per language at simple, medium, and complex tiers. The medium tier represents the same EnzymeML v2 model in all five languages. Conversions between every distinct ordered language pair yield 60 source–target–input tasks, with alternative conversion paths evaluated for each task. Conversion quality is assessed through an LLM-based annotation pipeline using GPT-5 mini, a fixed comparison prompt, and a structured response format. Each annotation identifies preserved features and conversion issues with supporting source–target evidence, and estimates preserved, missing, incorrect, and extraneous information. Runtime failures and empty outputs receive zero retention deterministically. A sample of 30 model judgments was checked by a human for plausibility. These retained-information estimates support ranking and comparative analysis; they do not establish semantic equivalence. The package includes source code snapshots and evaluation source schemas; conversion outputs and execution metadata; structured annotations and CSV exports; language-pair summaries of conversion strengths and limitations; source-schema profiles and construct counts; benchmark results, plots, and machine-readable ranking scores; and analyses of ranking effectiveness, alternative paths, pruning, and caching. Annotation records include multiple rounds, distinguished by model and prompt-version metadata. The source-schema analysis characterizes input size, declarations, fields, references, depth, and coverage of ten conceptual construct groups. The conversion analyses document recurring losses, including dropped constraints, cardinality errors, lost references, changes in nesting, and loss of semantic identifiers. Language-pair summaries consolidate these findings into evidence-backed strengths and limitations, reviewed and corrected by a human. Plots summarize task-level conversion results and direct-edge quality. Per-edge measurements distinguish robustness (the fraction of serialization-valid output) from conditional retained information; their product estimates expected retained information. Separate SHACL–JSON Schema benchmark scores measure structural agreement with expected target schemas using F1. The benchmark is published separately on DaRUS: https://doi.org/10.18419/DARUS-5964 ). The included code supports extending the input corpus, registering additional converters, rerunning conversions and annotations, recomputing quality scores, and comparing ranking strategies. Published prompts, response schemas, and annotation provenance document the workflow, although individual LLM judgments may vary between runs. Selected third-party binaries, installed dependencies, and generated build artifacts are omitted from the source snapshot; replication notes describe how to obtain or rebuild them.",
+  "related": [
+   [
+    "IsCitedBy",
+    "10.1109/tse.2026.3750568"
+   ]
+  ],
+  "url": "https://darus.uni-stuttgart.de/citation?persistentId=doi:10.18419/DARUS-6158",
+  "creators": [
+   "Neubauer, Felix"
+  ],
+  "rights": [
+   null,
+   "Custom terms specific to this dataset"
+  ],
+  "doi": "10.18419/darus-6158",
+  "title": "Replication data for: Orchestrating Black-Box Schema Converters: An Empirical Study of Automated, Quality-Ranked Conversion Across Heterogeneous Schema Languages",
+  "publisher": "DaRUS",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "README.pdf",
+    73510
+   ],
+   [
+    "CHORUS_Uyghur_Dataset.xlsx",
+    1269982
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "# 📊 CHORUS: Uyghur Text Classification Dataset **Topic and Sentiment Analysis with Multi-LLM Consensus Voting** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18804285.svg)](https://doi.org/10.5281/zenodo.18804285) [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/) ## 📖 Overview The **CHORUS Uyghur Dataset** is a high-quality, comprehensively annotated text classification dataset specifically designed for low-resource Natural Language Processing (NLP). The text corpus is widely collected from mainstream short-video social media platforms (Douyin, Kuaishou) and authoritative news portals (Tianshannet / Xinjiang Daily). The core feature of this dataset is the pioneering **Multi-LLM Consensus Voting** mechanism. Each Uyghur text entry in the dataset has been independently evaluated for both Topic and Sentiment by four state-of-the-art Large Language Models: * 🤖 **Claude 4.5 Sonnet** * 🤖 **Gemini 3 Flash** * 🤖 **ChatGPT 5** * 🤖 **Deepseek V3.2** The final ground truth labels are rigorously determined based on the voting status among the models (e.g., Majority Win, Tie) or subsequent human arbitration (Human Review). This dataset is not only ready-to-use for training and fine-tuning downstream Uyghur NLP models but also serves as an excellent benchmark for evaluating the alignment, multilingual comprehension, and potential domain biases of current mainstream LLMs in non-English, non-Western contexts. --- ## 🏛️ Creators & Affiliations * **Authors:** Weize Sun, Xiao Du * **Affiliations:** * School of Computer Science and Technology, Kashgar University * Xinjiang Key Laboratory of Multimodal Intelligent Computing and Large Models --- ## 🏷️ Label Mapping **Topic Codes (0-4):** * `0` - News/Society * `1` - Emotion/Philosophy * `2` - Family/Life * `3` - Culture/Ent * `4` - Economy/Biz **Sentiment Codes (0-2):** * `0` - Negative * `1` - Neutral * `2` - Positive --- ## 🗂️ Data Dictionary The core data file is `CHORUS_Uyghur_Dataset.csv`, containing the following key fields: | Column Name | Description | | :--- | :--- | | **`id`** | Unique identifier for each data entry. | | **`text_raw`** | Raw text with privacy scrubbing (e.g., replaced with `[PHONE]`) and Unicode normalization, retaining original punctuation for human review. | | **`text_cleaned`** | Cleaned text with all punctuation removed from `text_raw`, designed specifically as direct input for model training (e.g., SentencePiece, SVM). | | **`label_topic_[LLM]`** | Original topic prediction (0-4) independently generated by Claude, Gemini, ChatGPT, or Deepseek. | | **`label_sentiment_[LLM]`** | Original sentiment prediction (0-2) independently generated by Claude, Gemini, ChatGPT, or Deepseek. | | **`source`** | Data collection platform (e.g., Douyin, Kuaishou, Tianshannet). | | **`Parent Company/Organization`** | The entity behind the source platform, useful for domain bias analysis. | | **`topic_status` / `sentiment_status`**| The voting status recording the level of consensus reached among the models (e.g., Majority_Win (4vs0), Tie). | | **`final_topic` / `final_sentiment`** | The final ground truth label for Topic (0-4) and Sentiment (0-2). | --- ## 📜 License This dataset is distributed under the **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** license. You are free to share and adapt the material for non-commercial purposes, provided you give appropriate credit. --- ## 📝 Citation If you use this dataset in your research or project, please cite it using the following BibTeX entry: ```bibtex @dataset{chorus_uyghur_dataset_2026, author = {Sun, Weize and Du, Xiao}, title = {CHORUS: Uyghur Text Classification Dataset}, year = {2026}, publisher = {Zenodo}, note = {School of Computer Science and Technology, Kashgar University \\& Xinjiang Key Laboratory of Multimodal Intelligent Computing and Large Models}, doi = {10.5281/zenodo.18804285}, url = {[https://doi.org/10.5281/zenodo.18804285](https://doi.org/10.5281/zenodo.18804285)} }",
+  "pubdate": "2026-02-27",
+  "related": [],
+  "creators": [
+   "Sun, Weize",
+   "Du, Xiao",
+   "Zhao, Yufei",
+   "Li, Guowen",
+   "Xinjiang Key Laboratory of Multimodal Intelligent Computing and Large Models",
+   "Kashi University"
+  ],
+  "record_doi": "10.5281/zenodo.18804285",
+  "doi": "10.5281/zenodo.18804284",
+  "title": "CHORUS Uyghur Dataset",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "codebook.txt",
+    5131
+   ],
+   [
+    "full_corpus.csv",
+    1335722
+   ],
+   [
+    "human_annotated_subset.csv",
+    25964
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "This dataset contains 16,652 YouTube comments related to precision fermentation technology, collected via the YouTube Data API from 180 videos spanning February 2019 to November 2024. Each comment has been independently classified for sentiment (positive, negative, or neutral) by two models: GPT-4o (OpenAI) and EmoRoBERTa (a RoBERTa-based transformer fine-tuned on GoEmotions). The two models disagree on 39.1% of classifications, with EmoRoBERTa systematically underdetecting negative sentiment relative to GPT-4o. The deposit contains three files: human_annotated_subset.csv (n = 301): A subset with sentiment labels from both models plus a human annotator. Fields: VideoID, CommentID, Timestamp, GPT4o_Label, EmoRoBERTa_Label, Human_Label. full_corpus.csv (n = 16,652): The complete corpus with dual model annotations. Fields: VideoID, CommentID, Timestamp, Reply_Flag, GPT4o_Label, EmoRoBERTa_Label. codebook.txt: A plain-text codebook defining every variable in both data files, with value domains and notes on the timestamp format, rehydration, and the four hyphen-prefixed VideoIDs. Comment text is excluded to comply with YouTube API Developer Policies. Researchers may retrieve original comment text using the provided CommentIDs via the YouTube Data API. The data collection, preprocessing, and classification code is available at https://github.com/isom-ds/ffsp-sm-emotions .",
+  "pubdate": "2026-07-02",
+  "related": [
+   [
+    "isSupplementedBy",
+    "https://github.com/isom-ds/ffsp-sm-emotions"
+   ]
+  ],
+  "creators": [
+   "Chan, Johnny",
+   "Wang, Yilong",
+   "Kok-Shun, Brice Valentin",
+   "Woo, Meng Wai"
+  ],
+  "record_doi": "10.5281/zenodo.21146055",
+  "doi": "10.5281/zenodo.19013449",
+  "title": "A Dual-Annotated YouTube Comment Corpus on Precision Fermentation Technology (2019–2024)",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "cross_national_evidence_visibility_radical_right.zip",
+    34931913
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "# Political Bias in LLM-Powered Search Engines Code and data for the paper **\"Cross-National Evidence of Disproportionate Media Visibility for the Radical Right in the 2024 European Election\"** --- ## Repository Structure ``` . ├── MediaCloud_Pipeline/ # News collection and entity-leaning mapping ├── analysis_ready_data/ # Inputs to the cleaning notebook + final cleaned dataset ├── df_cleaning_eu_news_leaning.ipynb # Cleaning and political family assignment ├── main_leaning_analysis.ipynb # Media bias vs. benchmarks (main paper figures) ├── temporal_analysis.ipynb # News volume over time ├── media_source_analysis.ipynb # Analysis by media source popularity ├── plots_helpers.py # Shared plotting functions ├── stats_helpers.py # Bootstrap significance tests ├── latex_tables_helpers.py # LaTeX table export utilities └── output/ # Generated figures and LaTeX tables ``` ## Setup/Environment section To run the analysis notebooks (Steps 2–3), install the required packages with pip install -r requirements.txt (Python 3.10+); for the news collection pipeline in MediaCloud_Pipeline/, set up the separate conda environment with conda env create -f MediaCloud_Pipeline/rp_media_salience.yml --- ## Step 1 — News Collection: `MediaCloud_Pipeline/` This folder contains the full pipeline to collect news articles via the MediaCloud API, classify them by political entity using the ChatGPT API, and map those entities to political leanings. See **`MediaCloud_Pipeline/README.md`** for the complete documentation of the five-step pipeline and its data structures. The conda environment required to run it is defined in **`MediaCloud_Pipeline/rp_media_salience.yml`**. The three output files produced by this pipeline — `df_selectednews`, `df_idspercountry`, and `df_news_entity_leaning_mapping` — are stored in `MediaCloud_Pipeline/Files/MediaCloud_output_files/` and serve as the inputs to the next step. --- ## Step 2 — Cleaning and Political Family Assignment: `df_cleaning_eu_news_leaning.ipynb` This notebook takes the three output files from `MediaCloud_Pipeline` and produces the analysis-ready dataset `analysis_ready_data/df_news.csv`. The main steps are: 1. **Restrict to EU newspapers** — drops US sources and enriches each article with its country of origin. 2. **Filter to articles with a measurable political leaning** — retains only articles where a political entity with a left–right score was detected. 3. **Resolve spectrum-only labels** — some articles were tagged with a broad spectrum label (e.g. *\"Hard Right\"*, *\"Left\"*) rather than a specific party. These are resolved to named parties using the ChatGPT Batch API. The JSONL results of those classification runs are in `analysis_ready_data/chatgpt_results_analysis_full_news_corpus/`, and the prompt used is `promtp_to_identify_party_mentioned_in_leaning.txt` in that same folder. Manual corrections for edge cases (extremist and centre entities) are in `chatgpt_results_analysis_full_news_corpus/verification_extremist/`. 4. **Map parties to EU political families** — using the reference tables in `analysis_ready_data/leaning_mapping/`: `all_parties_in_eu_chapel_PM.csv` (party-to-family mapping) and `map_parties_names_to_names_in_db.json` (name standardisation). 5. **Save** the clean dataframe to `analysis_ready_data/df_news.csv`. --- ## Step 3 — Analysis Notebooks All analysis notebooks read from `analysis_ready_data/` and write figures to `output/`. ### `main_leaning_analysis.ipynb` Compares the distribution of news coverage across political leanings and EU political families against two benchmarks: official 2024 EP election results and 2019 results. Runs newspaper-level cluster bootstrap significance tests. Produces: - `output/media_vs_official_final.png` — media coverage vs. election results by main leaning (Figure 5 paper) - `output/media_vs_official_per_eu_family.png` — same plot broken down by EU political family (Figure A3 paper) - `output/stats_table/` — LaTeX tables with overall and per-leaning statistics (shown in paper Appendix) ### `temporal_analysis.ipynb` Analyses how news volume evolves over the collection period. Produces (Paper Figure 4): - `output/total_news_over_time.png` ### `media_source_analysis.ipynb` Examines whether results differ by media source popularity (web traffic). Produces (Paper Figure 6): - `output/results_by_media_popularity.png` ### Helper modules - **`plots_helpers.py`** — shared plotting logic used across notebooks - **`stats_helpers.py`** — bootstrap test functions - **`latex_tables_helpers.py`** — utilities to export pandas DataFrames as formatted LaTeX tables --- ## `analysis_ready_data/` — Data Folder | File / Folder | Description | |---|---| | `df_news.csv` | Final cleaned dataset (output of `df_cleaning_eu_news_leaning.ipynb`). One row per article–entity–country combination. | | `polls_and_results_eu_final.csv` | 2024 EP election results and pre-election poll averages used as benchmarks. | | `newspapers.json` | Metadata for the newspaper sources in the corpus. | | `visits_top_newspapers.csv` | Web traffic data used in `media_source_analysis.ipynb`. | | `chatgpt_results_analysis_full_news_corpus/` | ChatGPT Batch API outputs for resolving spectrum labels to parties, plus the prompt and manual verification files. | | `leaning_mapping/` | Party-to-EU-family reference tables and name standardisation map. |",
+  "pubdate": "2026-03-30",
+  "related": [
+   [
+    "isReferencedBy",
+    "arXiv:2601.05826"
+   ]
+  ],
+  "creators": [
+   "Damião, Íris",
+   "Franco, João",
+   "Almeida, Paulo",
+   "Gonçalves-Sá, Joana"
+  ],
+  "record_doi": "10.5281/zenodo.19324669",
+  "doi": "10.5281/zenodo.19324668",
+  "title": "Dataset for: \"Cross-National Evidence of Disproportionate Media Visibility for the Radical Right in the 2024 European Election\"",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "rhetoric-of-division-v1.tar.gz",
+    728596516
+   ],
+   [
+    "quantifying-political-polarization.pdf",
+    9100046
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "A research-grade dataset of 645,524 U.S. Congressional floor speeches and 4,972,551 tweets from sitting members of Congress, spanning January 2008 through October 2025. Every record is labeled by a four-model Large Language Model ensemble (Gemini 2.5 Flash Lite, GPT-5 Nano, Grok 4.1 Fast, and a fine-tuned ModernBERT) across five domains of polarizing rhetoric: group identity and boundaries, conflict framing and affective polarization, delegitimization and dehumanization, anti-deliberation and absolutism, and system threats. Each record carries the original cleaned text, the speaker's Bioguide identifier for joining with member metadata, the per-model classifications, and an ensemble vote. The corpus is the largest open dataset of LLM-classified U.S. political communication that we are aware of and was assembled to support the Master's thesis \"Quantifying Political Polarization Using Text Mining\" (Nova School of Business and Economics, January 2026, final grade 19/20). Data is organized as one JSONL file per platform per month. Member metadata is included as a CSV. The full schema, methodology, and provenance are documented in the README inside the archive and in the thesis PDF, which lives in the companion GitHub repository: https://github.com/FelixSBuehrm/rhetoric-of-division",
+  "pubdate": "2026-04-08",
+  "related": [
+   [
+    "isSupplementTo",
+    "https://github.com/FelixSBuehrm/rhetoric-of-division"
+   ],
+   [
+    "isDerivedFrom",
+    "https://github.com/FelixSBuehrm/x-scraper"
+   ]
+  ],
+  "creators": [
+   "Anders, Eric",
+   "Buehrmann, Felix Sebastian",
+   "Mayer Figge, Martin Elia",
+   "Specht, Jan Felix"
+  ],
+  "record_doi": "10.5281/zenodo.19467017",
+  "doi": "10.5281/zenodo.19467016",
+  "title": "Rhetoric of Division: a labeled corpus of 5.6 million U.S. Congressional speeches and tweets, 2008 to 2025",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "Artifacts.zip",
+    2107434488
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "This repository contains the complete research pipeline for automatically analyzing privacy policies in a multilingual setting (validated for English, German, French, and Italian). The project operationalizes this pipeline in the context of (1) a revision in Swiss privacy law and (2) the use of automated policy generators. Documentation & Navigation In addition to this README, the following documents help navigate, run, and interpret the artifact: - INSTRUCTIONS.md — Repository-wide navigation: an end-to-end pipeline diagram and reference tables mapping every script to the outputs it produces. - Analysis/INSTRUCTIONS.md — Step-by-step guide for running the core statistical and semantic analyses, including prerequisites, execution order, and the expected results for each script. - DATA_DICTIONARY.md — Field-by-field definitions for every shipped dataset. Repository Structure This repository is organized into three main subdirectories, each serving a specific purpose in the research pipeline: 1. Analysis The Analysis directory contains most statistical analyses and data processing scripts. Key Components: - Data preprocessing (including text cleaning and removal of personal identifiers with Presidio) - Creation of the three relevant groups for the analysis (CH, CH & EU, and EU) - Main statistical and semantic analysis scripts presented in the paper - Analysis of policy clusters based on generator use 2. Data The Data directory contains the relevant datasets and corpora used throughout the paper. Key Components: - Annotated datasets: 1. LLM-annotated full original dataset after removal of personal identifiers with Presidio (\"swiss-gdpr_annotated.parquet\") 2. Final annotated and grouped dataset used for all statistical analyses (\"swiss-gdpr_annotated_groups.parquet\") 3. Log of the LLM annotations (\"run.log\") - CrUX dataset used for website popularity rankings as well as the website budgeting list used to scrape the initial dataset - Embeddings of the policies used for the cluster analysis 3. LLM The LLM directory contains all files related to the LLM-based data analysis. Key Components: - The codebooks, human annotations (reference benchmark), and evaluations for all three initial annotation phases (\"Annotations\") - The validation of the models against the final set of human annotations (\"Validation\") - The scripts for the large-scale policy evaluation using OpenAI's GPT-5 (\"Evaluation\") Citation If you use this work in you research, please cite it as: Luka Nenadic, David Rodriguez, and Joseph A. Calandrino. 2026. Overcoming Language Barriers: Multilingual Analysis of the 2023 Swiss Privacy Law’s Impact. In Proceedings on Privacy Enhancing Technologies 2026(4), 703–723 ``` @article{title = {Overcoming language barriers: Multilingual analysis of the 2023 swiss privacy law’s impact}, volume = {2026}, doi = {10.56553/popets-2026-0141}, number = {4}, journal = {Proceedings on Privacy Enhancing Technologies}, author = {Nenadic, Luka and Rodriguez, David and Calandrino, Joseph A.}, year = {2026}, pages = {703--723}, } ``` We kindly ask you to cite the paper and not the dataset itself. Please find a more detailed list of funding sources in the paper's Acknowledgments section. License This work and its artifacts are licensed under a CC-BY 4.0 license. Contact For questions about this research, please contact Luka Nenadic at lnenadic@ethz.ch .",
+  "pubdate": "2026-06-22",
+  "related": [],
+  "creators": [
+   "Nenadic, Luka"
+  ],
+  "record_doi": "10.5281/zenodo.20794417",
+  "doi": "10.5281/zenodo.20512191",
+  "title": "Overcoming Language Barriers: Multilingual Analysis of the 2023 Swiss Privacy Law's Impact",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "insta-image-hashtag-consistency_embeddings.zip",
+    418756238
+   ],
+   [
+    "insta-image-hashtag-consistency_code-data.zip",
+    1558270
+   ],
+   [
+    "README.md",
+    37333
+   ],
+   [
+    "insta-image-hashtag-consistency_outputs.zip",
+    184710228
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "This record accompanies the article Jiyoon Oh and Jangmin Oh. Predicting image–hashtag semantic consistency with CLIP-style dual encoders on Instagram posts retrieved through Korean seed hashtags. Scientific Reports (under review at the time of deposit). It contains everything needed to recompute the numbers, tables and figures of the article without the original images: the annotated dataset (12,011 image–hashtag pairs from 1,673 posts, each with a five-level consistency label assigned by GPT-4o mini), the ratings of four human annotators for 500 pairs, the cross-validation folds, the frozen image and text embeddings, the out-of-fold predictions of every configuration and baseline, the hyperparameter-selection records and training histories, and all code. The original Instagram images are not part of the record and are not distributed. Files README.md : the full description of the record. Start here. insta-image-hashtag-consistency_code-data.zip : code, data and annotation files, hyperparameter grids, documentation. insta-image-hashtag-consistency_outputs.zip : results of all experiments and the reports. insta-image-hashtag-consistency_embeddings.zip : frozen image and text embeddings. The three archives unpack into one folder. bash analysis/reproduce_paper.sh then regenerates the reports behind the tables, figures and statistical tests of the article from the stored predictions; no GPU and no image is needed. Changes in version 2.0 28 hashtags that could name a private person or a personal account are replaced by placeholders in all files (32 pairs). Apart from this, the pairs, labels, folds and embeddings of version 1.0 are unchanged. The files of version 1.0 contain the original hashtags, and access to them has been restricted. Experiments added, with their code, results and reports: classifiers on similarity features and ordinal-aware heads; two-way cross-validation over posts and hashtags; folds grouped by clusters of similar images; hashtags translated by NLLB-200 and by Claude; fine-tuning with two lower backbone learning rates and with a head on similarity features; labels of GPT-4o mini for the 500 validation pairs from the image and one hashtag; further analyses of the validation pairs, of collapsed scales and of all exploratory contrasts. The results of the experiments of version 1.0 are included as they were. The model called \"zero-shot similarity\" in version 1.0 is now called the similarity baseline. Descriptions corrected: how the labelling model was requested, the translation of the hashtags, the human validation, and the collection. analysis/reproduce_paper.sh now also writes the reports of the added experiments. Personal data and removal of a post The record contains no images, captions or account names. Hashtags that name a private person or a personal account are replaced by placeholders, but a post can sometimes still be recognised from its hashtags. If you hold the account of a post in this dataset, or are shown in its image, you can ask the authors to remove it; the README describes how. Licences Data, annotations, results and embeddings created by the authors: CC BY 4.0. Code: MIT licence. The hashtag strings were written by Instagram users; the CC BY licence applies to the authors' annotations and derived data.",
+  "pubdate": "2026-12-03",
+  "related": [],
+  "creators": [
+   "Oh, Jangmin",
+   "Oh, Jiyoon"
+  ],
+  "record_doi": "10.5281/zenodo.24781093",
+  "doi": "10.5281/zenodo.24108208",
+  "title": "Image–hashtag consistency in Instagram posts retrieved through Korean seed hashtags: data, code, results and embeddings",
+  "publisher": "Zenodo",
+  "year": "2026",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "replication_package.zip",
+    607580765
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "Replication Package: How Do Machine Learning Models Change? Overview This replication package accompanies the paper \" How Do Machine Learning Models Change? \". In this study, we conducted a large-scale analysis of over 680,000 commits from 100,000 models and 2,251 releases from 202 of these models on the Hugging Face (HF) platform. Our goal was to understand how machine learning (ML) models evolve by classifying commit types using a detailed ML change taxonomy and analyzing temporal patterns in their activities using Bayesian networks. Our research addresses three main aspects: 1. Categorization of Commit Changes: We classified over 960,000 commits on HF, providing a detailed breakdown of change types and their distribution. 2. Analysis of Commit Sequences : We examined the sequence and dependencies of commit types using Bayesian networks to identify temporal patterns. 3. Release Analysis** : We investigated the distribution and evolution of release types, analyzing how model attributes and metadata change across successive releases. This package provides all the necessary code, data, and documentation to reproduce the results presented in our paper. Data Collection and Preprocessing Data Collection We collected data from the Hugging Face platform using the Hugging Face Hub API. The data extraction was performed up to May 2025, capturing details from over 1 million models available at that time. - Model & Release Information : We collected model metadata, commit histories, and release information (Git tags) for our sampled models. - Detailed Commit Changes : To get a detailed list of files modified in each commit, we implemented a direct Git processing approach. For each model, its repository was temporarily cloned to programmatically extract the list of changed files for every commit SHA. Data Preprocessing Commit Diffs We computed the differences for key JSON configuration files (e.g., `config.json`) between commits to identify added, deleted, and updated keys, which served as input for classification. Commit Classification We classified each commit according to Bhatia et al.'s ML change taxonomy using the Gemini 2.5 Flash LLM . To ensure the reliability of this process, we implemented a rigorous two-phase validation : 1. Prompt Refinement (Training): The prompt was iteratively refined over 6 cycles using a curated training set of 143 commits. The process was guided by comparing LLM classifications against a gold standard created by two human annotators (Human-Human IRR on a subset: 𝜅 = 0.7798). The final refined prompt achieved a Kappa of 0.9068 against the training gold standard. 2. Final Validation (Testing): The validated prompt was tested on an independent, statistically significant sample of 384 commits. The LLM's classifications achieved a Cohen's Kappa of 0.8568 when compared against the test set's gold standard, which itself was validated with a human-human IRR of 𝜅 = 0.8150. We also classified commits into Swanson's categories using a fine-tuned DistilBERT model, as detailed in the paper. Folder Structure The replication package is organized as follows. The structure has been designed to separate code, data, and metadata for clarity. `code/`: Contains all Jupyter notebooks for the study. `Collection/`: Scripts for data extraction from Hugging Face. `HFExtraction.ipynb`: Collects primary model and commit information. `HFReleasesExtraction.ipynb`: Collects release (tag) specific information. `Preprocessing/`: Scripts for data cleaning, processing, and classification. `HFCommitsPreprocessing.ipynb`: Processes commits, computes diffs, and prepares data for classification and analysis. `HFReleasesPreprocessing.ipynb`: Processes and classifies release data. `Analysis/`: Notebooks for reproducing the analysis for each research question. `HFFileChanges.ipynb`: Contains the preliminary analysis of file change patterns. `RQ1_Analysis.ipynb`: Analysis for Research Question 1. `RQ2_Analysis.ipynb`: Analysis for Research Question 2. `RQ3_Analysis.ipynb`: Analysis for Research Question 3. `datasets/`: Contains the key final datasets used in the analysis notebooks. `commits_datasets/`: Contains the main classified commit dataset. `HFCommitsClassification_final.csv`: The final dataset with over 960,000 classified commits for RQ1 and RQ2. `releases_datasets/`: Contains the datasets related to releases. `HFReleasesClassification.csv`: The final dataset of 2,251 classified releases for RQ3. `model_metadata.csv`: The extracted internal metadata from model files for RQ3.4. `metadata/`: Contains configuration files and the data used for the validation process. `validation_data/`: A sub-folder containing the gold standard data. `Agreement TOSEM Commit Changes.xlsx`: Excel containing details of the classication and validation processes. `prompt_refinement.txt`: The final, validated prompt used for the LLM classification along its previous iterations. `training_set_ground_truth.json`: Gold standard for the 143-commit training set. `training_set_first_classification.json`: First annotator's labels for the training IRR subset. `training_set_second_classification.json`: Second annotator's labels for the training IRR subset. `test_set_ground_truth.json`: Gold standard for the 384-commit test set. `test_first_classification.json`: First annotator's labels for the training IRR subset. `test_set_second_classification.json`: Second annotator's labels for the test IRR subset. `tags_metadata.yaml`: Auxiliary metadata file used during preprocessing. `README.md`: This file. `requirements.txt`: Lists the required Python packages. *Note: Other intermediate CSV files are provided to facilitate re-running specific parts of the analysis without starting from scratch.* How to Use This Package Setup 1. Create and activate a virtual environment (recommended). ```bash python -m venv venv source venv/bin/activate # On Windows: venv\\Scripts\\activate ``` 2. Install required packages. ```bash pip install -r requirements.txt ",
+  "pubdate": "2025-09-05",
+  "related": [],
+  "creators": [
+   "Castaño Fernández, Joel",
+   "Cabañas, Rafael",
+   "Salmerón, Antonio",
+   "David, Lo",
+   "Martínez-Fernández, Silverio"
+  ],
+  "record_doi": "10.5281/zenodo.17064395",
+  "doi": "10.5281/zenodo.14128996",
+  "title": "Replication Package for 'How do Machine Learning Models Change?'",
+  "publisher": "Zenodo",
+  "year": "2025",
+  "type": "dataset"
+ },
+ {
+  "files": null,
+  "source": "datacite record",
+  "api_error": "<HTTPError 410: 'GONE'>",
+  "formats": [],
+  "sizes": [],
+  "description": "This dataset contains structured information on the eligibility and alignment of economic activities reported by European companies under the EU Taxonomy framework. It includes financial Key Performance Indicators (KPIs) such as Turnover, Capital Expenditure (CapEx), and Operational Expenditure (OpEx) aligned with specific EU Taxonomy activity codes and environmental objectives. This dataset was created to assess the level of eligibility and alignment of economic activities reported under the EU Taxonomy regulation for the financial year 2023. A representative sample of 399 companies was selected from a larger population (n=1976) using the R statistical software, ensuring proportional coverage across countries and industries based on revenue data from Thomson Reuters EIKON. EU Taxonomy disclosures were extracted from annual or sustainability reports published by the selected companies. Data collection followed a semi-automated process using GPT-4o, where PDF pages containing Taxonomy tables were isolated and processed with a custom prompt to extract relevant indicators (Turnover, CapEx, OpEx), activity codes, and alignment levels. Additional fields such as sector, objective, and country were added to facilitate comparative analysis. The final dataset is structured and quality-checked for consistency and completeness. It allows for cross-country and cross-sector benchmarking, and supports empirical research in sustainable finance, ESG reporting, and environmental policy.",
+  "related": [
+   [
+    "HasVersion",
+    "10.5281/zenodo.17250835"
+   ]
+  ],
+  "url": "https://zenodo.org/doi/10.5281/zenodo.17250834",
+  "creators": [
+   "Nita (Danila), Andreea Corina",
+   "Nastase, Carmen",
+   "Prelipcean, Gabriela",
+   "Kajanus, Miika",
+   "Leal Filho, Walter"
+  ],
+  "rights": [
+   "cc-by-4.0"
+  ],
+  "doi": "10.5281/zenodo.17250834",
+  "title": "EU Taxonomy Eligibility and Alignment Dataset for Non-Financial European Companies (2023)",
+  "publisher": "Zenodo",
+  "year": "2025",
+  "type": "dataset"
+ },
+ {
+  "files": [
+   [
+    "SEMODS.zip",
+    11454753
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "Overview SEMODS (Software Engineering Models) is a curated dataset of 3,427 open-source SE models hosted on Hugging Face. To build this dataset, we conducted a cataloguing process combining automated collection with rigorous validation through manual annotation and large language model assistance. Our dataset links models to SE tasks and activities from the software development lifecycle, offering a standardized representation of their evaluation results, and supporting multiple applications such as data analysis, model discovery, benchmarking, and model adaptation. Project Organization This repository contains the source code for the cataloguing pipeline, as well as a data dump as of November 2025. ├── LICENSE ├── README.md ├── data | ├── SEMODS_202511.dump | ├── subset_pilot | └── subset_llm_generalization ├── code | └── llm └── requirements.txt Setup To replicate the analysis or run the pipeline, clone this repository and install the required dependencies: pip install -r requirements.txt Note: Access to the Hugging Face API requires an API key. The pipeline uses Gemini 2.0 Flash, which requires an API key and may incur costs. Pipeline Description Task Identification code/define_SE_tasks.ipynb Defines the SE activities and tasks used in this study. The resulting list is saved as code/se_tasks_lemmatized.csv Data Collection & Processing code/get_mdls_tasks.py Uses the Hugging Face API to retrieve all available models and extract any declared SE tasks. code/get_mdls_tasks_abstract.py Similarly extracts task information from the abstracts of associated arXiv papers. code/filtering_LOG-DEB-COD.py Detects SE tasks outliers. code/filtering_duplicate_cards.py Detects entries with highly similar model cards. Data Validation Selected models are classified into specific SE activities using Gemini 2.0 Flash LLM: Requirements Engineering (RE), Software Design (SD), Software Implementation (SI), Software Quality Assurance (SQA), and Software Maintenance (SM). Each activity has a dedicated folder inside [code/llm/](code/llm/) containing notebooks for pilot tests and final runs: code/llm/{se_activity}/{se_activity}_gemini_pilot_all.ipynb , with data saved in {se_activity}_gemini_all.csv . Human manual annotations for the five pilot tests are allocated in data/subset_pilot , while the ones used in the generalization test can be found in data/subset_llm_generalization . The agreement between annotators can be found in code/llm/manual_agreement.ipynb and code/llm/manual_agreement_generalization.ipynb . code/get_mdls_HF_attributes.ipynb Enriches the LLM-confirmed SE models with Hugging Face metadata (tags, downloads, likes, etc.). Data saved under code/LLM/{se_activity}/{se_activity}_gemini_all_HFinsights.csv . code/merge_mapping_HF_attributes.ipynb Combines LLM classifications, HF metadata, and activity mappings into CSV files per SE activity. Results saved as code/LLM/{se_activity}/{se_activity}_gemini_all_HFinsights_merged.csv . code/get_HF_attributes_renamed_mdls.ipynb Detects models that have been renamed, updates their name and gets HF attributes for them. Results saved as code/LLM/{se_activity}/{se_activity}_gemini_all_HFinsights_merged.csv . code/llm/combine_llm_results.ipynb Merges all per-activity CSV files into a final consolidated dataset.",
+  "pubdate": "2025-11-21",
+  "related": [],
+  "creators": [
+   "Anonymous Author(s)"
+  ],
+  "record_doi": "10.5281/zenodo.17674909",
+  "doi": "10.5281/zenodo.17674908",
+  "title": "Replication Package for \"SEMODS: A Validated Dataset of Open-Source Software Engineering Models\"",
+  "publisher": "Zenodo",
+  "year": "2025",
+  "type": "software"
+ },
+ {
+  "files": [
+   [
+    "UniTox.csv",
+    42231816
+   ],
+   [
+    "UniTox-Small-Molecule-Benchmark.csv",
+    23701946
+   ],
+   [
+    "Models.zip",
+    445555970
+   ]
+  ],
+  "source": "zenodo api",
+  "license": "cc-by-4.0",
+  "access": "open",
+  "description": "Drug-induced toxicity is one of the leading reasons new drugs fail clinical trials. Machine learning models that predict drug toxicity from molecular structure could help researchers prioritize less toxic drug candidates. However, current toxicity datasets are typically small and limited to a single organ system (e.g., cardio, renal, or liver). Creating these datasets often involved time-intensive expert curation by parsing drug label documents that can exceed 100 pages per drug. Here, we introduce UniTox, a unified dataset of 2,418 FDA-approved drugs with drug-induced toxicity summaries and ratings created by using GPT-4o to process FDA drug labels. UniTox spans eight types of toxicity: cardiotoxicity, liver toxicity, renal toxicity, pulmonary toxicity, hematological toxicity, dermatological toxicity, ototoxicity, and infertility. This is, to the best of our knowledge, the largest such systematic human in vivo database by number of drugs and toxicities. We encourage the use of this data for drug development research. This dataset is NOT meant to guide healthcare decisions and is not medical advice. UniTox.csv contains the full set of drugs and toxicity ratings. UniTox-Small-Molecule-Benchmark.csv is a subset of UniTox that exclusively contains small molecules with SMILES strings. Models contains all models trained on the small molecule benchmark from the UniTox paper.",
+  "pubdate": "2024-11-05",
+  "related": [],
+  "creators": [
+   "Silberg, Jake",
+   "Simon, Elana",
+   "Swanson, Kyle",
+   "Zou, James"
+  ],
+  "record_doi": "10.5281/zenodo.14042913",
+  "doi": "10.5281/zenodo.11627821",
+  "title": "UniTox",
+  "publisher": "Zenodo",
+  "year": "2024",
+  "type": "dataset"
+ }
+]

@@ -132,7 +132,7 @@ def main():
     ax3.set_xlabel("refusal share (%)")
     ax3.set_title("refusal by backend fingerprint")
     panel(ax3, "c", x=-0.42)
-    ax3.text(0.98, 0.03, "dashed: original run\nsolid: re-run overall", transform=ax3.transAxes, ha="right", va="bottom", fontsize=5.8)
+    # dashed line = original run, solid line = re-run overall: stated in the figure legend (the in-image note overlapped the last bar)
     for a in (ax, ax2, ax3):
         a.spines["top"].set_visible(False)
         a.spines["right"].set_visible(False)

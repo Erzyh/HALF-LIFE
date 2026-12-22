@@ -7,3 +7,5 @@ halflife/reference/
 halflife/paper/
 halflife/deposit/
 dist/
+# call archives of the instrument-use case studies (third-party text)
+halflife/runs/instrument_use/**/calls.jsonl

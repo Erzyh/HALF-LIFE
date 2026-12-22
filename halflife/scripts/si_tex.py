@@ -1,5 +1,5 @@
 """Build the Supplementary Information source: Supplementary Notes (paper/si_notes.tex, written by hand) followed by
-the supplementary tables typeset from SUPPLEMENTARY_TABLES.md (the file scripts/supp_tables.py regenerates), with
+the Supplementary Figures (paper/si_figures.tex, written by hand) and the supplementary tables typeset from SUPPLEMENTARY_TABLES.md (the file scripts/supp_tables.py regenerates), with
 Table S9 (one row per successor result) taken from data/p3_summary.csv.
 
 python scripts/si_tex.py            -> paper/si.tex (then: cd paper && pdflatex si.tex twice)
@@ -219,7 +219,7 @@ def main():
 \usepackage{lmodern}
 \usepackage{helvet}
 \renewcommand{\familydefault}{\sfdefault}
-\usepackage{longtable,booktabs,array,pdflscape,amsmath,amssymb,microtype}
+\usepackage{longtable,booktabs,array,pdflscape,amsmath,amssymb,microtype,graphicx}
 \usepackage[font=small,labelfont=bf,justification=raggedright,singlelinecheck=false]{caption}
 \usepackage[hidelinks]{hyperref}
 \setlength{\LTcapwidth}{\textwidth}
@@ -228,7 +228,7 @@ def main():
 \setcounter{secnumdepth}{0}
 \sloppy
 \emergencystretch=2em
-\title{Supplementary Information\\[4pt]\large The half-life of science that depends on commercial language models}
+\title{Supplementary Information\\[4pt]\large Executable half-life and successor stability of research using commercial language models}
 \author{Hyeonwoo Gil, Sangsu Ahn, Janghyuck Hwang, Junggi Kim, Junmyeong Kim and Shinjin Kang}
 \date{Version of \today. Tables regenerate from the deposited data with \texttt{scripts/supp\_tables.py}; this document with \texttt{scripts/si\_tex.py}.}
 \begin{document}
@@ -236,7 +236,8 @@ def main():
 \tableofcontents
 \clearpage
 """
-    body = [head, notes, r"\clearpage" + "\n", r"\section{Supplementary Tables}" + "\n\n"]
+    figs = (PAPER / "si_figures.tex").read_text(encoding="utf-8") if (PAPER / "si_figures.tex").exists() else ""
+    body = [head, notes] + ([r"\clearpage" + "\n", figs] if figs else []) + [r"\clearpage" + "\n", r"\section{Supplementary Tables}" + "\n\n"]
     if preamble:
         body.append(preamble + "\n\n")
     done9 = False

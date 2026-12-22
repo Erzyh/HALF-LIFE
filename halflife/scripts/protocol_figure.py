@@ -28,7 +28,7 @@ MODES = [
 # columns in display order, grouped by actor: (code, short header, actor, full description for the legend)
 ITEMS = [
     ("P1", "Dated snapshot,\nfingerprint\ndistribution", "author", "the dated snapshot identifier and the distribution of served fingerprints reported with every result"),
-    ("P3", "Prompts,\nparameters,\nitem identifiers", "author", "verbatim prompts, decoding parameters and item identifiers deposited"),
+    ("P3", "Prompts,\nbatching,\nparameters,\nitem identifiers", "author", "verbatim prompts, batching order, decoding parameters and item identifiers deposited"),
     ("P4", "Data or hashes;\nlicence stated", "author", "the items or their hashes deposited, with the data licence"),
     ("P6", "Three passes;\nsame-snapshot\nre-run", "author", "three or more passes per item; a same-snapshot re-run before the announced retirement"),
     ("P7", "Pipeline\ncontainer\nor trace", "author", "a container or execution trace for multi-stage and multimodal protocols"),
@@ -59,9 +59,9 @@ def main():
     INK, GREY, RULE = "#111111", "#6B6B6B", "#C9CDCB"
     ACTOR_COL = {"author": "#2D6FA3", "author + journal": "#3C8D5A", "author + vendor": "#8E5DAE", "journal + vendor": "#C8412B"}
     n_m, n_i = len(MODES), len(ITEMS)
-    fig, ax = plt.subplots(figsize=(12.0, 8.4), dpi=300)
+    fig, ax = plt.subplots(figsize=(12.0, 7.7), dpi=300)   # height cut with the item legend that used to sit under the rows
     ax.set_xlim(0, 108)
-    ax.set_ylim(-14, 100)
+    ax.set_ylim(-4.5, 100)
     ax.axis("off")
     x_label, x0, dx = 1.0, 28.5, 7.0            # row labels; first dot column; column pitch
     x_bar0, bar_w = 82.5, 11.0                   # observed-share bar
@@ -107,12 +107,7 @@ def main():
     ax.plot([x_bar0 + bar_w, x_bar0 + bar_w], [y_bot - dy / 2, y_top + dy / 2], color=RULE, lw=0.4, ls=(0, (2, 2)))
     ax.text(x_bar0 + bar_w, y_bot - dy / 2 - 1.4, "100%", ha="center", va="top", fontsize=5.5, color=GREY)
     ax.text(x_bar0, y_bot - dy / 2 - 1.4, "0", ha="center", va="top", fontsize=5.5, color=GREY)
-    # legend: full item wording, two columns
-    ax.text(x_label, -3.0, "Filled dot: the item addresses the mode. Items in full:", ha="left", va="top", fontsize=5.9, color=INK)
-    half = (n_i + 1) // 2
-    for idx, (code, _, actor, full) in enumerate(ITEMS):
-        col, row = divmod(idx, half)
-        ax.text(x_label + col * 54, -5.8 - row * 2.1, f"{code}  {full}", ha="left", va="top", fontsize=5.5, color=GREY)
+    # the full wording of the items is given in the text and the figure legend, not in the image
     with open(ROOT / "data" / "protocol_map.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.DictWriter(f, fieldnames=list(out[0].keys()))
         w.writeheader()

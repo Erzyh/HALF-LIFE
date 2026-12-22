@@ -113,8 +113,7 @@ def main():
         ax.tick_params(axis="x", labelsize=7.5)
         for s in ("top", "right"):
             ax.spines[s].set_visible(False)
-    fig.supxlabel("re-run minus reported value (points on the paper's 0-100 scale); marks are claims (triangles, Tier A) or papers (squares, Tier B), "
-                  "arrowheads sit beyond the axis; white dot = median, bar = bootstrap 95% interval", fontsize=7.4, y=0.01)
+    fig.supxlabel("re-run minus reported value (points)", fontsize=7.4, y=0.01)   # the reading of the marks is in the figure legend
     handles = [Line2D([0], [0], marker="s", color=COLOR[k], lw=0, ms=5.5, label=EN[k]) for k in ("재현", "근접", "편차", "확인 필요")]
     handles += [Line2D([0], [0], marker="^", color="#7A847F", lw=0, ms=5.5, label="Tier A claim"), Line2D([0], [0], marker="s", color="#7A847F", lw=0, ms=5.5, label="Tier B paper")]
     fig.legend(handles=handles, loc="upper center", ncol=6, fontsize=7.2, frameon=False, bbox_to_anchor=(0.5, 0.995))

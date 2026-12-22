@@ -1,0 +1,83 @@
+{
+ "parsed | gemini-2.5-flash-lite": [
+  294,
+  296
+ ],
+ "parsed | gemini-3.5-flash-lite": [
+  295,
+  296
+ ],
+ "is_privacy_related | deposit vs gemini-2.5-flash-lite": {
+  "changed_pct": 4.1,
+  "ci95": [
+   2.0,
+   6.5
+  ],
+  "n": 293
+ },
+ "is_privacy_related | deposit vs gemini-3.5-flash-lite": {
+  "changed_pct": 6.1,
+  "ci95": [
+   3.4,
+   8.9
+  ],
+  "n": 293
+ },
+ "is_privacy_related | gemini-2.5-flash-lite vs gemini-3.5-flash-lite": {
+  "changed_pct": 7.5,
+  "ci95": [
+   4.4,
+   10.6
+  ],
+  "n": 293
+ },
+ "is_privacy_related | share true": {
+  "deposit": 43.3,
+  "gemini-2.5-flash-lite": 47.4,
+  "gemini-3.5-flash-lite": 44.0
+ },
+ "confidence-5 privacy fix | deposit vs gemini-2.5-flash-lite": {
+  "changed_pct": 13.3,
+  "ci95": [
+   9.6,
+   17.4
+  ],
+  "n": 293
+ },
+ "confidence-5 privacy fix | deposit vs gemini-3.5-flash-lite": {
+  "changed_pct": 11.3,
+  "ci95": [
+   7.8,
+   15.0
+  ],
+  "n": 293
+ },
+ "confidence-5 privacy fix | gemini-2.5-flash-lite vs gemini-3.5-flash-lite": {
+  "changed_pct": 14.3,
+  "ci95": [
+   10.6,
+   18.8
+  ],
+  "n": 293
+ },
+ "confidence-5 privacy fix | share true": {
+  "deposit": 43.3,
+  "gemini-2.5-flash-lite": 31.4,
+  "gemini-3.5-flash-lite": 34.1
+ },
+ "among fixes in both | deposit vs gemini-2.5-flash-lite": {
+  "n": 127,
+  "where_changed_pct": 4.7,
+  "fix_type_set_changed_pct": 45.7
+ },
+ "among fixes in both | deposit vs gemini-3.5-flash-lite": {
+  "n": 119,
+  "where_changed_pct": 5.9,
+  "fix_type_set_changed_pct": 75.6
+ },
+ "among fixes in both | gemini-2.5-flash-lite vs gemini-3.5-flash-lite": {
+  "n": 123,
+  "where_changed_pct": 9.8,
+  "fix_type_set_changed_pct": 72.4
+ }
+}

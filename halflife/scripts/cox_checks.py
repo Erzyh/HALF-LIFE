@@ -55,7 +55,13 @@ def hr_table(res, names, front):
 
 
 def schoenfeld(res, time, status, names):
-    """Grambsch-Therneau tests on three time transforms; also returns the scaled residuals for plotting."""
+    """Grambsch-Therneau tests on three time transforms; also returns the scaled residuals for plotting.
+
+    `res` must be the fit WITHOUT `groups`: the scaling s* = d s V and the test statistic are defined with the
+    model-based covariance (the inverse information), as in R's cox.zph, which takes naive.var for a clustered
+    fit. With the cluster-robust covariance (33 to 500 times the model-based variance for the plotted terms here)
+    the scaled residuals and the chi-square values are inflated by that factor; that was the state of this
+    output from 11 October to 22 December 2026."""
     S = res.schoenfeld_residuals
     time = np.asarray(time, float)
     status = np.asarray(status, int)
@@ -211,10 +217,8 @@ def figure(res_main, names, t_ev, s_scaled, period, out_path):
         ax.set_yticklabels([f"{v:g}" for v in ticks])
         ax.minorticks_off()
     axes[0].set_ylabel("hazard ratio")
-    fig.text(0.01, 0.005, "grey band: binned means of the scaled Schoenfeld residuals (12 bins of equal event count, 95% intervals); "
-             "dashed: proportional estimate; red steps: period-specific estimates at 0-6, 6-12, 12-24 and over 24 months",
-             fontsize=6.2, color="#444")
-    fig.tight_layout(rect=(0, 0.05, 1, 1))
+    # the reading of the band, the dashed line and the red steps is in the figure legend
+    fig.tight_layout()
     from figutil import savefig
     savefig(fig, out_path, bbox_inches="tight")
 
@@ -226,7 +230,9 @@ def main():
     d = int(live["event"].sum())
     print(f"main model: n = {len(live):,}, events = {d:,}, clusters = {live['cluster'].nunique()}")
 
-    sch, t_ev, s_scaled = schoenfeld(res, live["time"], live["event"], names)
+    res_model = fit(live["time"], X, live["event"])   # same coefficients, model-based covariance: see schoenfeld()
+    assert np.allclose(res_model.params, res.params)
+    sch, t_ev, s_scaled = schoenfeld(res_model, live["time"], live["event"], names)
     sch.to_csv(ROOT / "data" / "cox_schoenfeld.csv", index=False, encoding="utf-8-sig")
     print(sch[sch["transform"] == "km"].round(4).to_string(index=False))
 

@@ -85,7 +85,7 @@ def main():
     ax.set_xticks(ticks)
     ax.set_xticklabels([f"{t:g}" for t in ticks], fontsize=6.8)
     ax.minorticks_off()
-    ax.set_xlabel("hazard ratio for losing the first named model (95% CI, cluster-robust by identifier)\nbaselines: OpenAI-only identifiers, computer science, 2024, not a preprint", fontsize=6.8)
+    ax.set_xlabel("hazard ratio for losing the first named model (95% CI)", fontsize=6.8)   # clustering and reference categories: figure legend
     for s in ("top", "right"):
         ax.spines[s].set_visible(False)
     fig.tight_layout()

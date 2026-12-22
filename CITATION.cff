@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper and the archived record below."
 type: software
-title: "HALF-LIFE: the half-life of science that depends on commercial language models"
-version: "v1.0.5"
-date-released: "2026-10-12"
+title: "HALF-LIFE: executable half-life and successor stability of research using commercial language models"
+version: "v1.1.0"
+date-released: "2026-12-23"
 repository-code: "https://github.com/Erzyh/HALF-LIFE"
 url: "https://github.com/Erzyh/HALF-LIFE"
 license: MIT
@@ -39,7 +39,7 @@ authors:
     orcid: "https://orcid.org/0000-0002-3839-5947"
 preferred-citation:
   type: article
-  title: "The half-life of science that depends on commercial language models"
+  title: "Executable half-life and successor stability of research using commercial language models"
   authors:
     - family-names: Gil
       given-names: Hyeonwoo

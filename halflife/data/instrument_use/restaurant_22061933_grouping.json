@@ -1,0 +1,127 @@
+{
+ "n": 1171,
+ "n_single": 120,
+ "theme": {
+  "same calls, two passes": [
+   3.33,
+   [
+    2.39,
+    4.44
+   ]
+  ],
+  "same calls, order inside shuffled": [
+   12.64,
+   [
+    10.85,
+    14.47
+   ]
+  ],
+  "regrouped at random (mean of 10 pairs of 5 groupings)": [
+   14.96,
+   [
+    13.69,
+    16.35
+   ]
+  ],
+  "regrouped: range over pairs": [
+   13.07,
+   16.57
+  ],
+  "one review per call vs a 30-review call (mean of 5 groupings)": [
+   19.5,
+   [
+    14.0,
+    25.0
+   ]
+  ],
+  "reviews whose label is not the same in all 5 groupings": [
+   29.21,
+   [
+    26.73,
+    31.77
+   ]
+  ]
+ },
+ "aspect": {
+  "same calls, two passes": [
+   3.93,
+   [
+    2.9,
+    5.04
+   ]
+  ],
+  "same calls, order inside shuffled": [
+   12.55,
+   [
+    10.72,
+    14.43
+   ]
+  ],
+  "regrouped at random (mean of 10 pairs of 5 groupings)": [
+   14.82,
+   [
+    13.61,
+    16.25
+   ]
+  ],
+  "regrouped: range over pairs": [
+   13.75,
+   16.05
+  ],
+  "one review per call vs a 30-review call (mean of 5 groupings)": [
+   13.67,
+   [
+    9.5,
+    17.83
+   ]
+  ],
+  "reviews whose label is not the same in all 5 groupings": [
+   28.52,
+   [
+    26.05,
+    31.17
+   ]
+  ]
+ },
+ "sentiment": {
+  "same calls, two passes": [
+   0.51,
+   [
+    0.17,
+    1.02
+   ]
+  ],
+  "same calls, order inside shuffled": [
+   1.2,
+   [
+    0.64,
+    1.79
+   ]
+  ],
+  "regrouped at random (mean of 10 pairs of 5 groupings)": [
+   1.71,
+   [
+    1.18,
+    2.25
+   ]
+  ],
+  "regrouped: range over pairs": [
+   1.45,
+   2.05
+  ],
+  "one review per call vs a 30-review call (mean of 5 groupings)": [
+   1.33,
+   [
+    0.17,
+    2.83
+   ]
+  ],
+  "reviews whose label is not the same in all 5 groupings": [
+   3.42,
+   [
+    2.39,
+    4.53
+   ]
+  ]
+ }
+}

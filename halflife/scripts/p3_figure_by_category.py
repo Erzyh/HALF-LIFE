@@ -101,8 +101,7 @@ def main():
         ax.tick_params(axis="x", labelsize=7.5)
         for s in ("top", "right"):
             ax.spines[s].set_visible(False)
-    fig.supxlabel("difference from the reported value (points on the paper's 0-100 scale); faint marks are papers, "
-                  "large marks the median, bars its bootstrap 95% interval (n >= 4)", fontsize=7.8, y=0.01)
+    fig.supxlabel("difference from the reported value (points)", fontsize=7.8, y=0.01)   # the reading of the marks is in the figure legend
     handles = [Line2D([0], [0], marker=mk, color=col, lw=0, ms=5.5, mec="#1D2321", mew=0.5, label=lab) for arm, lab, col, mk in ARMS]
     fig.legend(handles=handles, loc="upper center", ncol=3, fontsize=7.2, frameon=False, bbox_to_anchor=(0.5, 0.995))
     fig.tight_layout(rect=(0, 0.04, 1, 0.93))

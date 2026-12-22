@@ -413,7 +413,7 @@ Census time-to-loss numbers use the vendors' published retirement dates as the e
 | 2 web interface only (no API snapshot) | Tier B triage, ineligible reasons | 56 | 766 | 7.3 | results produced in a chat interface with no dated API snapshot | run through the API with a dated snapshot, or record interface version and date with the transcripts |
 | 2 web interface only (no API snapshot) | Tier A blocked cards | 4 | 33 | 12.1 |  | same |
 | 1 identifier retired (access lost) | Tier B triage, ineligible reasons (mixed with mode 3) | 465 | 766 | 60.7 | the reported number is not from a still-callable model, or is given only in a figure; the triage code does not separate the two | dated snapshot identifier and fingerprint distribution in the paper; request-response logs deposited |
-| 3 procedure under-reported (prompt, settings, item list) | Tier B triage, ineligible reasons | 125 | 766 | 16.3 | prompt not printed | verbatim prompts, decoding parameters and item identifiers deposited |
+| 3 procedure under-reported (prompt, settings, item list) | Tier B triage, ineligible reasons | 125 | 766 | 16.3 | prompt not printed | verbatim prompts, batching order, decoding parameters and item identifiers deposited |
 | 3 procedure under-reported (prompt, settings, item list) | Tier B configurations needing a human | 22 | 130 | 16.9 | prompt not printed or items only in a PDF among the eligible papers not executed | same |
 | 3 procedure under-reported (prompt, settings, item list) | Tier B deviations after triage | 2 | 20 | 10 | deviations traced to an unreported step (prompt wording, label mapping) among the 20 deviated papers | same |
 | 4 data unavailable, gated or licence-uncertain | Tier B triage, ineligible reasons | 136 | 766 | 17.8 |  | items or their hashes deposited; licence recorded at submission |
@@ -571,51 +571,51 @@ Census time-to-loss numbers use the vendors' published retirement dates as the e
 
 | transform | covariate | chi2 | df | p | correlation_with_time | direction |
 |---|---|---|---|---|---|---|
-| km | any Anthropic model | 843,813.6 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| km | any Google model | 162,651.0 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| km | field: Medicine | 447,945.9 | 1 | <0.001 | 0.2 | hazard ratio rises with time since publication |
-| km | field: Social Sciences | 547,669.9 | 1 | <0.001 | 0.2 | hazard ratio rises with time since publication |
-| km | field: Engineering | 474,119.2 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| km | field: Decision Sciences | 644,327.0 | 1 | <0.001 | 0.2 | hazard ratio rises with time since publication |
-| km | field: Psychology | 96,462.5 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| km | field: other | 466,998.3 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| km | published 2022 | 132,197.0 | 1 | <0.001 | -0.1 | hazard ratio falls with time since publication |
-| km | published 2023 | 1,171,352.9 | 1 | <0.001 | -0.2 | hazard ratio falls with time since publication |
-| km | published 2025 | 1,345,932.4 | 1 | <0.001 | 0.2 | hazard ratio rises with time since publication |
-| km | published 2026 | 1,226,873.9 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| km | preprint | 309.8 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
-| km | log(1 + citations) | 971,895.7 | 1 | <0.001 | -0.1 | hazard ratio falls with time since publication |
-| km | GLOBAL | 2,416,705.0 | 14 | <0.001 |  |  |
-| rank | any Anthropic model | 838,944.8 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| rank | any Google model | 161,935.8 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| rank | field: Medicine | 450,335.9 | 1 | <0.001 | 0.2 | hazard ratio rises with time since publication |
-| rank | field: Social Sciences | 550,389.8 | 1 | <0.001 | 0.2 | hazard ratio rises with time since publication |
-| rank | field: Engineering | 475,641.2 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| rank | field: Decision Sciences | 642,513.2 | 1 | <0.001 | 0.2 | hazard ratio rises with time since publication |
-| rank | field: Psychology | 96,717.7 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| rank | field: other | 468,096.3 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| rank | published 2022 | 132,118.6 | 1 | <0.001 | -0.1 | hazard ratio falls with time since publication |
-| rank | published 2023 | 1,170,780.0 | 1 | <0.001 | -0.2 | hazard ratio falls with time since publication |
-| rank | published 2025 | 1,345,752.0 | 1 | <0.001 | 0.2 | hazard ratio rises with time since publication |
-| rank | published 2026 | 1,225,712.1 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| rank | preprint | 198.1 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
-| rank | log(1 + citations) | 972,015.1 | 1 | <0.001 | -0.1 | hazard ratio falls with time since publication |
-| rank | GLOBAL | 2,415,707.1 | 14 | <0.001 |  |  |
-| identity | any Anthropic model | 737,301.2 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| identity | any Google model | 112,251.8 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| identity | field: Medicine | 351,053.2 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| identity | field: Social Sciences | 496,309.0 | 1 | <0.001 | 0.2 | hazard ratio rises with time since publication |
-| identity | field: Engineering | 281,248.2 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| identity | field: Decision Sciences | 912,402.2 | 1 | <0.001 | 0.2 | hazard ratio rises with time since publication |
-| identity | field: Psychology | 24,118.4 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| identity | field: other | 262,436.7 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| identity | published 2022 | 384,677.6 | 1 | <0.001 | -0.2 | hazard ratio falls with time since publication |
-| identity | published 2023 | 1,909,585.1 | 1 | <0.001 | -0.3 | hazard ratio falls with time since publication |
-| identity | published 2025 | 984,846.9 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| identity | published 2026 | 730,825.4 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
-| identity | preprint | 8,116.5 | 1 | <0.001 | -0.0 | hazard ratio falls with time since publication |
-| identity | log(1 + citations) | 723,045.1 | 1 | <0.001 | -0.1 | hazard ratio falls with time since publication |
-| identity | GLOBAL | 2,660,359.4 | 14 | <0.001 |  |  |
+| km | any Anthropic model | 170.7 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
+| km | any Google model | 22.1 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| km | field: Medicine | 99.1 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| km | field: Social Sciences | 13.1 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| km | field: Engineering | 31.3 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| km | field: Decision Sciences | 7.6 | 1 | 0.006 | 0.0 | hazard ratio rises with time since publication |
+| km | field: Psychology | 18.8 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| km | field: other | 103.2 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| km | published 2022 | 0.7 | 1 | 0.396 | -0.0 | hazard ratio falls with time since publication |
+| km | published 2023 | 1,711.7 | 1 | <0.001 | -0.2 | hazard ratio falls with time since publication |
+| km | published 2025 | 607.0 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
+| km | published 2026 | 592.8 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
+| km | preprint | 51.8 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| km | log(1 + citations) | 0.0 | 1 | 0.916 | 0.0 | hazard ratio rises with time since publication |
+| km | GLOBAL | 3,832.0 | 14 | <0.001 |  |  |
+| rank | any Anthropic model | 166.8 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
+| rank | any Google model | 22.2 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| rank | field: Medicine | 92.4 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| rank | field: Social Sciences | 12.3 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| rank | field: Engineering | 29.8 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| rank | field: Decision Sciences | 7.3 | 1 | 0.007 | 0.0 | hazard ratio rises with time since publication |
+| rank | field: Psychology | 18.0 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| rank | field: other | 98.0 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| rank | published 2022 | 0.8 | 1 | 0.380 | -0.0 | hazard ratio falls with time since publication |
+| rank | published 2023 | 1,700.1 | 1 | <0.001 | -0.2 | hazard ratio falls with time since publication |
+| rank | published 2025 | 611.9 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
+| rank | published 2026 | 599.1 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
+| rank | preprint | 41.1 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| rank | log(1 + citations) | 0.0 | 1 | 0.978 | -0.0 | hazard ratio falls with time since publication |
+| rank | GLOBAL | 3,822.9 | 14 | <0.001 |  |  |
+| identity | any Anthropic model | 177.1 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
+| identity | any Google model | 10.1 | 1 | 0.002 | 0.0 | hazard ratio rises with time since publication |
+| identity | field: Medicine | 64.7 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| identity | field: Social Sciences | 11.2 | 1 | 0.001 | 0.0 | hazard ratio rises with time since publication |
+| identity | field: Engineering | 27.5 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| identity | field: Decision Sciences | 5.3 | 1 | 0.022 | 0.0 | hazard ratio rises with time since publication |
+| identity | field: Psychology | 17.7 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| identity | field: other | 82.3 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| identity | published 2022 | 16.2 | 1 | <0.001 | -0.0 | hazard ratio falls with time since publication |
+| identity | published 2023 | 3,670.3 | 1 | <0.001 | -0.3 | hazard ratio falls with time since publication |
+| identity | published 2025 | 176.6 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
+| identity | published 2026 | 140.2 | 1 | <0.001 | 0.1 | hazard ratio rises with time since publication |
+| identity | preprint | 22.2 | 1 | <0.001 | 0.0 | hazard ratio rises with time since publication |
+| identity | log(1 + citations) | 1.4 | 1 | 0.245 | 0.0 | hazard ratio rises with time since publication |
+| identity | GLOBAL | 5,174.1 | 14 | <0.001 |  |  |
 
 ## Table S22. Stratified Cox models: baseline hazard per publication year, per vendor group, and per year x vendor group (covariates that define the strata are dropped)
 
@@ -1220,3 +1220,84 @@ Census time-to-loss numbers use the vendors' published retirement dates as the e
 | non-reasoning successor | 48 | 47.9 | 54.2 | 29.2 | 47.9 | 35.4 | 19 | 47.4 | 2 | 50 | 1 | 0.0 | 26 | 50 | 19 | 47.4 | 40 | 52.5 | 52.5 | 0.8 |
 | open-weight model | 64 | 70.3 | 57.8 | 39.1 | 64.1 | 35.9 | 33 | 78.8 | 3 | 33.3 | 1 | 100 | 27 | 63 | 33 | 78.8 | 52 | 59.6 | 59.6 | 0.6 |
 | other vendor | 66 | 66.7 | 57.6 | 47 | 59.1 | 48.5 | 35 | 71.4 | 3 | 66.7 | 1 | 100 | 27 | 59.3 | 35 | 71.4 | 54 | 59.3 | 57.4 | 0.6 |
+
+## Table S50. Item-level agreement between the pre-retirement run and each successor condition, for the 39 prompt-level classification and multiple-choice papers whose parsed answers are discrete labels: papers, median and interquartile range of the share of items whose answer changes (seed 0 on the original model against seed 0 on the successor), the same share between two seeds on the original model, papers above 10% and 20%, and the largest shift of the share of one label; all matched papers and three subsets (scripts/instrument_use_tables.py; one row per paper and condition in data/instrument_use/item_agreement.csv).
+
+| condition | papers_included | papers | items_changed_median_pct | items_changed_iqr | same_model_repeat_median_pct | papers_over_10pct_changed | papers_over_20pct_changed | largest_label_share_shift_median_pts | papers_share_shift_over_5pts | papers_share_shift_over_10pts |
+|---|---|---|---|---|---|---|---|---|---|---|
+| designated replacement | all matched papers | 37 | 18 | 6.2-29.7 | 3.5 | 23 | 14 | 5.2 | 19 | 11 |
+| designated replacement | aggregate score in the reproduced class against the original-model run | 14 | 5.2 | 1.2-10.8 | 2.1 | 3 | 1 | 1.2 | 3 | 2 |
+| designated replacement | aggregate score in the deviated class against the original-model run | 18 | 24.9 | 17.9-40.0 | 3.6 | 17 | 12 | 8.2 | 13 | 8 |
+| designated replacement | under 5% of items unparsed | 36 | 17.6 | 5.7-27.3 | 3.5 | 22 | 13 | 5.1 | 18 | 10 |
+| gpt-4.1 | all matched papers | 24 | 16.8 | 9.4-26.9 | 3.4 | 18 | 10 | 8.9 | 14 | 11 |
+| gpt-4.1 | aggregate score in the reproduced class against the original-model run | 10 | 13 | 7.0-17.5 | 2.9 | 6 | 1 | 4.2 | 3 | 2 |
+| gpt-4.1 | aggregate score in the deviated class against the original-model run | 11 | 23.1 | 12.1-27.0 | 3.5 | 10 | 7 | 13.6 | 9 | 7 |
+| gpt-4.1 | under 5% of items unparsed | 24 | 16.8 | 9.4-26.9 | 3.4 | 18 | 10 | 8.9 | 14 | 11 |
+| Llama 3.3 70B | all matched papers | 34 | 17.4 | 12.5-31.9 | 3.5 | 27 | 14 | 6.3 | 20 | 8 |
+| Llama 3.3 70B | aggregate score in the reproduced class against the original-model run | 16 | 13.9 | 4.3-23.0 | 3.5 | 11 | 4 | 4.8 | 7 | 3 |
+| Llama 3.3 70B | aggregate score in the deviated class against the original-model run | 12 | 23.9 | 17.4-31.9 | 3.0 | 11 | 8 | 7.0 | 10 | 3 |
+| Llama 3.3 70B | under 5% of items unparsed | 31 | 16 | 11.9-24.8 | 3.4 | 24 | 11 | 6.0 | 17 | 6 |
+| Gemini 3.8 Flash | all matched papers | 34 | 19.4 | 6.9-26.4 | 3.5 | 24 | 16 | 5.7 | 17 | 13 |
+| Gemini 3.8 Flash | aggregate score in the reproduced class against the original-model run | 9 | 5.6 | 1.9-19.3 | 2.5 | 3 | 2 | 1.5 | 2 | 2 |
+| Gemini 3.8 Flash | aggregate score in the deviated class against the original-model run | 18 | 22.9 | 18.6-34.3 | 3.8 | 17 | 12 | 9.6 | 13 | 9 |
+| Gemini 3.8 Flash | under 5% of items unparsed | 33 | 19.2 | 6.7-25.6 | 3.5 | 23 | 15 | 4.6 | 16 | 12 |
+
+## Table S51. Inspection of the eleven Zenodo deposits that looked re-codable from their file lists (22 December 2026): the labelling model, its status and the vendor's designated replacement on that date, whether the deposit holds the input texts, the prompt and the labels, and the verdict. Nine were downloaded and read; two larger ones were not.
+
+| zenodo_record | deposit | labelling_model | model_status_on_2026-12-22 | vendor_replacement | input_in_deposit | prompt_in_deposit | labels_in_deposit | verdict | note |
+|---|---|---|---|---|---|---|---|---|---|
+| record 22061933 | Jordanian restaurant reviews | claude-sonnet-4-6 | active (not sooner than 2027-02-17) | none designated | yes (8671 review texts) | yes (codebook and the script that sent it) | yes | exact | request rebuilt from the deposited script; original model still served, so a same-model re-run is possible |
+| record 23744764 | PrivacyPR pull-request judge | gemini-2.5-flash-lite | active (no shutdown date) | none designated | partly (diff text replaced by SHA-256 digests; author names and e-mails removed) | yes (system and task prompt and the calling code) | yes | exact after restoring diffs | diffs restored from the GitHub REST API and checked against the deposited digests; author fields stay empty |
+| record 21045847 | Reddit stigma phenotypes | gpt-4o | deprecated (shutdown 2027-01-14) | gpt-6-luna | no (post identifiers only; text withheld) | no | yes | not re-codable | texts would have to be collected again from Reddit |
+| record 19013449 | YouTube comments on precision fermentation | gpt-4o | deprecated (shutdown 2027-01-14) | gpt-6-luna | no (comment identifiers only; text withheld under the YouTube API policy) | no | yes | not re-codable | texts need the YouTube Data API |
+| record 17674908 | SEMODS software-engineering models | gemini-2.0-flash | shut down 2026-06-01 | gemini-3.6-flash | no (model cards were read from Hugging Face at run time) | yes (prompt files and notebooks) | yes | not re-codable as deposited | cards can be fetched again but may have changed and carry no digest |
+| record 21442628 | SBIE bibliometric topics | gpt-5-mini | shut down 2026-12-11 | gpt-6.1-terra | yes (title and abstract) | no (README points to the article) | yes | prompt to be reconstructed | original model gone, so prompt and model effects cannot be separated |
+| record 15084388 | FactSpan claims | gpt-3.5-turbo | shut down 2026-10-23 | gpt-5.6-terra | yes (claim text) | no (single CSV) | yes | prompt to be reconstructed | original model gone |
+| record 19076798 | Spain job exposure to AI | gemini-2.5-pro | deprecated; endpoint routes to gemini-3.8-flash since 2026-12-01 | gemini-3.8-flash | yes (occupation titles) | no (rubric described in the PDF, not verbatim) | yes (0-10 scores, later corrected by hand) | prompt to be reconstructed | scores were post-processed |
+| record 11627821 | UniTox drug toxicity | gpt-4o | deprecated (shutdown 2027-01-14) | gpt-6-luna | no (FDA label text not included; the model's own summaries are) | no (single CSV) | yes | prompt to be reconstructed | only the second step (summary to rating) could be repeated, with a prompt taken from the article |
+| record 14128996 | How do ML models change (commits) | gemini-2.5-flash | deprecated; endpoint routes to gemini-3.5-flash-lite since 2026-12-01 | gemini-3.5-flash-lite | not downloaded (608 MB) |  |  | not downloaded |  |
+| record 19467016 | Rhetoric of Division (US Congress speeches) | ensemble (Gemini / GPT-5 Nano / Grok) | mixed | mixed | not downloaded (729 MB) |  |  | not downloaded |  |
+
+## Table S52. Instrument-use cases: share of labels that change between runs, with bootstrap 95% intervals (2,000 resamples) and Cohen's kappa where computed. Restaurant reviews: controls on Claude Sonnet 4.6 over 1,171 reviews (120 for one review per call) and comparisons over all 8,671 reviews; Claude Sonnet 5.6 is a newer model of the same family, not a vendor-designated replacement. Pull-request judge: the 293 sampled pull requests answered in every run; author names and e-mail addresses had been removed from the deposited records (scripts/instrument_use_tables.py).
+
+| deposit | set | comparison | label | n | changed_pct | ci95 | cohen_kappa |
+|---|---|---|---|---|---|---|---|
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | same calls, sent twice | theme | 1,171 | 3.3 | 2.39-4.44 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | same calls, order of the 30 reviews inside each call shuffled | theme | 1,171 | 12.6 | 10.85-14.47 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | same reviews regrouped into other calls (mean of the 10 pairs of 5 groupings) | theme | 1,171 | 15.0 | 13.69-16.35 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | one review per call against a 30-review call (mean of 5 groupings) | theme | 120 | 19.5 | 14.0-25.0 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | label not the same in all 5 groupings | theme | 1,171 | 29.2 | 26.73-31.77 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | same reviews regrouped: lowest and highest of the 10 pairs | theme | 1,171 |  | 13.07-16.57 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | same calls, sent twice | aspect | 1,171 | 3.9 | 2.9-5.04 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | same calls, order of the 30 reviews inside each call shuffled | aspect | 1,171 | 12.6 | 10.72-14.43 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | same reviews regrouped into other calls (mean of the 10 pairs of 5 groupings) | aspect | 1,171 | 14.8 | 13.61-16.25 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | one review per call against a 30-review call (mean of 5 groupings) | aspect | 120 | 13.7 | 9.5-17.83 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | label not the same in all 5 groupings | aspect | 1,171 | 28.5 | 26.05-31.17 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | same reviews regrouped: lowest and highest of the 10 pairs | aspect | 1,171 |  | 13.75-16.05 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | same calls, sent twice | sentiment | 1,171 | 0.5 | 0.17-1.02 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | same calls, order of the 30 reviews inside each call shuffled | sentiment | 1,171 | 1.2 | 0.64-1.79 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | same reviews regrouped into other calls (mean of the 10 pairs of 5 groupings) | sentiment | 1,171 | 1.7 | 1.18-2.25 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | one review per call against a 30-review call (mean of 5 groupings) | sentiment | 120 | 1.3 | 0.17-2.83 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | label not the same in all 5 groupings | sentiment | 1,171 | 3.4 | 2.39-4.53 |  |
+| restaurant reviews (Zenodo 22061933) | Claude Sonnet 4.6 controls | same reviews regrouped: lowest and highest of the 10 pairs | sentiment | 1,171 |  | 1.45-2.05 |  |
+| restaurant reviews (Zenodo 22061933) | all reviews | deposited labels against a Claude Sonnet 4.6 re-run | theme | 8,671 | 17.9 | 16.78-19.12 | 0.8 |
+| restaurant reviews (Zenodo 22061933) | all reviews | deposited labels against a Claude Sonnet 4.6 re-run | aspect | 8,671 | 16.5 | 15.36-17.76 | 0.7 |
+| restaurant reviews (Zenodo 22061933) | all reviews | deposited labels against a Claude Sonnet 4.6 re-run | sentiment | 8,671 | 2.5 | 2.08-2.87 | 1.0 |
+| restaurant reviews (Zenodo 22061933) | all reviews | Claude Sonnet 4.6 against Claude Sonnet 5.6, identical calls | theme | 8,671 | 24.8 | 23.54-26.03 | 0.7 |
+| restaurant reviews (Zenodo 22061933) | all reviews | Claude Sonnet 4.6 against Claude Sonnet 5.6, identical calls | aspect | 8,671 | 17.7 | 16.68-18.86 | 0.7 |
+| restaurant reviews (Zenodo 22061933) | all reviews | Claude Sonnet 4.6 against Claude Sonnet 5.6, identical calls | sentiment | 8,671 | 4.7 | 4.2-5.26 | 0.9 |
+| restaurant reviews (Zenodo 22061933) | all reviews | deposited labels against Claude Sonnet 5.6 | theme | 8,671 | 26.6 | 25.32-27.87 | 0.7 |
+| restaurant reviews (Zenodo 22061933) | all reviews | deposited labels against Claude Sonnet 5.6 | aspect | 8,671 | 19.4 | 18.3-20.47 | 0.7 |
+| restaurant reviews (Zenodo 22061933) | all reviews | deposited labels against Claude Sonnet 5.6 | sentiment | 8,671 | 5.1 | 4.55-5.62 | 0.9 |
+| pull-request judge (PrivacyPR, Zenodo 23744764) | sampled pull requests | deposited judgments against a Gemini 2.5 Flash-Lite re-run | is_privacy_related | 293 | 4.1 | 2.0-6.5 |  |
+| pull-request judge (PrivacyPR, Zenodo 23744764) | sampled pull requests | deposited judgments against a Gemini 2.5 Flash-Lite re-run | privacy fix at confidence 5 | 293 | 13.3 | 9.6-17.4 |  |
+| pull-request judge (PrivacyPR, Zenodo 23744764) | judged a fix in both | deposited judgments against a Gemini 2.5 Flash-Lite re-run | where_is_the_fix | 127 | 4.7 |  |  |
+| pull-request judge (PrivacyPR, Zenodo 23744764) | judged a fix in both | deposited judgments against a Gemini 2.5 Flash-Lite re-run | fix_type (set of types) | 127 | 45.7 |  |  |
+| pull-request judge (PrivacyPR, Zenodo 23744764) | sampled pull requests | deposited judgments against Gemini 3.5 Flash-Lite | is_privacy_related | 293 | 6.1 | 3.4-8.9 |  |
+| pull-request judge (PrivacyPR, Zenodo 23744764) | sampled pull requests | deposited judgments against Gemini 3.5 Flash-Lite | privacy fix at confidence 5 | 293 | 11.3 | 7.8-15.0 |  |
+| pull-request judge (PrivacyPR, Zenodo 23744764) | judged a fix in both | deposited judgments against Gemini 3.5 Flash-Lite | where_is_the_fix | 119 | 5.9 |  |  |
+| pull-request judge (PrivacyPR, Zenodo 23744764) | judged a fix in both | deposited judgments against Gemini 3.5 Flash-Lite | fix_type (set of types) | 119 | 75.6 |  |  |
+| pull-request judge (PrivacyPR, Zenodo 23744764) | sampled pull requests | Gemini 2.5 Flash-Lite against Gemini 3.5 Flash-Lite | is_privacy_related | 293 | 7.5 | 4.4-10.6 |  |
+| pull-request judge (PrivacyPR, Zenodo 23744764) | sampled pull requests | Gemini 2.5 Flash-Lite against Gemini 3.5 Flash-Lite | privacy fix at confidence 5 | 293 | 14.3 | 10.6-18.8 |  |
+| pull-request judge (PrivacyPR, Zenodo 23744764) | judged a fix in both | Gemini 2.5 Flash-Lite against Gemini 3.5 Flash-Lite | where_is_the_fix | 123 | 9.8 |  |  |
+| pull-request judge (PrivacyPR, Zenodo 23744764) | judged a fix in both | Gemini 2.5 Flash-Lite against Gemini 3.5 Flash-Lite | fix_type (set of types) | 123 | 72.4 |  |  |

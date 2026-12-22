@@ -1,46 +1,46 @@
 ﻿transform,covariate,chi2,df,p,correlation_with_time,direction
-km,any Anthropic model,843813.6432691271,1,0.0,0.147,hazard ratio rises with time since publication
-km,any Google model,162650.9992233967,1,0.0,0.079,hazard ratio rises with time since publication
-km,field: Medicine,447945.8620033549,1,0.0,0.162,hazard ratio rises with time since publication
-km,field: Social Sciences,547669.9457063363,1,0.0,0.174,hazard ratio rises with time since publication
-km,field: Engineering,474119.15437605383,1,0.0,0.131,hazard ratio rises with time since publication
-km,field: Decision Sciences,644326.9711395783,1,0.0,0.198,hazard ratio rises with time since publication
-km,field: Psychology,96462.4591856753,1,0.0,0.101,hazard ratio rises with time since publication
-km,field: other,466998.2699898448,1,0.0,0.130,hazard ratio rises with time since publication
-km,published 2022,132196.9590844112,1,0.0,-0.124,hazard ratio falls with time since publication
-km,published 2023,1171352.8707381324,1,0.0,-0.203,hazard ratio falls with time since publication
-km,published 2025,1345932.43059063,1,0.0,0.164,hazard ratio rises with time since publication
-km,published 2026,1226873.8535804928,1,0.0,0.137,hazard ratio rises with time since publication
-km,preprint,309.81254825421456,1,2.399163424496294e-69,0.008,hazard ratio rises with time since publication
-km,log(1 + citations),971895.6980764956,1,0.0,-0.146,hazard ratio falls with time since publication
-km,GLOBAL,2416705.0190368956,14,0.0,,
-rank,any Anthropic model,838944.7778004034,1,0.0,0.146,hazard ratio rises with time since publication
-rank,any Google model,161935.7722117729,1,0.0,0.079,hazard ratio rises with time since publication
-rank,field: Medicine,450335.9465076261,1,0.0,0.162,hazard ratio rises with time since publication
-rank,field: Social Sciences,550389.8328056916,1,0.0,0.174,hazard ratio rises with time since publication
-rank,field: Engineering,475641.18747148855,1,0.0,0.131,hazard ratio rises with time since publication
-rank,field: Decision Sciences,642513.162421469,1,0.0,0.198,hazard ratio rises with time since publication
-rank,field: Psychology,96717.72897682812,1,0.0,0.102,hazard ratio rises with time since publication
-rank,field: other,468096.3406740026,1,0.0,0.130,hazard ratio rises with time since publication
-rank,published 2022,132118.64784098227,1,0.0,-0.124,hazard ratio falls with time since publication
-rank,published 2023,1170779.9577607934,1,0.0,-0.203,hazard ratio falls with time since publication
-rank,published 2025,1345752.000571887,1,0.0,0.164,hazard ratio rises with time since publication
-rank,published 2026,1225712.1298794996,1,0.0,0.137,hazard ratio rises with time since publication
-rank,preprint,198.08147380006085,1,5.4765507294458545e-45,0.007,hazard ratio rises with time since publication
-rank,log(1 + citations),972015.0572975434,1,0.0,-0.146,hazard ratio falls with time since publication
-rank,GLOBAL,2415707.1137533593,14,0.0,,
-identity,any Anthropic model,737301.1527555458,1,0.0,0.137,hazard ratio rises with time since publication
-identity,any Google model,112251.76103286429,1,0.0,0.065,hazard ratio rises with time since publication
-identity,field: Medicine,351053.16154336673,1,0.0,0.143,hazard ratio rises with time since publication
-identity,field: Social Sciences,496309.0230797369,1,0.0,0.166,hazard ratio rises with time since publication
-identity,field: Engineering,281248.1876387797,1,0.0,0.101,hazard ratio rises with time since publication
-identity,field: Decision Sciences,912402.1942676267,1,0.0,0.236,hazard ratio rises with time since publication
-identity,field: Psychology,24118.445871373748,1,0.0,0.051,hazard ratio rises with time since publication
-identity,field: other,262436.69161572494,1,0.0,0.097,hazard ratio rises with time since publication
-identity,published 2022,384677.64766570256,1,0.0,-0.212,hazard ratio falls with time since publication
-identity,published 2023,1909585.0670008939,1,0.0,-0.259,hazard ratio falls with time since publication
-identity,published 2025,984846.8931826011,1,0.0,0.140,hazard ratio rises with time since publication
-identity,published 2026,730825.3521770127,1,0.0,0.106,hazard ratio rises with time since publication
-identity,preprint,8116.533545397534,1,0.0,-0.042,hazard ratio falls with time since publication
-identity,log(1 + citations),723045.0952846365,1,0.0,-0.126,hazard ratio falls with time since publication
-identity,GLOBAL,2660359.392239301,14,0.0,,
+km,any Anthropic model,170.71664686376195,1,5.159950620386795e-39,0.056,hazard ratio rises with time since publication
+km,any Google model,22.05458491102522,1,2.6500592984190033e-06,0.022,hazard ratio rises with time since publication
+km,field: Medicine,99.14417407516176,1,2.3477264598056016e-23,0.045,hazard ratio rises with time since publication
+km,field: Social Sciences,13.138198711868409,1,0.0002893358876577097,0.016,hazard ratio rises with time since publication
+km,field: Engineering,31.332569386631626,1,2.1740178483365865e-08,0.025,hazard ratio rises with time since publication
+km,field: Decision Sciences,7.61135205651341,1,0.005800197722469177,0.012,hazard ratio rises with time since publication
+km,field: Psychology,18.76191678327314,1,1.4809504247786565e-05,0.020,hazard ratio rises with time since publication
+km,field: other,103.21464536842868,1,3.0073474301414493e-24,0.045,hazard ratio rises with time since publication
+km,published 2022,0.7212126926081526,1,0.39574641189281323,-0.004,hazard ratio falls with time since publication
+km,published 2023,1711.698245406608,1,0.0,-0.177,hazard ratio falls with time since publication
+km,published 2025,606.9557178617475,1,5.139128048621165e-134,0.106,hazard ratio rises with time since publication
+km,published 2026,592.8101321553924,1,6.132931414870063e-131,0.105,hazard ratio rises with time since publication
+km,preprint,51.8343415226034,1,6.038633592281052e-13,0.032,hazard ratio rises with time since publication
+km,log(1 + citations),0.011143932818739186,1,0.915927632309343,0.000,hazard ratio rises with time since publication
+km,GLOBAL,3832.045589774364,14,0.0,,
+rank,any Anthropic model,166.77733348219775,1,3.7416884107573033e-38,0.055,hazard ratio rises with time since publication
+rank,any Google model,22.217518236132566,1,2.4344243952116816e-06,0.022,hazard ratio rises with time since publication
+rank,field: Medicine,92.4268588126886,1,6.985951756662062e-22,0.043,hazard ratio rises with time since publication
+rank,field: Social Sciences,12.256946942691416,1,0.0004635292715973625,0.016,hazard ratio rises with time since publication
+rank,field: Engineering,29.77948454805454,1,4.840876321827325e-08,0.025,hazard ratio rises with time since publication
+rank,field: Decision Sciences,7.334609088098868,1,0.0067639387720111995,0.012,hazard ratio rises with time since publication
+rank,field: Psychology,17.97678973010368,1,2.2361495236404323e-05,0.019,hazard ratio rises with time since publication
+rank,field: other,97.98091902150378,1,4.224335638233573e-23,0.044,hazard ratio rises with time since publication
+rank,published 2022,0.7698560802873358,1,0.3802615787194409,-0.004,hazard ratio falls with time since publication
+rank,published 2023,1700.0593671587199,1,0.0,-0.177,hazard ratio falls with time since publication
+rank,published 2025,611.86709125634,1,4.391914830672029e-135,0.106,hazard ratio rises with time since publication
+rank,published 2026,599.1302490226952,1,2.5880759513774507e-132,0.105,hazard ratio rises with time since publication
+rank,preprint,41.14583250466957,1,1.412841822126587e-10,0.028,hazard ratio rises with time since publication
+rank,log(1 + citations),0.000792884133430067,1,0.9775359768895597,-0.000,hazard ratio falls with time since publication
+rank,GLOBAL,3822.8841722816674,14,0.0,,
+identity,any Anthropic model,177.12335188676568,1,2.0584329658472066e-40,0.057,hazard ratio rises with time since publication
+identity,any Google model,10.059789978091139,1,0.001515405007445992,0.015,hazard ratio rises with time since publication
+identity,field: Medicine,64.67462115191776,1,8.834545222331881e-16,0.036,hazard ratio rises with time since publication
+identity,field: Social Sciences,11.166273611421829,1,0.0008329776626398964,0.015,hazard ratio rises with time since publication
+identity,field: Engineering,27.505355053275505,1,1.5666013946977054e-07,0.024,hazard ratio rises with time since publication
+identity,field: Decision Sciences,5.2816201426186105,1,0.021551684770055434,0.010,hazard ratio rises with time since publication
+identity,field: Psychology,17.682094967978973,1,2.6107255340915766e-05,0.019,hazard ratio rises with time since publication
+identity,field: other,82.32637009830715,1,1.153725580300692e-19,0.041,hazard ratio rises with time since publication
+identity,published 2022,16.1766207120948,1,5.7701893258377214e-05,-0.018,hazard ratio falls with time since publication
+identity,published 2023,3670.302870891764,1,0.0,-0.260,hazard ratio falls with time since publication
+identity,published 2025,176.56245574706003,1,2.7290716048786493e-40,0.057,hazard ratio rises with time since publication
+identity,published 2026,140.18197399473252,1,2.4289602910933755e-32,0.051,hazard ratio rises with time since publication
+identity,preprint,22.181644730964557,1,2.480337852658916e-06,0.021,hazard ratio rises with time since publication
+identity,log(1 + citations),1.3502023563972598,1,0.24524274370844615,0.005,hazard ratio rises with time since publication
+identity,GLOBAL,5174.094340521511,14,0.0,,

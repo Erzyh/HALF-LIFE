@@ -24,7 +24,8 @@ HALF = Path(__file__).resolve().parents[1]
 SCRIPTS = ["judgment_merge", "judgment_apply", "tiera_claims", "census_survival", "sensitivity", "cox_model", "cox_checks", "lifecycle_figure", "tierb_summary", "reexec_forest",
            "reexec_forest_by_category", "p3_summary", "p3_figure", "p3_figure_by_category", "p3_repeat_summary", "p3_bf16_summary", "p3_paraphrase_summary", "tiera_successor_summary", "p3_selection_bounds", "format_cases_summary", "census_extension", "claim_level_cases", "temperature_summary",
            "p3_agreement", "robustness_notes", "km_median_ci", "release_lag", "triage_audit", "flow_figure", "results_report", "coding_pilot_report", "coding_main_report",
-           "coding_executed_halflife", "rule_across_designs", "threshold_sensitivity", "judgment_first_return", "supp_tables"]
+           "coding_executed_halflife", "rule_across_designs", "threshold_sensitivity", "judgment_first_return",
+           "item_agreement", "item_agreement_summary", "instrument_use_tables", "supp_tables"]
 COMPARE = ["SUPPLEMENTARY_TABLES.md"]   # plus every data/*.csv that the scripts above touch
 
 

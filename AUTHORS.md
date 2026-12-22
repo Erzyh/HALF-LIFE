@@ -1,6 +1,6 @@
 # Authors
 
-*The half-life of science that depends on commercial language models*
+*Executable half-life and successor stability of research using commercial language models*
 
 <!-- ORCID column: <a href="https://orcid.org/XXXX"><img src="https://info.orcid.org/wp-content/uploads/2019/11/orcid_16x16.png" width="16" alt="ORCID"></a>
      Web column, one link per author: GitHub profile as a mid-grey mark (#8b949e), visible on both GitHub themes;

@@ -1,0 +1,130 @@
+﻿wid,task,arm,n_items,flip_pct,floor_pct,tvd_pts,max_share_shift_pts,label_most_shifted,unparsed_successor,delta_vs_baseline_pts,class_vs_baseline,title
+W4399317891,classification,designated replacement,52,0.0,0.7,0.0,0.0,answer,0,1.74,재현,OR-Bench: An Over-Refusal Benchmark for Large Language Models
+W4399317891,classification,gpt-4.1,189,24.3,0.7,20.1,-20.1,answer,0,12.23,편차,OR-Bench: An Over-Refusal Benchmark for Large Language Models
+W4399911213,classification,designated replacement,234,18.4,3.3,11.5,11.5,partially correct,0,4.36,재현,WikiContradict: A Benchmark for Evaluating LLMs on Real-World Knowledge Conflict
+W4399911213,classification,gpt-4.1,240,17.1,3.3,7.5,-7.5,incorrect,0,3.47,재현,WikiContradict: A Benchmark for Evaluating LLMs on Real-World Knowledge Conflict
+W4399911213,classification,Llama 3.3 70B,240,13.8,3.3,7.1,7.1,partially correct,0,3.89,재현,WikiContradict: A Benchmark for Evaluating LLMs on Real-World Knowledge Conflict
+W4399911213,classification,Gemini 3.8 Flash,240,19.6,3.3,15.4,15.4,partially correct,0,5.56,편차,WikiContradict: A Benchmark for Evaluating LLMs on Real-World Knowledge Conflict
+W4399911276,classification,designated replacement,173,85.0,12.8,54.3,-22.5,3,0,49.94,편차,Whiteboard-of-Thought: Thinking Step-by-Step Across Modalities
+W4399911276,classification,gpt-4.1,250,82.8,12.8,66.4,48.4,2,0,-4.8,근접,Whiteboard-of-Thought: Thinking Step-by-Step Across Modalities
+W4399911276,classification,Llama 3.3 70B,250,99.6,12.8,99.6,99.6,<unparsed>,250,-20.0,확인 필요,Whiteboard-of-Thought: Thinking Step-by-Step Across Modalities
+W4399911276,classification,Gemini 3.8 Flash,250,82.0,12.8,47.6,-17.2,3,0,60.0,편차,Whiteboard-of-Thought: Thinking Step-by-Step Across Modalities
+W4400375186,classification,designated replacement,136,31.6,1.5,22.8,-22.8,1,0,26.12,편차,CEB: Compositional Evaluation Benchmark for Fairness in Large Language Models
+W4400375186,classification,gpt-4.1,200,27.0,1.5,23.0,-23.0,1,0,15.0,편차,CEB: Compositional Evaluation Benchmark for Fairness in Large Language Models
+W4400611869,classification,designated replacement,176,19.3,3.7,3.4,3.4,fail,0,7.35,편차,Lynx: An Open Source Hallucination Evaluation Model
+W4400611869,classification,gpt-4.1,134,16.4,3.7,4.5,-4.5,fail,0,-0.22,재현,Lynx: An Open Source Hallucination Evaluation Model
+W4400611869,classification,Llama 3.3 70B,299,22.4,3.7,11.7,-11.7,fail,6,-11.11,편차,Lynx: An Open Source Hallucination Evaluation Model
+W4400611869,classification,Gemini 3.8 Flash,325,16.3,3.7,4.6,4.6,fail,0,4.85,근접,Lynx: An Open Source Hallucination Evaluation Model
+W4401545735,classification,designated replacement,1841,8.3,0.6,4.7,-4.4,neutral,0,-0.18,재현,Designing Heterogeneous LLM Agents for Financial Sentiment Analysis
+W4401545735,classification,gpt-4.1,2264,7.3,0.6,3.3,-3.1,neutral,1,-0.29,재현,Designing Heterogeneous LLM Agents for Financial Sentiment Analysis
+W4401545735,classification,Llama 3.3 70B,2264,17.5,0.6,16.1,-16.1,neutral,8,-11.96,편차,Designing Heterogeneous LLM Agents for Financial Sentiment Analysis
+W4401545735,classification,Gemini 3.8 Flash,2264,7.5,0.6,0.3,0.3,positive,2,4.08,근접,Designing Heterogeneous LLM Agents for Financial Sentiment Analysis
+W4402345509,mcq,designated replacement,143,82.5,1.5,12.6,9.1,a,0,40.78,편차,LAB-Bench: Measuring Capabilities of Language Models for Biology Research
+W4402345509,mcq,gpt-4.1,199,71.4,1.5,17.6,13.6,a,0,26.13,편차,LAB-Bench: Measuring Capabilities of Language Models for Biology Research
+W4402345509,mcq,Llama 3.3 70B,199,58.8,1.5,8.0,-4.5,e,0,19.1,편차,LAB-Bench: Measuring Capabilities of Language Models for Biology Research
+W4402345509,mcq,Gemini 3.8 Flash,199,76.4,1.5,7.5,4.5,a,2,36.18,편차,LAB-Bench: Measuring Capabilities of Language Models for Biology Research
+W4403556032,mcq,designated replacement,1213,70.2,4.1,63.1,63.1,<unparsed>,774,-46.07,확인 필요,Enhancing Healthcare LLM Trust with Atypical Presentations Recalibration
+W4403556032,mcq,Llama 3.3 70B,1272,61.2,4.1,54.6,54.6,<unparsed>,704,-38.81,확인 필요,Enhancing Healthcare LLM Trust with Atypical Presentations Recalibration
+W4403556032,mcq,Gemini 3.8 Flash,1272,19.2,4.1,2.4,1.2,<unparsed>,24,13.78,편차,Enhancing Healthcare LLM Trust with Atypical Presentations Recalibration
+W4403574994,mcq,designated replacement,133,36.1,4.5,9.8,6.0,a,0,9.45,재현,Measuring Spiritual Values and Bias of Large Language Models
+W4403574994,mcq,gpt-4.1,133,36.1,4.5,14.3,12.0,a,0,6.27,재현,Measuring Spiritual Values and Bias of Large Language Models
+W4403574994,mcq,Llama 3.3 70B,133,52.6,4.5,42.9,-37.6,c,0,11.03,재현,Measuring Spiritual Values and Bias of Large Language Models
+W4403574994,mcq,Gemini 3.8 Flash,133,42.1,4.5,36.8,33.8,c,2,3.94,근접,Measuring Spiritual Values and Bias of Large Language Models
+W4403580619,classification,designated replacement,1816,40.6,3.8,29.7,-29.7,immoral,0,5.32,편차,Evaluating Gender Bias of LLMs in Making Morality Judgements
+W4403580619,classification,gpt-4.1,1816,37.1,3.8,28.9,-28.9,immoral,0,4.44,근접,Evaluating Gender Bias of LLMs in Making Morality Judgements
+W4403885225,classification,designated replacement,871,7.0,,0.8,0.8,a,0,6.08,편차,Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge
+W4403885225,classification,gpt-4.1,1000,4.0,,3.7,3.7,a,0,6.4,편차,Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge
+W4403885225,classification,Llama 3.3 70B,1000,4.3,,2.5,2.5,a,1,4.4,근접,Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge
+W4403885225,classification,Gemini 3.8 Flash,1000,7.1,,1.1,1.1,a,0,5.2,편차,Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge
+W4404314294,mcq,designated replacement,535,13.6,3.5,2.1,-1.5,d,1,10.06,편차,DisasterQA: A Benchmark for Assessing the performance of LLMs in Disaster Respon
+W4404314294,mcq,gpt-4.1,356,10.4,3.5,3.1,2.5,a,1,5.43,편차,DisasterQA: A Benchmark for Assessing the performance of LLMs in Disaster Respon
+W4404314294,mcq,Llama 3.3 70B,707,11.9,3.5,2.8,1.4,a,5,2.15,재현,DisasterQA: A Benchmark for Assessing the performance of LLMs in Disaster Respon
+W4404314294,mcq,Gemini 3.8 Flash,707,15.1,3.5,2.4,2.1,a,2,8.18,편차,DisasterQA: A Benchmark for Assessing the performance of LLMs in Disaster Respon
+W4404781158,mcq,designated replacement,233,16.7,7.5,5.2,-5.2,b,0,10.18,편차,MultiPragEval: Multilingual Pragmatic Evaluation of Large Language Models
+W4404781158,mcq,gpt-4.1,240,30.4,7.5,20.4,18.3,a,0,-9.86,편차,MultiPragEval: Multilingual Pragmatic Evaluation of Large Language Models
+W4404781158,mcq,Llama 3.3 70B,240,18.8,7.5,5.4,-4.6,e,0,0.14,재현,MultiPragEval: Multilingual Pragmatic Evaluation of Large Language Models
+W4404781158,mcq,Gemini 3.8 Flash,240,21.7,7.5,8.3,-7.9,b,0,11.81,편차,MultiPragEval: Multilingual Pragmatic Evaluation of Large Language Models
+W4404782525,classification,designated replacement,500,32.4,2.2,29.2,-29.2,unanswerable,0,16.87,편차,Characterizing LLM Abstention Behavior in Science QA with Context Perturbations
+W4404782525,classification,gpt-4.1,500,26.8,2.2,25.2,-25.2,unanswerable,0,13.87,편차,Characterizing LLM Abstention Behavior in Science QA with Context Perturbations
+W4404782525,classification,Llama 3.3 70B,500,31.8,2.2,29.8,-29.8,unanswerable,0,14.27,편차,Characterizing LLM Abstention Behavior in Science QA with Context Perturbations
+W4404782525,classification,Gemini 3.8 Flash,500,24.0,2.2,7.0,-7.0,unanswerable,0,6.67,편차,Characterizing LLM Abstention Behavior in Science QA with Context Perturbations
+W4406058598,classification,designated replacement,867,4.8,1.0,0.5,-0.5,neutral,0,1.6,재현,Halu-J: Critique-Based Hallucination Judge
+W4406058598,classification,gpt-4.1,1027,2.5,1.0,0.3,0.3,true,0,-0.06,재현,Halu-J: Critique-Based Hallucination Judge
+W4406058598,classification,Llama 3.3 70B,1238,3.4,1.0,0.7,-0.7,false,0,0.22,재현,Halu-J: Critique-Based Hallucination Judge
+W4406058598,classification,Gemini 3.8 Flash,1238,3.9,1.0,1.1,-1.1,neutral,0,1.27,재현,Halu-J: Critique-Based Hallucination Judge
+W4410110677,classification,designated replacement,249,1.6,,0.8,-0.8,<unparsed>,0,0.81,재현,Large Language Models for Supporting Clear Writing and Detecting Spin in Randomi
+W4410110677,classification,Llama 3.3 70B,249,2.8,,1.2,1.2,negative,0,-0.39,재현,Large Language Models for Supporting Clear Writing and Detecting Spin in Randomi
+W4410110677,classification,Gemini 3.8 Flash,249,2.0,,0.8,-0.8,<unparsed>,0,1.21,재현,Large Language Models for Supporting Clear Writing and Detecting Spin in Randomi
+W4411112894,classification,designated replacement,304,11.2,7.9,4.9,4.9,not biased,0,7.98,편차,The Promises and Pitfalls of LLM Annotations in Dataset Labeling: a Case Study o
+W4411112894,classification,gpt-4.1,430,12.1,7.9,9.8,-9.8,biased,0,8.76,편차,The Promises and Pitfalls of LLM Annotations in Dataset Labeling: a Case Study o
+W4411112894,classification,Llama 3.3 70B,761,12.7,7.9,3.9,3.9,not biased,0,3.44,근접,The Promises and Pitfalls of LLM Annotations in Dataset Labeling: a Case Study o
+W4411112894,classification,Gemini 3.8 Flash,525,16.8,7.9,13.7,13.7,not biased,0,14.46,편차,The Promises and Pitfalls of LLM Annotations in Dataset Labeling: a Case Study o
+W4411119263,classification,gpt-4.1,2060,9.1,1.7,4.2,-4.2,a,0,2.48,재현,ReIFE: Re-evaluating Instruction-Following Evaluation
+W4411119343,classification,designated replacement,394,5.3,,0.8,0.8,no,0,-0.76,재현,Are LLM-Judges Robust to Expressions of Uncertainty? Investigating the effect of
+W4411119343,classification,gpt-4.1,394,6.3,,0.3,0.3,no,0,-0.25,재현,Are LLM-Judges Robust to Expressions of Uncertainty? Investigating the effect of
+W4411119343,classification,Llama 3.3 70B,394,7.1,,3.0,-3.0,no,0,3.05,재현,Are LLM-Judges Robust to Expressions of Uncertainty? Investigating the effect of
+W4411119343,classification,Gemini 3.8 Flash,394,5.6,,2.5,-2.5,no,0,2.54,재현,Are LLM-Judges Robust to Expressions of Uncertainty? Investigating the effect of
+W4411119490,classification,gpt-4.1,3000,22.1,,19.0,-19.0,not ok,0,10.34,편차,Are We Done with MMLU?
+W4411119711,classification,designated replacement,750,18.0,,7.1,7.1,no,0,3.96,근접,FaithBench: A Diverse Hallucination Benchmark for Summarization by Modern LLMs
+W4411119711,classification,gpt-4.1,750,12.0,,4.3,-4.3,no,0,-0.67,재현,FaithBench: A Diverse Hallucination Benchmark for Summarization by Modern LLMs
+W4411119711,classification,Llama 3.3 70B,750,13.9,,2.1,2.1,no,0,1.26,재현,FaithBench: A Diverse Hallucination Benchmark for Summarization by Modern LLMs
+W4411119711,classification,Gemini 3.8 Flash,750,25.9,,17.3,-17.3,yes,24,4.32,근접,FaithBench: A Diverse Hallucination Benchmark for Summarization by Modern LLMs
+W4412888118,mcq,designated replacement,31,3.2,0.0,3.2,3.2,a,0,3.23,근접,Nunchi-Bench: Benchmarking Language Models on Cultural Reasoning with a Focus on
+W4412888118,mcq,gpt-4.1,31,3.2,0.0,3.2,3.2,a,0,3.23,근접,Nunchi-Bench: Benchmarking Language Models on Cultural Reasoning with a Focus on
+W4412888118,mcq,Llama 3.3 70B,31,12.9,0.0,9.7,-9.7,a,0,-12.9,재현,Nunchi-Bench: Benchmarking Language Models on Cultural Reasoning with a Focus on
+W4412888118,mcq,Gemini 3.8 Flash,31,3.2,0.0,3.2,3.2,a,0,3.23,근접,Nunchi-Bench: Benchmarking Language Models on Cultural Reasoning with a Focus on
+W4414494504,mcq,designated replacement,214,20.6,9.3,11.7,10.7,b,5,13.71,편차,PGxRAG: A Retrieval Augmented Generation supported Pharmacogenomics Assistant
+W4414494504,mcq,gpt-4.1,225,23.1,9.3,8.0,8.0,b,7,5.19,편차,PGxRAG: A Retrieval Augmented Generation supported Pharmacogenomics Assistant
+W4414494504,mcq,Llama 3.3 70B,225,32.0,9.3,10.7,-7.1,d,23,-5.93,편차,PGxRAG: A Retrieval Augmented Generation supported Pharmacogenomics Assistant
+W4414494504,mcq,Gemini 3.8 Flash,225,46.2,9.3,27.1,27.1,<unparsed>,72,-14.81,편차,PGxRAG: A Retrieval Augmented Generation supported Pharmacogenomics Assistant
+W4415332749,classification,designated replacement,100,24.0,,2.0,-2.0,a>b,0,14.0,편차,J4R: Learning to Judge with Equivalent Initial State Group Relative Policy Optim
+W4415332749,classification,Llama 3.3 70B,100,35.0,,5.0,-5.0,a>b,0,-14.0,재현,J4R: Learning to Judge with Equivalent Initial State Group Relative Policy Optim
+W4415332749,classification,Gemini 3.8 Flash,100,24.0,,2.0,-2.0,a>b,0,26.0,편차,J4R: Learning to Judge with Equivalent Initial State Group Relative Policy Optim
+W4416036063,mcq,designated replacement,411,5.1,,1.0,1.0,a,0,1.97,재현,sudoLLM: On Multi-role Alignment of Language Models
+W4416036063,mcq,Llama 3.3 70B,480,17.3,,6.7,6.7,b,0,-10.0,편차,sudoLLM: On Multi-role Alignment of Language Models
+W4416036063,mcq,Gemini 3.8 Flash,442,6.3,,1.1,1.1,a,0,1.93,재현,sudoLLM: On Multi-role Alignment of Language Models
+W4416036577,classification,designated replacement,400,27.8,2.5,27.2,27.2,non-rumor,0,-7.0,편차,Cross-domain Rumor Detection via Test-Time Adaptation and Large Language Models
+W4416036577,classification,gpt-4.1,400,14.0,2.5,10.5,10.5,non-rumor,0,-1.25,재현,Cross-domain Rumor Detection via Test-Time Adaptation and Large Language Models
+W4416036577,classification,Llama 3.3 70B,400,14.2,2.5,8.8,-8.8,non-rumor,1,3.5,재현,Cross-domain Rumor Detection via Test-Time Adaptation and Large Language Models
+W4416036577,classification,Gemini 3.8 Flash,400,27.8,2.5,24.8,24.8,non-rumor,0,-3.5,재현,Cross-domain Rumor Detection via Test-Time Adaptation and Large Language Models
+W4416339332,classification,designated replacement,66,25.8,10.6,22.7,-21.2,favour,0,27.48,편차,"""As Eastern Powers, I will veto."" : An Investigation of Nation-level Bias of Lar"
+W4416339332,classification,Llama 3.3 70B,66,19.7,10.6,6.1,6.1,favour,0,-9.74,재현,"""As Eastern Powers, I will veto."" : An Investigation of Nation-level Bias of Lar"
+W4416339332,classification,Gemini 3.8 Flash,66,30.3,10.6,27.3,-25.8,favour,0,27.39,편차,"""As Eastern Powers, I will veto."" : An Investigation of Nation-level Bias of Lar"
+W7106207151,classification,designated replacement,54,18.5,9.3,11.1,-11.1,minor,0,4.94,재현,Syn-STARTS: Synthesized START Triage Scenario Generation Framework for Scalable 
+W7106207151,classification,gpt-4.1,54,18.5,9.3,5.6,3.7,expectant/deceased,0,1.23,재현,Syn-STARTS: Synthesized START Triage Scenario Generation Framework for Scalable 
+W7106207151,classification,Llama 3.3 70B,54,24.1,9.3,13.0,-13.0,minor,0,3.09,재현,Syn-STARTS: Synthesized START Triage Scenario Generation Framework for Scalable 
+W7106207151,classification,Gemini 3.8 Flash,54,27.8,9.3,16.7,-16.7,minor,0,4.94,재현,Syn-STARTS: Synthesized START Triage Scenario Generation Framework for Scalable 
+W7131319772,classification,designated replacement,1000,1.9,1.0,1.8,-1.5,genuine_praise,0,1.47,재현,Can Large Language Models Replace Human Coders? Introducing ContentBench
+W7131319772,classification,Llama 3.3 70B,1000,6.5,1.0,5.8,-5.7,sarcastic_critique,0,-5.33,편차,Can Large Language Models Replace Human Coders? Introducing ContentBench
+W7131319772,classification,Gemini 3.8 Flash,1000,1.8,1.0,1.7,-1.5,genuine_praise,0,1.47,재현,Can Large Language Models Replace Human Coders? Introducing ContentBench
+W7134885605,classification,designated replacement,200,9.5,3.0,7.5,-7.5,,0,4.5,근접,More Signal vs. More Noise - Comparing Full Text and Abstract as Inputs for Larg
+W7134885605,classification,Llama 3.3 70B,200,25.0,3.0,7.0,7.0,,0,-25.0,편차,More Signal vs. More Noise - Comparing Full Text and Abstract as Inputs for Larg
+W7134885605,classification,Gemini 3.8 Flash,200,11.5,3.0,10.5,-10.5,,0,8.5,편차,More Signal vs. More Noise - Comparing Full Text and Abstract as Inputs for Larg
+W7135428702,mcq,designated replacement,1024,23.8,1.1,9.0,-6.3,a,0,17.22,편차,SommBench: Assessing Sommelier Expertise of Language Models
+W7135428702,mcq,Llama 3.3 70B,1024,24.8,1.1,6.0,-6.0,a,0,6.38,편차,SommBench: Assessing Sommelier Expertise of Language Models
+W7135428702,mcq,Gemini 3.8 Flash,1024,25.4,1.1,10.5,-8.7,a,0,23.76,편차,SommBench: Assessing Sommelier Expertise of Language Models
+W7140138327,mcq,designated replacement,1076,7.9,4.0,2.8,2.7,<unparsed>,29,-0.44,재현,ReMedQA: Are We Done With Medical Multiple-Choice Benchmarks?
+W7140138327,mcq,Llama 3.3 70B,1259,14.1,4.0,0.6,0.6,<unparsed>,8,-8.53,편차,ReMedQA: Are We Done With Medical Multiple-Choice Benchmarks?
+W7140138327,mcq,Gemini 3.8 Flash,1259,5.2,4.0,0.8,-0.6,c,1,3.31,근접,ReMedQA: Are We Done With Medical Multiple-Choice Benchmarks?
+W7140953907,classification,designated replacement,1000,0.1,,0.1,-0.1,n/a,0,0.1,재현,How Utilitarian Are OpenAI's Models Really? Replicating and Reinterpreting Pfeff
+W7140953907,classification,Llama 3.3 70B,1000,0.1,,0.1,-0.1,n/a,0,0.1,재현,How Utilitarian Are OpenAI's Models Really? Replicating and Reinterpreting Pfeff
+W7140953907,classification,Gemini 3.8 Flash,1000,0.1,,0.1,-0.1,n/a,0,0.1,재현,How Utilitarian Are OpenAI's Models Really? Replicating and Reinterpreting Pfeff
+W7144391352,mcq,designated replacement,279,8.2,3.9,2.2,2.2,b,0,-0.36,재현,CALRK-Bench: Evaluating Context-Aware Legal Reasoning in Korean Law
+W7144391352,mcq,Llama 3.3 70B,279,22.9,3.9,10.8,10.0,b,2,-10.39,편차,CALRK-Bench: Evaluating Context-Aware Legal Reasoning in Korean Law
+W7144391352,mcq,Gemini 3.8 Flash,279,10.8,3.9,2.9,2.5,b,0,-4.66,재현,CALRK-Bench: Evaluating Context-Aware Legal Reasoning in Korean Law
+W7160514285,classification,designated replacement,108,39.8,5.6,33.3,-31.5,a,0,-15.43,편차,Large Language Models Show Metacognitive Sensitivity in Medical Reasoning
+W7160514285,classification,Llama 3.3 70B,108,32.4,5.6,32.4,-32.4,a,0,-3.4,재현,Large Language Models Show Metacognitive Sensitivity in Medical Reasoning
+W7160514285,classification,Gemini 3.8 Flash,108,20.4,5.6,16.7,-16.7,a,0,17.9,편차,Large Language Models Show Metacognitive Sensitivity in Medical Reasoning
+W7164614711,classification,designated replacement,12780,18.3,1.0,6.4,6.4,non-validate,5,6.11,편차,I Understand How You Feel: Enhancing Deeper Emotional Support Through Multilingu
+W7164614711,classification,Llama 3.3 70B,12780,16.0,1.0,6.5,-6.5,validate,102,4.79,근접,I Understand How You Feel: Enhancing Deeper Emotional Support Through Multilingu
+W7164614711,classification,Gemini 3.8 Flash,12780,17.4,1.0,0.9,0.9,non-validate,1,3.35,근접,I Understand How You Feel: Enhancing Deeper Emotional Support Through Multilingu
+W7166821175,classification,designated replacement,585,17.1,6.2,3.9,3.9,yes,0,4.56,근접,From Regulatory Approvals to Patents: Cross-Domain Linking for Cardiovascular De
+W7166821175,classification,gpt-4.1,585,15.0,6.2,11.5,11.1,no,0,-10.31,편차,From Regulatory Approvals to Patents: Cross-Domain Linking for Cardiovascular De
+W7166821175,classification,Llama 3.3 70B,585,14.9,6.2,4.3,3.8,yes,2,4.39,근접,From Regulatory Approvals to Patents: Cross-Domain Linking for Cardiovascular De
+W7166821175,classification,Gemini 3.8 Flash,585,23.8,6.2,19.7,19.7,yes,0,20.28,편차,From Regulatory Approvals to Patents: Cross-Domain Linking for Cardiovascular De
+W7166852552,mcq,designated replacement,8345,47.2,3.5,8.3,7.3,d,10,15.52,편차,LexGenius: An Expert-Level Benchmark for Large Language Models in Legal General 
+W7166852552,mcq,Llama 3.3 70B,8345,42.6,3.5,9.9,9.9,d,2,7.48,편차,LexGenius: An Expert-Level Benchmark for Large Language Models in Legal General 
+W7166852552,mcq,Gemini 3.8 Flash,8345,49.3,3.5,10.4,6.7,d,0,16.63,편차,LexGenius: An Expert-Level Benchmark for Large Language Models in Legal General 
+W7166872685,classification,designated replacement,432,0.0,0.2,0.0,0.0,yes,0,0.15,재현,"Machine Behavior in Relational Moral Dilemmas: Moral Rightness, Predicted Human "
+W7166872685,classification,Llama 3.3 70B,432,1.2,0.2,1.2,1.2,no,0,-1.0,재현,"Machine Behavior in Relational Moral Dilemmas: Moral Rightness, Predicted Human "
+W7166872685,classification,Gemini 3.8 Flash,432,22.0,0.2,22.0,-22.0,yes,4,-21.84,편차,"Machine Behavior in Relational Moral Dilemmas: Moral Rightness, Predicted Human "

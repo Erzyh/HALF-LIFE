@@ -1,0 +1,1172 @@
+review_id,batch,theme,aspect,sentiment,schema_ok
+79,2,Food Quality,Food,Positive,1
+68,2,Food Quality,Food,Positive,1
+83,2,Food Quality,Food,Negative,1
+71,2,General / Non-specific,Food,Positive,1
+85,2,Food Quality,Food,Positive,1
+82,2,Order Accuracy,Service,Negative,1
+87,2,General / Non-specific,Unclassified,Positive,1
+80,2,General / Non-specific,Food,Positive,1
+76,2,General / Non-specific,Unclassified,Positive,1
+60,2,Staff Conduct,Service,Negative,1
+74,2,Food Quality,Food,Positive,1
+67,2,General / Non-specific,Unclassified,Positive,1
+61,2,Food Quality,Food,Negative,1
+65,2,Food Quality,Food,Positive,1
+63,2,Food Quality,Food,Positive,1
+81,2,Price / Value,Price,Negative,1
+78,2,General / Non-specific,Unclassified,Positive,1
+75,2,Food Quality,Food,Negative,1
+66,2,Food Quality,Food,Positive,1
+88,2,Cleanliness / Ambiance,Service,Negative,1
+77,2,General / Non-specific,Food,Positive,1
+72,2,Food Quality,Food,Positive,1
+84,2,Food Quality,Food,Negative,1
+89,2,General / Non-specific,Unclassified,Positive,1
+69,2,Food Quality,Food,Positive,1
+70,2,Food Quality,Food,Positive,1
+62,2,Cleanliness / Ambiance,Service,Negative,1
+73,2,Policy / Restrictions,Service,Negative,1
+86,2,General / Non-specific,Unclassified,Positive,1
+64,2,Staff Conduct,Service,Negative,1
+174,5,General / Non-specific,Service,Positive,1
+175,5,General / Non-specific,Service,Positive,1
+152,5,General / Non-specific,Service,Positive,1
+154,5,Staff Conduct,Service,Positive,1
+169,5,General / Non-specific,Service,Positive,1
+178,5,General / Non-specific,Service,Positive,1
+164,5,Food Quality,Food,Positive,1
+176,5,General / Non-specific,Service,Positive,1
+172,5,General / Non-specific,Service,Positive,1
+150,5,General / Non-specific,Service,Positive,1
+170,5,General / Non-specific,Service,Positive,1
+156,5,General / Non-specific,Service,Positive,1
+168,5,General / Non-specific,Service,Positive,1
+155,5,Staff Conduct,Service,Positive,1
+166,5,General / Non-specific,Service,Positive,1
+171,5,General / Non-specific,Service,Positive,1
+165,5,Staff Conduct,Service,Positive,1
+153,5,Price / Value,Price,Negative,1
+158,5,General / Non-specific,Service,Positive,1
+160,5,Staff Conduct,Service,Positive,1
+162,5,General / Non-specific,Service,Positive,1
+177,5,Food Quality,Food,Positive,1
+159,5,Staff Conduct,Service,Positive,1
+157,5,Food Quality,Food,Positive,1
+161,5,Staff Conduct,Service,Positive,1
+179,5,Food Quality,Food,Positive,1
+163,5,Food Quality,Food,Positive,1
+151,5,Food Quality,Food,Positive,1
+173,5,General / Non-specific,Service,Positive,1
+167,5,Staff Conduct,Service,Positive,1
+458,15,Price / Value,Price,Positive,1
+452,15,Food Quality,Food,Positive,1
+460,15,Wait Time / Speed,Service,Negative,1
+459,15,Staff Conduct,Service,Negative,1
+469,15,General / Non-specific,Food,Positive,1
+468,15,Cleanliness / Ambiance,Service,Positive,1
+450,15,General / Non-specific,Food,Positive,1
+475,15,General / Non-specific,Food,Positive,1
+471,15,Food Quality,Food,Positive,1
+477,15,General / Non-specific,Unclassified,Positive,1
+478,15,Food Quality,Food,Positive,1
+476,15,Staff Conduct,Service,Negative,1
+461,15,Food Quality,Food,Positive,1
+474,15,General / Non-specific,Unclassified,Positive,1
+465,15,Food Quantity,Food,Negative,1
+467,15,General / Non-specific,Unclassified,Positive,1
+455,15,Price / Value,Price,Negative,1
+472,15,Food Quality,Food,Negative,1
+457,15,Food Quality,Food,Positive,1
+464,15,General / Non-specific,Unclassified,Positive,1
+462,15,Food Quality,Food,Positive,1
+473,15,Delivery / Ordering Channel,Service,Negative,1
+454,15,Food Quality,Food,Positive,1
+479,15,Food Quality,Food,Positive,1
+463,15,Food Quality,Food,Positive,1
+466,15,General / Non-specific,Unclassified,Positive,1
+453,15,Food Quality,Food,Positive,1
+456,15,Staff Conduct,Service,Positive,1
+451,15,General / Non-specific,Unclassified,Positive,1
+470,15,General / Non-specific,Service,Negative,1
+552,18,Cleanliness / Ambiance,Service,Positive,1
+558,18,Staff Conduct,Service,Positive,1
+566,18,General / Non-specific,Service,Positive,1
+540,18,Price / Value,Price,Negative,1
+554,18,General / Non-specific,Unclassified,Positive,1
+541,18,Cleanliness / Ambiance,Service,Negative,1
+562,18,General / Non-specific,Unclassified,Positive,1
+545,18,Food Quality,Food,Positive,1
+559,18,Cleanliness / Ambiance,Service,Positive,1
+546,18,General / Non-specific,Unclassified,Positive,1
+543,18,Food Quality,Food,Positive,1
+547,18,Food Quality,Food,Positive,1
+565,18,General / Non-specific,Unclassified,Positive,1
+551,18,Policy / Restrictions,Service,Negative,1
+556,18,General / Non-specific,Unclassified,Positive,1
+557,18,Food Quality,Food,Positive,1
+548,18,Food Quality,Food,Positive,1
+544,18,Food Quality,Food,Negative,1
+568,18,General / Non-specific,Unclassified,Positive,1
+564,18,Staff Conduct,Service,Positive,1
+549,18,Food Quality,Food,Positive,1
+563,18,General / Non-specific,Unclassified,Positive,1
+569,18,Staff Conduct,Service,Positive,1
+567,18,Staff Conduct,Service,Positive,1
+561,18,Staff Conduct,Service,Positive,1
+560,18,Food Quality,Food,Positive,1
+550,18,Food Quality,Food,Negative,1
+553,18,Food Quality,Food,Positive,1
+542,18,Food Quality,Food,Positive,1
+555,18,Food Quality,Food,Positive,1
+700,23,General / Non-specific,Food,Positive,1
+698,23,General / Non-specific,Food,Positive,1
+712,23,Staff Conduct,Service,Positive,1
+707,23,General / Non-specific,Service,Positive,1
+692,23,Cleanliness / Ambiance,Service,Positive,1
+699,23,Staff Conduct,Service,Positive,1
+711,23,Staff Conduct,Service,Positive,1
+719,23,Cleanliness / Ambiance,Service,Positive,1
+714,23,Staff Conduct,Service,Positive,1
+695,23,Cleanliness / Ambiance,Service,Positive,1
+715,23,General / Non-specific,Service,Positive,1
+694,23,Cleanliness / Ambiance,Service,Positive,1
+713,23,Staff Conduct,Service,Positive,1
+705,23,Food Quality,Food,Negative,1
+710,23,Food Quality,Food,Positive,1
+701,23,Price / Value,Price,Negative,1
+690,23,General / Non-specific,Service,Positive,1
+691,23,Food Quality,Food,Positive,1
+716,23,Food Quality,Food,Positive,1
+718,23,General / Non-specific,Service,Negative,1
+696,23,Staff Conduct,Service,Positive,1
+703,23,Staff Conduct,Service,Positive,1
+693,23,General / Non-specific,Service,Positive,1
+706,23,Food Quality,Food,Positive,1
+708,23,Policy / Restrictions,Service,Negative,1
+709,23,Staff Conduct,Service,Positive,1
+704,23,Food Quality,Food,Positive,1
+702,23,General / Non-specific,Food,Positive,1
+697,23,General / Non-specific,Food,Positive,1
+717,23,General / Non-specific,Service,Negative,1
+1111,37,General / Non-specific,Food,Positive,1
+1130,37,Food Quality,Food,Negative,1
+1139,37,General / Non-specific,Service,Positive,1
+1135,37,General / Non-specific,Food,Positive,1
+1125,37,Price / Value,Price,Negative,1
+1120,37,Price / Value,Price,Positive,1
+1116,37,Wait Time / Speed,Service,Negative,1
+1114,37,Order Accuracy,Service,Negative,1
+1128,37,Wait Time / Speed,Service,Negative,1
+1132,37,Food Quality,Food,Positive,1
+1123,37,Staff Conduct,Service,Positive,1
+1113,37,General / Non-specific,Service,Positive,1
+1115,37,General / Non-specific,Food,Positive,1
+1129,37,Cleanliness / Ambiance,Service,Negative,1
+1121,37,General / Non-specific,Food,Positive,1
+1112,37,Staff Conduct,Service,Positive,1
+1110,37,Price / Value,Price,Negative,1
+1133,37,Food Quality,Food,Negative,1
+1138,37,Order Accuracy,Service,Negative,1
+1124,37,Food Quality,Food,Negative,1
+1117,37,Food Quality,Food,Positive,1
+1134,37,General / Non-specific,Food,Positive,1
+1119,37,Price / Value,Price,Negative,1
+1131,37,General / Non-specific,Food,Positive,1
+1127,37,General / Non-specific,Service,Positive,1
+1118,37,Price / Value,Price,Positive,1
+1122,37,General / Non-specific,Food,Positive,1
+1137,37,General / Non-specific,Food,Positive,1
+1136,37,General / Non-specific,Food,Positive,1
+1126,37,Price / Value,Price,Negative,1
+1242,41,Food Quality,Food,Negative,1
+1258,41,Food Quality,Food,Positive,1
+1234,41,General / Non-specific,Food,Positive,1
+1233,41,Staff Conduct,Service,Negative,1
+1259,41,Food Quality,Food,Positive,1
+1247,41,Food Quality,Food,Positive,1
+1235,41,Cleanliness / Ambiance,Service,Negative,1
+1250,41,Staff Conduct,Service,Negative,1
+1245,41,Staff Conduct,Service,Negative,1
+1240,41,General / Non-specific,Service,Positive,1
+1253,41,Food Quality,Food,Negative,1
+1232,41,Price / Value,Price,Negative,1
+1251,41,Food Quality,Food,Positive,1
+1238,41,Food Quality,Food,Positive,1
+1241,41,Food Quality,Food,Positive,1
+1231,41,Staff Conduct,Service,Negative,1
+1255,41,Food Quality,Food,Positive,1
+1243,41,Food Quality,Food,Positive,1
+1249,41,Food Quality,Food,Negative,1
+1239,41,Cleanliness / Ambiance,Service,Positive,1
+1230,41,General / Non-specific,Food,Positive,1
+1257,41,Food Quality,Food,Positive,1
+1254,41,Food Quality,Food,Negative,1
+1246,41,Food Quality,Food,Positive,1
+1237,41,Food Quantity,Food,Positive,1
+1248,41,Cleanliness / Ambiance,Service,Negative,1
+1256,41,Staff Conduct,Service,Negative,1
+1244,41,Food Quality,Food,Positive,1
+1236,41,Cleanliness / Ambiance,Service,Positive,1
+1252,41,Cleanliness / Ambiance,Service,Negative,1
+1400,46,Food Quality,Food,Positive,1
+1385,46,Food Quality,Food,Negative,1
+1398,46,Food Quality,Food,Negative,1
+1380,46,Staff Conduct,Service,Negative,1
+1395,46,Food Quality,Food,Negative,1
+1397,46,Food Quality,Food,Negative,1
+1388,46,Wait Time / Speed,Service,Negative,1
+1390,46,Price / Value,Price,Negative,1
+1401,46,Food Quality,Food,Negative,1
+1403,46,General / Non-specific,Service,Negative,1
+1394,46,Cleanliness / Ambiance,Service,Negative,1
+1389,46,Staff Conduct,Service,Negative,1
+1396,46,Wait Time / Speed,Service,Negative,1
+1391,46,Staff Conduct,Service,Negative,1
+1404,46,Food Quantity,Food,Negative,1
+1384,46,Food Quality,Food,Positive,1
+1402,46,Food Quality,Food,Negative,1
+1408,46,Order Accuracy,Service,Negative,1
+1405,46,Policy / Restrictions,Service,Negative,1
+1386,46,Staff Conduct,Service,Negative,1
+1392,46,Wait Time / Speed,Service,Negative,1
+1382,46,Food Quality,Food,Positive,1
+1387,46,Cleanliness / Ambiance,Service,Negative,1
+1409,46,Food Quality,Food,Negative,1
+1393,46,Delivery / Ordering Channel,Service,Negative,1
+1399,46,Food Quality,Food,Positive,1
+1381,46,Food Quality,Food,Positive,1
+1407,46,Food Quality,Food,Negative,1
+1406,46,Food Quality,Food,Positive,1
+1383,46,Food Quality,Food,Positive,1
+1436,47,Food Quality,Food,Positive,1
+1421,47,Wait Time / Speed,Service,Negative,1
+1437,47,Food Quality,Food,Negative,1
+1425,47,Order Accuracy,Service,Negative,1
+1419,47,Staff Conduct,Service,Negative,1
+1432,47,Food Quantity,Food,Negative,1
+1412,47,Staff Conduct,Service,Negative,1
+1431,47,Wait Time / Speed,Service,Negative,1
+1423,47,Cleanliness / Ambiance,Service,Positive,1
+1415,47,Wait Time / Speed,Service,Negative,1
+1429,47,Food Quality,Food,Positive,1
+1428,47,Food Quality,Food,Positive,1
+1426,47,Food Quality,Food,Positive,1
+1434,47,Food Quality,Food,Positive,1
+1435,47,Wait Time / Speed,Service,Negative,1
+1439,47,Policy / Restrictions,Service,Negative,1
+1418,47,Food Quality,Food,Positive,1
+1422,47,Staff Conduct,Service,Negative,1
+1420,47,Order Accuracy,Service,Negative,1
+1414,47,Cleanliness / Ambiance,Service,Positive,1
+1410,47,General / Non-specific,Food,Positive,1
+1413,47,Food Quantity,Food,Negative,1
+1433,47,Food Quality,Food,Positive,1
+1438,47,Food Quality,Food,Negative,1
+1427,47,Price / Value,Price,Negative,1
+1416,47,Staff Conduct,Service,Negative,1
+1411,47,Food Quality,Food,Negative,1
+1424,47,Food Quantity,Food,Negative,1
+1417,47,Order Accuracy,Service,Negative,1
+1430,47,Food Quality,Food,Positive,1
+1455,48,Food Quality,Food,Positive,1
+1447,48,Cleanliness / Ambiance,Service,Positive,1
+1445,48,Food Quality,Food,Positive,1
+1441,48,Food Quality,Food,Positive,1
+1444,48,General / Non-specific,Service,Positive,1
+1443,48,Cleanliness / Ambiance,Service,Positive,1
+1450,48,Price / Value,Price,Negative,1
+1467,48,Wait Time / Speed,Service,Negative,1
+1469,48,Cleanliness / Ambiance,Service,Negative,1
+1446,48,Wait Time / Speed,Service,Negative,1
+1457,48,Cleanliness / Ambiance,Service,Negative,1
+1466,48,Cleanliness / Ambiance,Service,Negative,1
+1453,48,Wait Time / Speed,Service,Negative,1
+1454,48,Food Quality,Food,Positive,1
+1451,48,Price / Value,Price,Negative,1
+1460,48,Wait Time / Speed,Service,Negative,1
+1463,48,Staff Conduct,Service,Negative,1
+1449,48,Food Quality,Food,Positive,1
+1458,48,Food Quality,Food,Positive,1
+1452,48,Wait Time / Speed,Service,Negative,1
+1464,48,Delivery / Ordering Channel,Service,Negative,1
+1459,48,General / Non-specific,Food,Positive,1
+1462,48,Wait Time / Speed,Service,Negative,1
+1440,48,General / Non-specific,Unclassified,Negative,1
+1442,48,General / Non-specific,Service,Negative,1
+1448,48,Food Quality,Food,Positive,1
+1468,48,General / Non-specific,Food,Positive,1
+1461,48,Food Quality,Food,Positive,1
+1456,48,Cleanliness / Ambiance,Service,Negative,1
+1465,48,Food Quality,Food,Positive,1
+1501,50,Food Quality,Food,Negative,1
+1517,50,Price / Value,Price,Negative,1
+1519,50,Food Quality,Food,Negative,1
+1509,50,Food Quantity,Food,Negative,1
+1503,50,Food Quality,Food,Negative,1
+1526,50,Staff Conduct,Service,Positive,1
+1528,50,Staff Conduct,Service,Negative,1
+1516,50,Food Quality,Food,Positive,1
+1510,50,Cleanliness / Ambiance,Service,Negative,1
+1518,50,Staff Conduct,Service,Positive,1
+1524,50,Food Quality,Food,Positive,1
+1511,50,Food Quality,Food,Negative,1
+1504,50,Food Quality,Food,Positive,1
+1513,50,Food Quality,Food,Positive,1
+1522,50,Wait Time / Speed,Service,Negative,1
+1515,50,Wait Time / Speed,Service,Negative,1
+1527,50,Cleanliness / Ambiance,Service,Negative,1
+1521,50,Food Quality,Food,Positive,1
+1508,50,Food Quality,Food,Positive,1
+1505,50,Staff Conduct,Service,Negative,1
+1507,50,Cleanliness / Ambiance,Service,Negative,1
+1502,50,Order Accuracy,Service,Negative,1
+1520,50,Food Quality,Food,Positive,1
+1523,50,Food Quality,Food,Positive,1
+1525,50,Wait Time / Speed,Service,Negative,1
+1506,50,Food Quality,Food,Positive,1
+1512,50,Food Quantity,Food,Negative,1
+1500,50,Food Quality,Food,Positive,1
+1514,50,General / Non-specific,Food,Positive,1
+1529,50,Staff Conduct,Service,Negative,1
+1601,53,General / Non-specific,Food,Positive,1
+1616,53,Staff Conduct,Service,Negative,1
+1611,53,General / Non-specific,Food,Positive,1
+1590,53,Wait Time / Speed,Service,Negative,1
+1602,53,Wait Time / Speed,Service,Negative,1
+1593,53,Policy / Restrictions,Service,Negative,1
+1600,53,Staff Conduct,Service,Positive,1
+1608,53,Food Quality,Food,Positive,1
+1609,53,Price / Value,Price,Negative,1
+1607,53,Staff Conduct,Service,Negative,1
+1594,53,Food Quality,Food,Positive,1
+1613,53,Staff Conduct,Service,Negative,1
+1615,53,Staff Conduct,Service,Positive,1
+1603,53,Food Quality,Food,Negative,1
+1606,53,Food Quality,Food,Negative,1
+1614,53,Price / Value,Price,Negative,1
+1597,53,Food Quality,Food,Positive,1
+1617,53,Food Quality,Food,Positive,1
+1605,53,Food Quality,Food,Positive,1
+1596,53,Wait Time / Speed,Service,Negative,1
+1612,53,General / Non-specific,Food,Positive,1
+1592,53,Staff Conduct,Service,Negative,1
+1610,53,Order Accuracy,Service,Negative,1
+1595,53,Food Quality,Food,Negative,1
+1598,53,Food Quality,Food,Negative,1
+1604,53,Wait Time / Speed,Service,Negative,1
+1599,53,Food Quality,Food,Negative,1
+1591,53,Food Quality,Food,Negative,1
+1618,53,Food Quality,Food,Negative,1
+1619,53,Food Quality,Food,Positive,1
+1689,56,Delivery / Ordering Channel,Service,Negative,1
+1695,56,General / Non-specific,Unclassified,Positive,1
+1709,56,Food Quality,Food,Positive,1
+1684,56,Staff Conduct,Service,Positive,1
+1708,56,Food Quality,Food,Positive,1
+1680,56,Wait Time / Speed,Service,Negative,1
+1683,56,Food Quality,Food,Negative,1
+1701,56,General / Non-specific,Unclassified,Positive,1
+1699,56,Cleanliness / Ambiance,Service,Positive,1
+1694,56,Price / Value,Price,Positive,1
+1687,56,Food Quality,Food,Positive,1
+1707,56,Cleanliness / Ambiance,Service,Negative,1
+1681,56,Food Quality,Food,Negative,1
+1706,56,Staff Conduct,Service,Positive,1
+1692,56,Food Quality,Food,Negative,1
+1704,56,Food Quality,Food,Positive,1
+1702,56,Price / Value,Price,Positive,1
+1688,56,Staff Conduct,Service,Positive,1
+1705,56,Food Quality,Food,Positive,1
+1696,56,Food Quantity,Food,Negative,1
+1703,56,Food Quantity,Food,Negative,1
+1693,56,Price / Value,Price,Negative,1
+1700,56,General / Non-specific,Unclassified,Positive,1
+1697,56,Staff Conduct,Service,Positive,1
+1698,56,General / Non-specific,Unclassified,Positive,1
+1682,56,Food Quality,Food,Negative,1
+1686,56,Order Accuracy,Service,Negative,1
+1690,56,Wait Time / Speed,Service,Positive,1
+1685,56,Cleanliness / Ambiance,Service,Positive,1
+1691,56,Food Quality,Food,Negative,1
+1815,60,General / Non-specific,Unclassified,Negative,1
+1819,60,General / Non-specific,Unclassified,Positive,1
+1829,60,General / Non-specific,Unclassified,Positive,1
+1816,60,Cleanliness / Ambiance,Service,Positive,1
+1820,60,General / Non-specific,Unclassified,Negative,1
+1828,60,Food Quality,Food,Positive,1
+1823,60,General / Non-specific,Service,Negative,1
+1803,60,General / Non-specific,Unclassified,Negative,1
+1800,60,Food Quality,Food,Positive,1
+1804,60,Food Quality,Food,Positive,1
+1809,60,General / Non-specific,Unclassified,Positive,1
+1824,60,General / Non-specific,Unclassified,Positive,1
+1817,60,General / Non-specific,Unclassified,Positive,1
+1810,60,Food Quality,Food,Positive,1
+1818,60,Wait Time / Speed,Service,Positive,1
+1811,60,General / Non-specific,Service,Positive,1
+1808,60,General / Non-specific,Unclassified,Positive,1
+1821,60,Cleanliness / Ambiance,Service,Positive,1
+1807,60,General / Non-specific,Unclassified,Positive,1
+1805,60,Food Quality,Food,Positive,1
+1826,60,General / Non-specific,Unclassified,Positive,1
+1802,60,General / Non-specific,Unclassified,Positive,1
+1812,60,General / Non-specific,Unclassified,Negative,1
+1814,60,General / Non-specific,Unclassified,Negative,1
+1813,60,Food Quality,Food,Positive,1
+1825,60,Food Quality,Food,Negative,1
+1822,60,General / Non-specific,Service,Positive,1
+1827,60,General / Non-specific,Unclassified,Positive,1
+1806,60,General / Non-specific,Unclassified,Positive,1
+1801,60,General / Non-specific,Unclassified,Positive,1
+1830,61,General / Non-specific,Food,Positive,1
+1843,61,Cleanliness / Ambiance,Service,Positive,1
+1854,61,General / Non-specific,Food,Positive,1
+1855,61,Food Quality,Food,Positive,1
+1858,61,Delivery / Ordering Channel,Service,Negative,1
+1849,61,General / Non-specific,Food,Positive,1
+1848,61,General / Non-specific,Food,Positive,1
+1852,61,Food Quality,Food,Positive,1
+1850,61,Wait Time / Speed,Service,Positive,1
+1851,61,Food Quality,Food,Positive,1
+1845,61,Food Quality,Food,Positive,1
+1842,61,Food Quality,Food,Positive,1
+1857,61,Food Quality,Food,Negative,1
+1853,61,Food Quality,Food,Positive,1
+1836,61,General / Non-specific,Unclassified,Negative,1
+1844,61,Cleanliness / Ambiance,Service,Positive,1
+1834,61,General / Non-specific,Unclassified,Negative,1
+1837,61,General / Non-specific,Unclassified,Positive,1
+1831,61,General / Non-specific,Unclassified,Negative,1
+1856,61,Food Quality,Food,Positive,1
+1859,61,Cleanliness / Ambiance,Service,Negative,1
+1847,61,Food Quality,Food,Negative,1
+1840,61,General / Non-specific,Unclassified,Positive,1
+1835,61,Food Quality,Food,Positive,1
+1833,61,General / Non-specific,Food,Positive,1
+1832,61,General / Non-specific,Unclassified,Positive,1
+1841,61,General / Non-specific,Unclassified,Positive,1
+1839,61,General / Non-specific,Unclassified,Positive,1
+1838,61,General / Non-specific,Unclassified,Positive,1
+1846,61,Food Quality,Food,Positive,1
+2320,77,Food Quality,Food,Negative,1
+2327,77,General / Non-specific,Service,Negative,1
+2314,77,General / Non-specific,Food,Positive,1
+2323,77,General / Non-specific,Food,Negative,1
+2328,77,Food Quality,Food,Positive,1
+2338,77,General / Non-specific,Food,Positive,1
+2311,77,General / Non-specific,Food,Positive,1
+2312,77,General / Non-specific,Food,Positive,1
+2317,77,Food Quality,Food,Positive,1
+2318,77,Food Quality,Food,Positive,1
+2332,77,General / Non-specific,Food,Negative,1
+2329,77,Price / Value,Price,Negative,1
+2310,77,Food Quality,Food,Positive,1
+2339,77,Cleanliness / Ambiance,Service,Positive,1
+2336,77,General / Non-specific,Food,Positive,1
+2333,77,Food Quality,Food,Positive,1
+2316,77,Wait Time / Speed,Service,Negative,1
+2321,77,General / Non-specific,Food,Negative,1
+2331,77,Food Quality,Food,Negative,1
+2334,77,Food Quality,Food,Positive,1
+2324,77,Food Quality,Food,Positive,1
+2319,77,Food Quality,Food,Positive,1
+2313,77,General / Non-specific,Food,Positive,1
+2337,77,General / Non-specific,Food,Positive,1
+2315,77,Staff Conduct,Service,Positive,1
+2326,77,Staff Conduct,Service,Negative,1
+2330,77,Food Quality,Food,Positive,1
+2322,77,Food Quality,Food,Positive,1
+2335,77,Food Quality,Food,Positive,1
+2325,77,General / Non-specific,Food,Positive,1
+2405,80,Cleanliness / Ambiance,Service,Positive,1
+2419,80,Wait Time / Speed,Service,Negative,1
+2429,80,Policy / Restrictions,Service,Negative,1
+2413,80,Wait Time / Speed,Service,Negative,1
+2425,80,Food Quality,Food,Positive,1
+2427,80,Wait Time / Speed,Service,Negative,1
+2402,80,General / Non-specific,Unclassified,Positive,1
+2428,80,Cleanliness / Ambiance,Service,Negative,1
+2406,80,Food Quality,Food,Positive,1
+2401,80,General / Non-specific,Unclassified,Negative,1
+2417,80,General / Non-specific,Unclassified,Positive,1
+2403,80,Staff Conduct,Service,Positive,1
+2412,80,Staff Conduct,Service,Positive,1
+2423,80,Staff Conduct,Service,Positive,1
+2408,80,Order Accuracy,Service,Negative,1
+2400,80,General / Non-specific,Unclassified,Positive,1
+2409,80,Cleanliness / Ambiance,Service,Negative,1
+2426,80,Order Accuracy,Service,Negative,1
+2420,80,Cleanliness / Ambiance,Service,Positive,1
+2421,80,Food Quality,Food,Positive,1
+2422,80,Food Quality,Food,Negative,1
+2416,80,Wait Time / Speed,Service,Negative,1
+2414,80,General / Non-specific,Unclassified,Positive,1
+2418,80,Food Quality,Food,Negative,1
+2407,80,Staff Conduct,Service,Negative,1
+2415,80,General / Non-specific,Unclassified,Positive,1
+2410,80,Order Accuracy,Service,Negative,1
+2411,80,Order Accuracy,Service,Negative,1
+2404,80,Food Quality,Food,Positive,1
+2424,80,Staff Conduct,Service,Positive,1
+2519,83,Wait Time / Speed,Service,Negative,1
+2491,83,Staff Conduct,Service,Negative,1
+2494,83,Wait Time / Speed,Service,Negative,1
+2512,83,Price / Value,Price,Positive,1
+2499,83,Food Quality,Food,Positive,1
+2517,83,Food Quality,Food,Positive,1
+2508,83,General / Non-specific,Service,Positive,1
+2510,83,Price / Value,Price,Positive,1
+2511,83,Food Quality,Food,Positive,1
+2506,83,General / Non-specific,Service,Positive,1
+2515,83,Food Quality,Food,Positive,1
+2507,83,Staff Conduct,Service,Negative,1
+2513,83,Staff Conduct,Service,Positive,1
+2497,83,Food Quality,Food,Positive,1
+2498,83,Cleanliness / Ambiance,Service,Positive,1
+2518,83,Food Quality,Food,Positive,1
+2505,83,Cleanliness / Ambiance,Service,Negative,1
+2493,83,Policy / Restrictions,Service,Negative,1
+2514,83,Wait Time / Speed,Service,Negative,1
+2501,83,General / Non-specific,Service,Positive,1
+2503,83,Food Quality,Food,Positive,1
+2492,83,Food Quality,Food,Positive,1
+2502,83,General / Non-specific,Service,Positive,1
+2496,83,Cleanliness / Ambiance,Service,Positive,1
+2509,83,Policy / Restrictions,Service,Negative,1
+2516,83,Delivery / Ordering Channel,Service,Negative,1
+2500,83,Order Accuracy,Service,Negative,1
+2490,83,Food Quality,Food,Positive,1
+2495,83,Food Quality,Food,Positive,1
+2504,83,Food Quality,Food,Positive,1
+2540,84,General / Non-specific,Food,Positive,1
+2530,84,Food Quality,Food,Positive,1
+2522,84,General / Non-specific,Food,Positive,1
+2538,84,Food Quality,Food,Negative,1
+2541,84,General / Non-specific,Food,Positive,1
+2521,84,General / Non-specific,Food,Positive,1
+2547,84,Price / Value,Price,Positive,1
+2523,84,Food Quality,Food,Positive,1
+2536,84,Cleanliness / Ambiance,Service,Positive,1
+2539,84,Food Quality,Food,Positive,1
+2534,84,General / Non-specific,Food,Positive,1
+2527,84,Cleanliness / Ambiance,Service,Negative,1
+2532,84,General / Non-specific,Food,Positive,1
+2549,84,Food Quality,Food,Positive,1
+2535,84,Food Quality,Food,Positive,1
+2525,84,General / Non-specific,Service,Positive,1
+2544,84,Food Quality,Food,Positive,1
+2537,84,Food Quality,Food,Positive,1
+2528,84,Wait Time / Speed,Service,Negative,1
+2520,84,General / Non-specific,Food,Positive,1
+2531,84,General / Non-specific,Food,Positive,1
+2526,84,General / Non-specific,Service,Positive,1
+2548,84,Price / Value,Price,Positive,1
+2529,84,Cleanliness / Ambiance,Service,Negative,1
+2533,84,Food Quality,Food,Positive,1
+2542,84,Staff Conduct,Service,Negative,1
+2545,84,Food Quality,Food,Negative,1
+2543,84,Staff Conduct,Service,Negative,1
+2546,84,General / Non-specific,Food,Positive,1
+2524,84,Wait Time / Speed,Service,Negative,1
+2699,89,General / Non-specific,Service,Positive,1
+2691,89,Food Quality,Food,Negative,1
+2685,89,Food Quality,Food,Positive,1
+2696,89,General / Non-specific,Food,Positive,1
+2676,89,Food Quality,Food,Positive,1
+2674,89,General / Non-specific,Food,Positive,1
+2692,89,Food Quality,Food,Positive,1
+2689,89,Food Quality,Food,Positive,1
+2682,89,Food Quality,Food,Positive,1
+2681,89,General / Non-specific,Food,Positive,1
+2677,89,Food Quality,Food,Negative,1
+2679,89,Food Quality,Food,Positive,1
+2680,89,General / Non-specific,Unclassified,Positive,1
+2690,89,Food Quality,Food,Positive,1
+2698,89,Food Quantity,Food,Negative,1
+2695,89,Order Accuracy,Service,Negative,1
+2672,89,General / Non-specific,Unclassified,Positive,1
+2686,89,Wait Time / Speed,Service,Negative,1
+2675,89,General / Non-specific,Unclassified,Positive,1
+2687,89,Food Quality,Food,Positive,1
+2694,89,Food Quality,Food,Positive,1
+2684,89,Food Quality,Food,Positive,1
+2697,89,Food Quantity,Food,Negative,1
+2688,89,Food Quality,Food,Positive,1
+2670,89,General / Non-specific,Unclassified,Positive,1
+2678,89,Staff Conduct,Service,Positive,1
+2671,89,General / Non-specific,Unclassified,Negative,1
+2683,89,Food Quality,Food,Positive,1
+2693,89,Food Quality,Food,Positive,1
+2673,89,General / Non-specific,Unclassified,Positive,1
+2912,97,Price / Value,Price,Negative,1
+2913,97,Food Quality,Food,Positive,1
+2911,97,Food Quality,Food,Positive,1
+2937,97,Food Quality,Food,Positive,1
+2915,97,Staff Conduct,Service,Positive,1
+2916,97,Wait Time / Speed,Service,Negative,1
+2934,97,Wait Time / Speed,Service,Negative,1
+2936,97,Staff Conduct,Service,Negative,1
+2925,97,Price / Value,Price,Positive,1
+2931,97,Price / Value,Price,Positive,1
+2921,97,Food Quality,Food,Positive,1
+2910,97,Food Quality,Food,Positive,1
+2923,97,Wait Time / Speed,Service,Positive,1
+2930,97,Food Quality,Food,Negative,1
+2919,97,Food Quality,Food,Positive,1
+2924,97,Price / Value,Price,Negative,1
+2926,97,Food Quantity,Food,Negative,1
+2933,97,Food Quality,Food,Positive,1
+2935,97,Food Quality,Food,Positive,1
+2917,97,Wait Time / Speed,Service,Negative,1
+2920,97,Food Quality,Food,Positive,1
+2932,97,General / Non-specific,Unclassified,Negative,1
+2938,97,Food Quality,Food,Positive,1
+2918,97,Food Quality,Food,Negative,1
+2929,97,Cleanliness / Ambiance,Service,Negative,1
+2922,97,Food Quality,Food,Positive,1
+2928,97,Food Quality,Food,Positive,1
+2914,97,General / Non-specific,Unclassified,Negative,1
+2939,97,Food Quality,Food,Positive,1
+2927,97,Cleanliness / Ambiance,Service,Negative,1
+3304,110,Cleanliness / Ambiance,Service,Positive,1
+3317,110,Food Quality,Food,Positive,1
+3308,110,Food Quality,Food,Positive,1
+3303,110,Wait Time / Speed,Service,Negative,1
+3327,110,General / Non-specific,Food,Positive,1
+3305,110,General / Non-specific,Food,Positive,1
+3309,110,General / Non-specific,Food,Positive,1
+3321,110,Cleanliness / Ambiance,Service,Negative,1
+3307,110,Cleanliness / Ambiance,Service,Negative,1
+3301,110,General / Non-specific,Food,Positive,1
+3315,110,Staff Conduct,Service,Negative,1
+3320,110,Staff Conduct,Service,Positive,1
+3311,110,Food Quality,Food,Positive,1
+3328,110,Food Quality,Food,Positive,1
+3310,110,Food Quality,Food,Positive,1
+3300,110,Food Quality,Food,Positive,1
+3316,110,Food Quality,Food,Positive,1
+3314,110,Staff Conduct,Service,Negative,1
+3319,110,Wait Time / Speed,Service,Negative,1
+3322,110,Price / Value,Price,Positive,1
+3313,110,Food Quality,Food,Positive,1
+3302,110,Food Quality,Food,Positive,1
+3318,110,Cleanliness / Ambiance,Service,Positive,1
+3306,110,Food Quality,Food,Positive,1
+3324,110,Cleanliness / Ambiance,Service,Positive,1
+3325,110,Food Quality,Food,Positive,1
+3329,110,Food Quality,Food,Positive,1
+3323,110,Cleanliness / Ambiance,Service,Negative,1
+3312,110,Delivery / Ordering Channel,Service,Negative,1
+3326,110,Food Quality,Food,Positive,1
+3511,117,General / Non-specific,Unclassified,Positive,1
+3516,117,General / Non-specific,Unclassified,Positive,1
+3532,117,Food Quality,Food,Positive,1
+3510,117,Wait Time / Speed,Service,Negative,1
+3528,117,Cleanliness / Ambiance,Service,Positive,1
+3517,117,Cleanliness / Ambiance,Service,Positive,1
+3531,117,Price / Value,Price,Negative,1
+3512,117,Price / Value,Price,Negative,1
+3529,117,General / Non-specific,Unclassified,Positive,1
+3522,117,Cleanliness / Ambiance,Service,Positive,1
+3521,117,General / Non-specific,Unclassified,Positive,1
+3519,117,Food Quality,Food,Positive,1
+3515,117,Food Quality,Food,Positive,1
+3524,117,Food Quality,Food,Positive,1
+3533,117,Food Quality,Food,Positive,1
+3514,117,Food Quality,Food,Positive,1
+3539,117,Food Quality,Food,Positive,1
+3525,117,Staff Conduct,Service,Negative,1
+3530,117,Price / Value,Price,Positive,1
+3534,117,Food Quality,Food,Negative,1
+3537,117,Food Quality,Food,Positive,1
+3513,117,General / Non-specific,Unclassified,Positive,1
+3535,117,Food Quality,Food,Negative,1
+3527,117,Price / Value,Price,Positive,1
+3523,117,Food Quality,Food,Positive,1
+3536,117,General / Non-specific,Unclassified,Negative,1
+3518,117,Food Quality,Food,Positive,1
+3520,117,General / Non-specific,Unclassified,Positive,1
+3538,117,Staff Conduct,Service,Positive,1
+3526,117,Food Quality,Food,Positive,1
+3554,118,General / Non-specific,Food,Positive,1
+3541,118,Food Quality,Food,Positive,1
+3569,118,Food Quality,Food,Positive,1
+3564,118,General / Non-specific,Food,Positive,1
+3561,118,Food Quality,Food,Positive,1
+3553,118,General / Non-specific,Unclassified,Positive,1
+3545,118,Cleanliness / Ambiance,Service,Negative,1
+3568,118,General / Non-specific,Food,Positive,1
+3562,118,Staff Conduct,Service,Negative,1
+3557,118,Food Quality,Food,Positive,1
+3556,118,Cleanliness / Ambiance,Service,Negative,1
+3558,118,Food Quality,Food,Positive,1
+3551,118,Food Quality,Food,Positive,1
+3543,118,General / Non-specific,Food,Positive,1
+3542,118,Wait Time / Speed,Service,Positive,1
+3559,118,General / Non-specific,Unclassified,Positive,1
+3552,118,Staff Conduct,Service,Positive,1
+3547,118,Food Quality,Food,Negative,1
+3565,118,Food Quality,Food,Positive,1
+3566,118,Food Quality,Food,Positive,1
+3540,118,Price / Value,Price,Negative,1
+3567,118,Price / Value,Price,Positive,1
+3549,118,General / Non-specific,Unclassified,Positive,1
+3548,118,Food Quantity,Food,Positive,1
+3546,118,General / Non-specific,Unclassified,Positive,1
+3550,118,General / Non-specific,Service,Positive,1
+3544,118,Wait Time / Speed,Service,Positive,1
+3560,118,Staff Conduct,Service,Positive,1
+3555,118,General / Non-specific,Unclassified,Positive,1
+3563,118,General / Non-specific,Food,Positive,1
+4119,137,Food Quality,Food,Negative,1
+4130,137,Price / Value,Price,Negative,1
+4111,137,Cleanliness / Ambiance,Service,Negative,1
+4137,137,Food Quality,Food,Negative,1
+4116,137,Food Quantity,Food,Negative,1
+4115,137,Price / Value,Price,Negative,1
+4132,137,Staff Conduct,Service,Negative,1
+4126,137,Food Quality,Food,Negative,1
+4138,137,Food Quality,Food,Negative,1
+4122,137,Staff Conduct,Service,Negative,1
+4135,137,Food Quality,Food,Positive,1
+4127,137,Food Quality,Food,Positive,1
+4117,137,Food Quality,Food,Negative,1
+4112,137,Food Quality,Food,Negative,1
+4120,137,Food Quality,Food,Positive,1
+4131,137,Food Quality,Food,Negative,1
+4136,137,General / Non-specific,Food,Positive,1
+4123,137,General / Non-specific,Food,Positive,1
+4118,137,Food Quality,Food,Negative,1
+4133,137,Food Quality,Food,Positive,1
+4139,137,Food Quality,Food,Negative,1
+4124,137,Food Quality,Food,Positive,1
+4113,137,Food Quantity,Food,Negative,1
+4114,137,Order Accuracy,Service,Negative,1
+4110,137,Food Quantity,Food,Negative,1
+4128,137,Food Quality,Food,Positive,1
+4125,137,Cleanliness / Ambiance,Service,Negative,1
+4121,137,Staff Conduct,Service,Negative,1
+4129,137,Staff Conduct,Service,Negative,1
+4134,137,Food Quality,Food,Negative,1
+4906,163,Staff Conduct,Service,Negative,1
+4910,163,Food Quality,Food,Positive,1
+4894,163,Food Quality,Food,Positive,1
+4913,163,Food Quality,Food,Positive,1
+4890,163,Price / Value,Price,Negative,1
+4914,163,Food Quality,Food,Positive,1
+4899,163,Food Quality,Food,Positive,1
+4912,163,Price / Value,Price,Negative,1
+4904,163,Cleanliness / Ambiance,Service,Positive,1
+4897,163,Price / Value,Price,Negative,1
+4907,163,Staff Conduct,Service,Positive,1
+4893,163,Price / Value,Price,Negative,1
+4917,163,Cleanliness / Ambiance,Service,Positive,1
+4916,163,Cleanliness / Ambiance,Service,Positive,1
+4905,163,Food Quality,Food,Positive,1
+4891,163,Food Quality,Food,Negative,1
+4902,163,Food Quality,Food,Positive,1
+4903,163,Price / Value,Price,Negative,1
+4909,163,Staff Conduct,Service,Negative,1
+4896,163,Food Quality,Food,Positive,1
+4895,163,Price / Value,Price,Negative,1
+4892,163,Food Quality,Food,Positive,1
+4898,163,Price / Value,Price,Negative,1
+4901,163,Price / Value,Price,Negative,1
+4915,163,Staff Conduct,Service,Negative,1
+4908,163,Staff Conduct,Service,Negative,1
+4911,163,Food Quality,Food,Negative,1
+4918,163,Staff Conduct,Service,Negative,1
+4919,163,Staff Conduct,Service,Negative,1
+4900,163,Food Quality,Food,Positive,1
+5238,174,Staff Conduct,Service,Negative,1
+5241,174,Food Quality,Food,Negative,1
+5227,174,Staff Conduct,Service,Negative,1
+5228,174,Cleanliness / Ambiance,Service,Positive,1
+5221,174,Food Quality,Food,Positive,1
+5235,174,Price / Value,Price,Negative,1
+5242,174,Food Quality,Food,Positive,1
+5247,174,Price / Value,Price,Negative,1
+5245,174,Cleanliness / Ambiance,Service,Negative,1
+5226,174,Cleanliness / Ambiance,Service,Negative,1
+5229,174,Food Quality,Food,Positive,1
+5231,174,Food Quality,Food,Positive,1
+5223,174,Cleanliness / Ambiance,Service,Negative,1
+5222,174,Price / Value,Price,Negative,1
+5233,174,Policy / Restrictions,Service,Negative,1
+5232,174,Wait Time / Speed,Service,Negative,1
+5225,174,Food Quality,Food,Positive,1
+5240,174,Food Quality,Food,Positive,1
+5246,174,Food Quality,Food,Positive,1
+5220,174,General / Non-specific,Service,Positive,1
+5224,174,Food Quality,Food,Positive,1
+5236,174,Price / Value,Price,Negative,1
+5230,174,Food Quality,Food,Positive,1
+5237,174,Food Quality,Food,Negative,1
+5248,174,Food Quality,Food,Positive,1
+5243,174,Price / Value,Price,Negative,1
+5239,174,Staff Conduct,Service,Negative,1
+5249,174,General / Non-specific,Unclassified,Positive,1
+5244,174,Food Quality,Food,Positive,1
+5234,174,Cleanliness / Ambiance,Service,Negative,1
+5883,196,Food Quality,Food,Positive,1
+5905,196,Food Quality,Food,Positive,1
+5908,196,Price / Value,Price,Negative,1
+5892,196,Cleanliness / Ambiance,Service,Positive,1
+5897,196,Staff Conduct,Service,Negative,1
+5884,196,Food Quality,Food,Positive,1
+5890,196,Cleanliness / Ambiance,Service,Positive,1
+5882,196,Cleanliness / Ambiance,Service,Positive,1
+5889,196,Food Quality,Food,Positive,1
+5885,196,Food Quality,Food,Positive,1
+5904,196,General / Non-specific,Service,Negative,1
+5888,196,Food Quality,Food,Positive,1
+5895,196,Price / Value,Price,Negative,1
+5903,196,Food Quality,Food,Positive,1
+5901,196,Food Quality,Food,Positive,1
+5880,196,Food Quality,Food,Negative,1
+5881,196,Food Quality,Food,Negative,1
+5898,196,Food Quality,Food,Negative,1
+5891,196,Food Quality,Food,Positive,1
+5906,196,Food Quality,Food,Negative,1
+5894,196,Staff Conduct,Service,Negative,1
+5907,196,General / Non-specific,Service,Positive,1
+5893,196,Food Quality,Food,Positive,1
+5896,196,Food Quality,Food,Positive,1
+5887,196,Food Quality,Food,Positive,1
+5902,196,General / Non-specific,Unclassified,Positive,1
+5909,196,General / Non-specific,Unclassified,Positive,1
+5900,196,Price / Value,Price,Negative,1
+5886,196,Staff Conduct,Service,Negative,1
+5899,196,Food Quality,Food,Positive,1
+6586,219,General / Non-specific,Food,Positive,1
+6583,219,General / Non-specific,Food,Positive,1
+6574,219,Staff Conduct,Service,Positive,1
+6581,219,Staff Conduct,Service,Positive,1
+6576,219,Food Quality,Food,Positive,1
+6580,219,Food Quality,Food,Positive,1
+6596,219,Food Quality,Food,Negative,1
+6570,219,Food Quality,Food,Positive,1
+6575,219,Food Quality,Food,Positive,1
+6588,219,Food Quality,Food,Negative,1
+6589,219,Wait Time / Speed,Service,Negative,1
+6591,219,Food Quality,Food,Positive,1
+6573,219,Staff Conduct,Service,Negative,1
+6578,219,Staff Conduct,Service,Positive,1
+6590,219,Food Quality,Food,Positive,1
+6594,219,Staff Conduct,Service,Positive,1
+6593,219,Cleanliness / Ambiance,Service,Negative,1
+6572,219,Staff Conduct,Service,Positive,1
+6577,219,Staff Conduct,Service,Negative,1
+6595,219,Staff Conduct,Service,Negative,1
+6584,219,General / Non-specific,Food,Positive,1
+6571,219,Staff Conduct,Service,Positive,1
+6585,219,Staff Conduct,Service,Positive,1
+6582,219,Cleanliness / Ambiance,Service,Negative,1
+6587,219,Food Quality,Food,Negative,1
+6599,219,General / Non-specific,Food,Positive,1
+6598,219,General / Non-specific,Food,Positive,1
+6579,219,Cleanliness / Ambiance,Service,Negative,1
+6597,219,Food Quality,Food,Positive,1
+6592,219,Staff Conduct,Service,Positive,1
+7304,243,General / Non-specific,Food,Positive,1
+7291,243,Food Quality,Food,Negative,1
+7314,243,Food Quality,Food,Negative,1
+7311,243,Cleanliness / Ambiance,Service,Negative,1
+7295,243,Food Quality,Food,Negative,1
+7307,243,Food Quality,Food,Positive,1
+7305,243,Food Quality,Food,Negative,1
+7313,243,General / Non-specific,Food,Positive,1
+7309,243,Food Quality,Food,Negative,1
+7290,243,Food Quality,Food,Negative,1
+7293,243,General / Non-specific,Food,Positive,1
+7294,243,Price / Value,Price,Negative,1
+7303,243,General / Non-specific,Food,Positive,1
+7318,243,Cleanliness / Ambiance,Service,Negative,1
+7296,243,Food Quality,Food,Positive,1
+7310,243,Staff Conduct,Service,Negative,1
+7319,243,Price / Value,Price,Negative,1
+7299,243,Cleanliness / Ambiance,Service,Negative,1
+7316,243,General / Non-specific,Food,Positive,1
+7297,243,General / Non-specific,Food,Positive,1
+7315,243,Food Quality,Food,Positive,1
+7312,243,Cleanliness / Ambiance,Service,Negative,1
+7300,243,General / Non-specific,Service,Positive,1
+7306,243,Food Quality,Food,Negative,1
+7298,243,Staff Conduct,Service,Negative,1
+7292,243,Food Quality,Food,Negative,1
+7302,243,General / Non-specific,Food,Positive,1
+7301,243,General / Non-specific,Food,Positive,1
+7308,243,Cleanliness / Ambiance,Service,Negative,1
+7317,243,Food Quality,Food,Negative,1
+7331,244,Food Quality,Food,Negative,1
+7349,244,Price / Value,Price,Negative,1
+7345,244,Cleanliness / Ambiance,Service,Negative,1
+7327,244,Price / Value,Price,Negative,1
+7341,244,Food Quality,Food,Negative,1
+7321,244,Food Quality,Food,Positive,1
+7339,244,Food Quality,Food,Positive,1
+7335,244,Food Quality,Food,Positive,1
+7332,244,General / Non-specific,Service,Negative,1
+7348,244,General / Non-specific,Food,Positive,1
+7324,244,General / Non-specific,Food,Positive,1
+7343,244,Staff Conduct,Service,Positive,1
+7346,244,Cleanliness / Ambiance,Service,Positive,1
+7342,244,Food Quality,Food,Positive,1
+7347,244,Delivery / Ordering Channel,Service,Negative,1
+7320,244,General / Non-specific,Food,Positive,1
+7344,244,Food Quality,Food,Negative,1
+7322,244,Food Quality,Food,Negative,1
+7326,244,Food Quality,Food,Positive,1
+7333,244,General / Non-specific,Food,Positive,1
+7338,244,Food Quality,Food,Positive,1
+7323,244,General / Non-specific,Food,Positive,1
+7325,244,Staff Conduct,Service,Negative,1
+7328,244,Food Quality,Food,Positive,1
+7337,244,Staff Conduct,Service,Positive,1
+7340,244,Food Quality,Food,Negative,1
+7334,244,General / Non-specific,Food,Positive,1
+7329,244,Cleanliness / Ambiance,Service,Positive,1
+7330,244,Food Quality,Food,Negative,1
+7336,244,Food Quality,Food,Positive,1
+7353,245,Food Quality,Food,Negative,1
+7366,245,Price / Value,Price,Negative,1
+7369,245,Cleanliness / Ambiance,Service,Positive,1
+7368,245,Policy / Restrictions,Service,Negative,1
+7377,245,Staff Conduct,Service,Negative,1
+7355,245,General / Non-specific,Food,Positive,1
+7362,245,General / Non-specific,Service,Positive,1
+7350,245,Food Quality,Food,Positive,1
+7360,245,Food Quality,Food,Negative,1
+7372,245,Staff Conduct,Service,Negative,1
+7375,245,Staff Conduct,Service,Negative,1
+7359,245,Staff Conduct,Service,Positive,1
+7378,245,General / Non-specific,Food,Negative,1
+7373,245,Food Quality,Food,Negative,1
+7365,245,Food Quality,Food,Negative,1
+7358,245,Staff Conduct,Service,Negative,1
+7361,245,Food Quality,Food,Positive,1
+7363,245,Policy / Restrictions,Service,Negative,1
+7356,245,Policy / Restrictions,Service,Negative,1
+7357,245,General / Non-specific,Food,Positive,1
+7376,245,Food Quality,Food,Positive,1
+7364,245,Price / Value,Price,Positive,1
+7370,245,General / Non-specific,Food,Positive,1
+7354,245,Policy / Restrictions,Service,Negative,1
+7351,245,Food Quality,Food,Negative,1
+7379,245,General / Non-specific,Food,Positive,1
+7352,245,General / Non-specific,Food,Positive,1
+7367,245,General / Non-specific,Food,Positive,1
+7371,245,Cleanliness / Ambiance,Service,Negative,1
+7374,245,Staff Conduct,Service,Negative,1
+7569,252,Food Quality,Food,Negative,1
+7589,252,Food Quality,Food,Negative,1
+7562,252,Food Quality,Food,Negative,1
+7560,252,General / Non-specific,Unclassified,Positive,1
+7587,252,Staff Conduct,Service,Positive,1
+7584,252,Cleanliness / Ambiance,Service,Positive,1
+7571,252,Food Quality,Food,Positive,1
+7579,252,Food Quality,Food,Positive,1
+7578,252,General / Non-specific,Unclassified,Positive,1
+7573,252,General / Non-specific,Unclassified,Positive,1
+7588,252,Price / Value,Price,Positive,1
+7586,252,General / Non-specific,Unclassified,Positive,1
+7568,252,Cleanliness / Ambiance,Service,Negative,1
+7567,252,General / Non-specific,Unclassified,Positive,1
+7585,252,Food Quality,Food,Positive,1
+7581,252,Food Quality,Food,Negative,1
+7572,252,Order Accuracy,Service,Negative,1
+7561,252,Food Quality,Food,Negative,1
+7570,252,General / Non-specific,Unclassified,Negative,1
+7564,252,General / Non-specific,Unclassified,Positive,1
+7565,252,Price / Value,Price,Positive,1
+7577,252,Staff Conduct,Service,Negative,1
+7563,252,Food Quality,Food,Negative,1
+7576,252,Food Quality,Food,Positive,1
+7583,252,General / Non-specific,Unclassified,Positive,1
+7574,252,Food Quality,Food,Negative,1
+7582,252,Price / Value,Price,Negative,1
+7566,252,Price / Value,Price,Negative,1
+7580,252,Staff Conduct,Service,Negative,1
+7575,252,General / Non-specific,Unclassified,Positive,1
+7722,257,Food Quantity,Food,Negative,1
+7710,257,Food Quality,Food,Negative,1
+7731,257,Food Quantity,Food,Negative,1
+7739,257,Cleanliness / Ambiance,Service,Negative,1
+7736,257,Food Quality,Food,Negative,1
+7715,257,Policy / Restrictions,Service,Negative,1
+7730,257,Price / Value,Price,Negative,1
+7726,257,Cleanliness / Ambiance,Service,Negative,1
+7716,257,Cleanliness / Ambiance,Service,Negative,1
+7729,257,Food Quality,Food,Negative,1
+7720,257,Cleanliness / Ambiance,Service,Negative,1
+7735,257,Food Quality,Food,Negative,1
+7733,257,Policy / Restrictions,Service,Negative,1
+7713,257,Staff Conduct,Service,Negative,1
+7721,257,Food Quality,Food,Negative,1
+7732,257,Food Quality,Food,Negative,1
+7711,257,Cleanliness / Ambiance,Service,Negative,1
+7724,257,Food Quality,Food,Negative,1
+7714,257,Cleanliness / Ambiance,Service,Negative,1
+7725,257,General / Non-specific,Unclassified,Negative,1
+7727,257,Cleanliness / Ambiance,Service,Negative,1
+7723,257,Cleanliness / Ambiance,Service,Negative,1
+7712,257,Food Quality,Food,Negative,1
+7738,257,Food Quality,Food,Negative,1
+7734,257,General / Non-specific,Unclassified,Negative,1
+7728,257,General / Non-specific,Unclassified,Positive,1
+7718,257,Food Quality,Food,Negative,1
+7737,257,Food Quality,Food,Positive,1
+7717,257,Staff Conduct,Service,Negative,1
+7719,257,Food Quality,Food,Negative,1
+7843,261,Order Accuracy,Service,Negative,1
+7837,261,Staff Conduct,Service,Negative,1
+7859,261,Wait Time / Speed,Service,Negative,1
+7845,261,Food Quantity,Food,Negative,1
+7846,261,Staff Conduct,Service,Negative,1
+7849,261,General / Non-specific,Unclassified,Negative,1
+7858,261,Food Quantity,Food,Negative,1
+7839,261,Food Quality,Food,Negative,1
+7857,261,Cleanliness / Ambiance,Service,Negative,1
+7838,261,Food Quality,Food,Positive,1
+7832,261,Food Quantity,Food,Negative,1
+7840,261,Food Quality,Food,Negative,1
+7835,261,General / Non-specific,Unclassified,Negative,1
+7851,261,Staff Conduct,Service,Negative,1
+7830,261,Policy / Restrictions,Service,Negative,1
+7854,261,Staff Conduct,Service,Negative,1
+7831,261,Food Quality,Food,Negative,1
+7834,261,Policy / Restrictions,Service,Negative,1
+7852,261,Wait Time / Speed,Service,Negative,1
+7850,261,Cleanliness / Ambiance,Service,Negative,1
+7841,261,Cleanliness / Ambiance,Service,Negative,1
+7844,261,Order Accuracy,Service,Negative,1
+7836,261,Food Quality,Food,Negative,1
+7855,261,Food Quality,Food,Negative,1
+7848,261,Staff Conduct,Service,Negative,1
+7842,261,Food Quality,Food,Negative,1
+7856,261,Food Quantity,Food,Negative,1
+7847,261,General / Non-specific,Unclassified,Negative,1
+7853,261,Policy / Restrictions,Service,Negative,1
+7833,261,Wait Time / Speed,Service,Negative,1
+7921,264,Price / Value,Price,Negative,1
+7935,264,Food Quality,Food,Negative,1
+7924,264,Food Quality,Food,Negative,1
+7946,264,Food Quality,Food,Negative,1
+7936,264,General / Non-specific,Unclassified,Negative,1
+7922,264,Food Quality,Food,Negative,1
+7930,264,Food Quality,Food,Negative,1
+7926,264,Order Accuracy,Service,Negative,1
+7934,264,Food Quantity,Food,Negative,1
+7940,264,Staff Conduct,Service,Negative,1
+7932,264,Food Quality,Food,Negative,1
+7927,264,Food Quality,Food,Negative,1
+7948,264,Policy / Restrictions,Service,Negative,1
+7923,264,Food Quantity,Food,Negative,1
+7920,264,Food Quantity,Food,Negative,1
+7945,264,Price / Value,Price,Negative,1
+7943,264,Food Quality,Food,Negative,1
+7944,264,Food Quantity,Food,Negative,1
+7949,264,Policy / Restrictions,Service,Negative,1
+7931,264,Food Quality,Food,Negative,1
+7925,264,Staff Conduct,Service,Negative,1
+7939,264,Food Quality,Food,Negative,1
+7929,264,Food Quality,Food,Positive,1
+7947,264,Food Quantity,Food,Negative,1
+7937,264,Cleanliness / Ambiance,Service,Negative,1
+7942,264,Food Quality,Food,Positive,1
+7941,264,Food Quality,Food,Negative,1
+7928,264,Food Quality,Food,Negative,1
+7933,264,Food Quality,Food,Negative,1
+7938,264,Food Quality,Food,Negative,1
+8002,266,Cleanliness / Ambiance,Service,Negative,1
+8008,266,Food Quantity,Food,Negative,1
+7997,266,Food Quality,Food,Negative,1
+7998,266,Cleanliness / Ambiance,Service,Negative,1
+8000,266,Food Quality,Food,Negative,1
+7983,266,Cleanliness / Ambiance,Service,Negative,1
+7991,266,Cleanliness / Ambiance,Service,Negative,1
+8004,266,Food Quality,Food,Negative,1
+7982,266,Food Quality,Food,Negative,1
+7986,266,Food Quality,Food,Negative,1
+8005,266,Food Quantity,Food,Negative,1
+7990,266,Food Quality,Food,Negative,1
+8003,266,Food Quantity,Food,Negative,1
+7985,266,Food Quality,Food,Negative,1
+7994,266,Food Quantity,Food,Negative,1
+7995,266,Food Quality,Food,Negative,1
+8006,266,Food Quality,Food,Negative,1
+8007,266,Food Quantity,Food,Negative,1
+7981,266,Food Quality,Food,Negative,1
+8009,266,General / Non-specific,Food,Positive,1
+7999,266,Food Quality,Food,Negative,1
+7988,266,Food Quantity,Food,Negative,1
+7987,266,General / Non-specific,Unclassified,Negative,1
+7993,266,Food Quality,Food,Negative,1
+7980,266,Food Quality,Food,Negative,1
+7996,266,Cleanliness / Ambiance,Service,Negative,1
+8001,266,Cleanliness / Ambiance,Service,Negative,1
+7984,266,Food Quality,Food,Negative,1
+7989,266,Cleanliness / Ambiance,Service,Negative,1
+7992,266,Policy / Restrictions,Service,Negative,1
+8382,279,Food Quality,Food,Negative,1
+8380,279,Staff Conduct,Service,Negative,1
+8393,279,Cleanliness / Ambiance,Service,Negative,1
+8372,279,Order Accuracy,Service,Negative,1
+8385,279,Food Quality,Food,Negative,1
+8394,279,Price / Value,Price,Negative,1
+8397,279,Staff Conduct,Service,Negative,1
+8392,279,Staff Conduct,Service,Negative,1
+8379,279,Food Quality,Food,Negative,1
+8370,279,Cleanliness / Ambiance,Service,Negative,1
+8373,279,Policy / Restrictions,Service,Negative,1
+8395,279,Food Quality,Food,Negative,1
+8381,279,Cleanliness / Ambiance,Service,Negative,1
+8376,279,Staff Conduct,Service,Negative,1
+8398,279,Food Quality,Food,Negative,1
+8386,279,Food Quantity,Food,Negative,1
+8396,279,Food Quality,Food,Negative,1
+8374,279,Wait Time / Speed,Service,Negative,1
+8377,279,Wait Time / Speed,Service,Negative,1
+8388,279,Staff Conduct,Service,Negative,1
+8371,279,Food Quality,Food,Negative,1
+8391,279,Staff Conduct,Service,Positive,1
+8399,279,Food Quality,Food,Negative,1
+8389,279,Policy / Restrictions,Service,Negative,1
+8383,279,Wait Time / Speed,Service,Negative,1
+8390,279,Staff Conduct,Service,Negative,1
+8384,279,Order Accuracy,Service,Negative,1
+8387,279,Food Quantity,Food,Negative,1
+8375,279,Staff Conduct,Service,Negative,1
+8378,279,Food Quality,Food,Negative,1
+8557,285,Cleanliness / Ambiance,Service,Negative,1
+8558,285,General / Non-specific,Unclassified,Negative,1
+8571,285,Staff Conduct,Service,Negative,1
+8573,285,Food Quality,Food,Negative,1
+8552,285,Cleanliness / Ambiance,Service,Negative,1
+8554,285,Cleanliness / Ambiance,Service,Negative,1
+8578,285,Order Accuracy,Service,Negative,1
+8553,285,Wait Time / Speed,Service,Negative,1
+8567,285,Food Quality,Food,Negative,1
+8565,285,Price / Value,Price,Negative,1
+8563,285,General / Non-specific,Unclassified,Negative,1
+8555,285,Staff Conduct,Service,Negative,1
+8577,285,Cleanliness / Ambiance,Service,Negative,1
+8562,285,Food Quality,Food,Negative,1
+8579,285,Food Quality,Food,Negative,1
+8551,285,Delivery / Ordering Channel,Service,Negative,1
+8570,285,General / Non-specific,Unclassified,Negative,1
+8568,285,Cleanliness / Ambiance,Service,Negative,1
+8575,285,Food Quality,Food,Negative,1
+8564,285,Food Quantity,Food,Negative,1
+8550,285,Food Quality,Food,Positive,1
+8561,285,Policy / Restrictions,Service,Negative,1
+8566,285,Staff Conduct,Service,Negative,1
+8556,285,Cleanliness / Ambiance,Service,Negative,1
+8559,285,General / Non-specific,Unclassified,Negative,1
+8569,285,Food Quality,Food,Negative,1
+8576,285,Food Quality,Food,Negative,1
+8572,285,Policy / Restrictions,Service,Negative,1
+8560,285,Food Quality,Food,Positive,1
+8574,285,Food Quality,Food,Negative,1
+8670,289,General / Non-specific,Unclassified,Negative,1

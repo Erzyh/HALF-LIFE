@@ -1,0 +1,208 @@
+{
+ "n_deposit": 8671,
+ "deposit vs claude-sonnet-4-6 | Theme": {
+  "n": 8671,
+  "changed_pct": 17.94,
+  "ci95": [
+   16.78,
+   19.12
+  ],
+  "kappa": 0.777
+ },
+ "deposit vs claude-sonnet-4-6 | Aspect": {
+  "n": 8671,
+  "changed_pct": 16.48,
+  "ci95": [
+   15.36,
+   17.76
+  ],
+  "kappa": 0.746
+ },
+ "deposit vs claude-sonnet-4-6 | Sentiment": {
+  "n": 8671,
+  "changed_pct": 2.47,
+  "ci95": [
+   2.08,
+   2.87
+  ],
+  "kappa": 0.951
+ },
+ "deposit vs claude-sonnet-5-6 | Theme": {
+  "n": 8671,
+  "changed_pct": 26.61,
+  "ci95": [
+   25.32,
+   27.87
+  ],
+  "kappa": 0.664
+ },
+ "deposit vs claude-sonnet-5-6 | Aspect": {
+  "n": 8671,
+  "changed_pct": 19.37,
+  "ci95": [
+   18.3,
+   20.47
+  ],
+  "kappa": 0.698
+ },
+ "deposit vs claude-sonnet-5-6 | Sentiment": {
+  "n": 8671,
+  "changed_pct": 5.09,
+  "ci95": [
+   4.55,
+   5.62
+  ],
+  "kappa": 0.898
+ },
+ "claude-sonnet-4-6 vs claude-sonnet-5-6 | Theme": {
+  "n": 8671,
+  "changed_pct": 24.76,
+  "ci95": [
+   23.54,
+   26.03
+  ],
+  "kappa": 0.687
+ },
+ "claude-sonnet-4-6 vs claude-sonnet-5-6 | Aspect": {
+  "n": 8671,
+  "changed_pct": 17.73,
+  "ci95": [
+   16.68,
+   18.86
+  ],
+  "kappa": 0.723
+ },
+ "claude-sonnet-4-6 vs claude-sonnet-5-6 | Sentiment": {
+  "n": 8671,
+  "changed_pct": 4.74,
+  "ci95": [
+   4.2,
+   5.26
+  ],
+  "kappa": 0.905
+ },
+ "positive share | Food": {
+  "deposit": [
+   63.2,
+   3617
+  ],
+  "claude-sonnet-4-6": [
+   63.5,
+   3759
+  ],
+  "claude-sonnet-5-6": [
+   67.3,
+   3896
+  ]
+ },
+ "positive share | Service": {
+  "deposit": [
+   36.3,
+   3461
+  ],
+  "claude-sonnet-4-6": [
+   34.2,
+   3321
+  ],
+  "claude-sonnet-5-6": [
+   40.6,
+   3393
+  ]
+ },
+ "positive share | Price": {
+  "deposit": [
+   23.6,
+   922
+  ],
+  "claude-sonnet-4-6": [
+   20.5,
+   862
+  ],
+  "claude-sonnet-5-6": [
+   23.8,
+   772
+  ]
+ },
+ "negative service themes": {
+  "deposit": {
+   "Staff Conduct": 30.0,
+   "Cleanliness / Ambiance": 28.4,
+   "Wait Time / Speed": 18.9,
+   "Policy / Restrictions": 9.1,
+   "Order Accuracy": 6.5,
+   "General / Non-specific": 3.9,
+   "Delivery / Ordering Channel": 3.3,
+   "_n": 2203
+  },
+  "claude-sonnet-4-6": {
+   "Cleanliness / Ambiance": 29.6,
+   "Staff Conduct": 29.3,
+   "Wait Time / Speed": 18.6,
+   "Policy / Restrictions": 9.2,
+   "Order Accuracy": 7.1,
+   "Delivery / Ordering Channel": 3.3,
+   "General / Non-specific": 2.8,
+   "_n": 2184
+  },
+  "claude-sonnet-5-6": {
+   "Cleanliness / Ambiance": 32.1,
+   "Staff Conduct": 28.3,
+   "Wait Time / Speed": 20.2,
+   "Policy / Restrictions": 7.5,
+   "Order Accuracy": 4.2,
+   "Delivery / Ordering Channel": 3.9,
+   "General / Non-specific": 3.9,
+   "_n": 2015
+  }
+ },
+ "theme share | Cleanliness / Ambiance": {
+  "deposit": 11.5,
+  "claude-sonnet-4-6": 11.1,
+  "claude-sonnet-5-6": 14.5
+ },
+ "theme share | Delivery / Ordering Channel": {
+  "deposit": 0.9,
+  "claude-sonnet-4-6": 0.9,
+  "claude-sonnet-5-6": 0.9
+ },
+ "theme share | Food Quality": {
+  "deposit": 34.3,
+  "claude-sonnet-4-6": 34.5,
+  "claude-sonnet-5-6": 41.7
+ },
+ "theme share | Food Quantity": {
+  "deposit": 3.2,
+  "claude-sonnet-4-6": 3.3,
+  "claude-sonnet-5-6": 3.0
+ },
+ "theme share | General / Non-specific": {
+  "deposit": 16.7,
+  "claude-sonnet-4-6": 17.5,
+  "claude-sonnet-5-6": 9.2
+ },
+ "theme share | Order Accuracy": {
+  "deposit": 1.7,
+  "claude-sonnet-4-6": 1.8,
+  "claude-sonnet-5-6": 1.0
+ },
+ "theme share | Policy / Restrictions": {
+  "deposit": 2.4,
+  "claude-sonnet-4-6": 2.4,
+  "claude-sonnet-5-6": 1.7
+ },
+ "theme share | Price / Value": {
+  "deposit": 10.6,
+  "claude-sonnet-4-6": 9.9,
+  "claude-sonnet-5-6": 8.9
+ },
+ "theme share | Staff Conduct": {
+  "deposit": 13.8,
+  "claude-sonnet-4-6": 13.7,
+  "claude-sonnet-5-6": 14.0
+ },
+ "theme share | Wait Time / Speed": {
+  "deposit": 5.1,
+  "claude-sonnet-4-6": 4.9,
+  "claude-sonnet-5-6": 5.1
+ }
+}
