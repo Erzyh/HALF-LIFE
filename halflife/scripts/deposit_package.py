@@ -269,7 +269,10 @@ def main():
         "Exception: benchmark items copied into items.jsonl and into request bodies keep the licence of their source dataset,\n"
         "recorded per paper in LICENCE_DECISIONS.csv and per file in MANIFEST.csv. Where that licence is non-commercial\n"
         "(CC BY-NC and similar) the text is included under that licence for research use; where it is unknown or restricted the\n"
-        "text was replaced by SHA-256 hashes before deposit (column 'redaction').\n", encoding="utf-8")
+        "text was replaced by SHA-256 hashes before deposit (column 'redaction'). The same holds for the two third-party deposits\n"
+        "re-coded in the instrument-use case studies (Zenodo 10.5281/zenodo.22061933 and 10.5281/zenodo.23744764, both CC BY 4.0\n"
+        "as records): their review and pull-request texts come from platforms with their own terms and are deposited as hashes;\n"
+        "the texts are available from those records.\n", encoding="utf-8")
     (DEP / "LICENSE-code.txt").write_text(
         f"MIT License\n\nCopyright (c) {date.today().year} the HALF-LIFE authors\n\n"
         "Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation\n"
@@ -284,11 +287,13 @@ def main():
     n_papers = len({r["wid"] for r in rows if r["wid"].startswith("W")})
     total_raw = sum(s[3] for s in summary)
     total_zip = sum(s[4] for s in summary) + code_zip.stat().st_size + harvest_zip.stat().st_size
-    desc = (f"<p>Request-response archives, code and data behind the manuscript <em>The half-life of science that depends on commercial "
-            f"language models</em>. The archives hold every API call of the pre-retirement re-executions of {n_papers} papers, the four "
-            f"successor conditions and the same-snapshot control ({n_archive:,} files, {total_raw / 1e9:.2f} GB uncompressed), each with "
+    desc = (f"<p>Request-response archives, code and data behind the manuscript <em>Executable half-life and successor stability of research using "
+            f"commercial language models</em>. The archives hold every API call of the pre-retirement re-executions of {n_papers} papers, the four "
+            f"successor conditions, the same-snapshot control and the two instrument-use case studies ({n_archive:,} files, "
+            f"{total_raw / 1e9:.2f} GB uncompressed), each with "
             f"its SHA-256 recorded at call time, the served model and the system fingerprint. Items whose source licence is unknown or "
-            f"restricted are deposited as hashes (see MANIFEST.csv and LICENCE_DECISIONS.csv). Code and data tables are the public release "
+            f"restricted, and the texts of the two third-party deposits re-coded in the instrument-use case studies, are deposited as "
+            f"hashes (see MANIFEST.csv and LICENCE_DECISIONS.csv). Code and data tables are the public release "
             f"tree at {tag} (revision {rev}), identical to the repository {REPO}; the raw OpenAlex harvests behind the census are in "
             f"HALF-LIFE_raw_harvests.zip.</p>")
     meta = {"metadata": {
@@ -305,7 +310,7 @@ def main():
     json.dump(meta, open(DEP / "zenodo_metadata.json", "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 
     L = [f"# HALF-LIFE deposit bundle ({date.today().isoformat()}, revision {rev})", "",
-         "Archives, code and data behind *The half-life of science that depends on commercial language models*.", "",
+         "Archives, code and data behind *Executable half-life and successor stability of research using commercial language models*.", "",
          "## Contents", "", "| file | files inside | redacted | uncompressed | zip |", "|---|---|---|---|---|",
          f"| {code_zip.name} | public release tree at {tag} ({rev}), {len(code_files)} files, identical to {REPO} | 0 | | {code_zip.stat().st_size / 1e6:.0f} MB |",
          f"| {harvest_zip.name} | raw OpenAlex harvests behind the census: {', '.join(r['path'].split('/')[-1] for r in harvest_rows)} | 0 | {harvest_bytes / 1e6:.0f} MB | {harvest_zip.stat().st_size / 1e6:.0f} MB |"]
@@ -316,6 +321,9 @@ def main():
           "`runs/<Wid>/` Tier A (repository-based) runs; `runs/tierb/<Wid>/` prompt-level baselines; `runs/tierb/<Wid>v2/` prompt variants;",
           "`runs/tierb_p3/<arm>/<Wid>/` successor conditions (vendor = designated replacement, gpt41, open70b = Llama 3.3 70B via Together,",
           "gemini_flash = Gemini 3.8 Flash, drift_ctrl = same-snapshot control, <arm>_rep = seed-variance repeat of that condition on 20 papers with the same request bodies and two fresh calls per item, open70b_bf16 = the open-weight condition on a dedicated bfloat16 deployment of the same model for 12 papers). Per run: items.jsonl (the item list), requests.jsonl (request bodies),",
+          "`runs/instrument_use/<record>_<model>[_<control>]/` instrument-use case studies (Zenodo records 22061933, restaurant reviews, and",
+          "23744764, pull-request judge; controls r2 = repeat, reorder / shuffled / shuf11-13 = other groupings of the same reviews, single = one",
+          "review per call): calls.jsonl with request and reply text as hashes, and labels.csv (identifiers and labels).",
           "calls.jsonl (one record per API call: request, full response, served model, system fingerprint, latency, cost, SHA-256 of request and",
           "response), result.json / run_meta.json / budget.json / prepare.json (summaries). Configurations, claim cards, codebooks, data tables and",
           "analysis scripts are in the code archive.", "",

@@ -14,9 +14,9 @@
 <!-- at publication, add a paper badge (journal, DOI) as the first item of the row above -->
 
 This repository holds the census, the re-execution harness and configurations, the analysis scripts and the data
-tables behind the paper. It was built from the working repository at commit `e7cf6be` (2026-12-23); the
-request-response archives of the re-executions (3,307 files, 3.2 GB uncompressed) are in the Zenodo record, not here; the
-1,532 calls of the instrument-use case studies are archived separately and are not part of the record at this version.
+tables behind the paper. It was built from the working repository at commit `5c7bd17` (2026-12-23); the
+request-response archives of the re-executions and of the instrument-use case studies (3,329 files, 3.2 GB uncompressed)
+are in the Zenodo record, not here.
 
 ## Summary
 
@@ -138,8 +138,9 @@ The census, the identifier list with retirement dates, the re-execution configur
 summaries, the outputs of the instrument-use case studies, the loss typology and the effort table are in this repository. The request-response archives are deposited
 with their SHA-256 hashes on Zenodo (DOI [10.5281/zenodo.22995877](https://doi.org/10.5281/zenodo.22995877)). For one
 benchmark whose terms forbid publishing item text, hashes and item identifiers are deposited instead; for the 60 of the 119
-archived papers whose item sources carry an unknown or restrictive licence, the deposit replaces the text of requests,
-replies and items by SHA-256 hashes and lengths and keeps every other field of every call (per-paper decisions in
+archived papers whose item sources carry an unknown or restrictive licence, and for the two third-party deposits re-coded in
+the instrument-use case studies (review text collected from Google Maps, pull-request text from GitHub), the deposit replaces
+the text of requests, replies and items by SHA-256 hashes and lengths and keeps every other field of every call (decisions in
 `halflife/data/deposit_licence_decisions.csv` and the deposit's `LICENCE_DECISIONS.csv`).
 
 ## Changes since v1.0.5
@@ -156,6 +157,9 @@ replies and items by SHA-256 hashes and lengths and keeps every other field of e
 - Figures carry no explanatory sentences inside the image; the flow diagram has a track for the instrument-use
   deposits; the protocol figure names batching in item P3.
 - The Extended Data figures of the first version are Supplementary Figs S1 to S6; the title of the paper changed.
+- v1.1.1: the call archives of the instrument-use case studies (1,532 calls in 11 runs, texts as hashes) are part of the
+  Zenodo record and are listed in `halflife/data/deposit_manifest.csv`; the DataCite records of the deposit screen carry a
+  marker where a depositor's description held a key-shaped string.
 
 ## Terms of service and ethics
 

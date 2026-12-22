@@ -2,7 +2,8 @@
 count, plus a per-run note on what was redacted and under which data licence the items were used.
 
 Covers runs/<Wid>/ (Tier A), runs/tierb/<Wid>/ (Tier B baselines and their archived earlier versions), runs/tierb/<Wid>v2/
-(prompt variants) and runs/tierb_p3/<arm>/<Wid>/ (successor arms). Writes data/deposit_manifest.csv and prints a
+(prompt variants), runs/tierb_p3/<arm>/<Wid>/ (successor arms) and runs/instrument_use/<deposit>_<model>[_<control>]/
+(instrument-use case studies: calls.jsonl and labels.csv; the "paper" column holds zenodo-<record>). Writes data/deposit_manifest.csv and prints a
 summary; the licence column comes from the Tier B config (items.license) or the Tier A card (artifacts.data_license).
 Redactions are read from run_meta.json / result.json notes (question text redacted for MedXpertQA; TURTLEAI images not
 archived). No API calls; hashing a few GB takes a few minutes.
@@ -13,6 +14,13 @@ from pathlib import Path
 HALF = Path(__file__).resolve().parents[1]
 FILES = ("calls.jsonl", "requests.jsonl", "items.jsonl", "result.json", "run_meta.json", "budget.json", "prepare.json",
          "environment_check.json", "executions.jsonl")
+# Instrument-use case studies: the texts come from third-party deposits. Both records are tagged CC BY 4.0 on Zenodo, but the
+# texts inside them were collected from platforms with their own terms, so the class follows the text, not the record.
+INSTRUMENT_FILES = ("calls.jsonl", "labels.csv")
+INSTRUMENT_LICENCE = {
+    "22061933": "record CC BY 4.0 (Zenodo 10.5281/zenodo.22061933); review text collected from Google Maps and subject to that platform's terms (restricted)",
+    "23744764": "record CC BY 4.0 (Zenodo 10.5281/zenodo.23744764); pull-request text fetched from GitHub, licence of that text unknown",
+}
 
 
 def sha_and_lines(p):
@@ -24,6 +32,8 @@ def sha_and_lines(p):
 
 
 def licence_for(wid, kind):
+    if kind == "instrument_use":
+        return INSTRUMENT_LICENCE.get(wid.split("-")[-1], "unknown")
     if kind.startswith("tierb"):
         p = HALF / "harness" / "tierb" / "configs" / f"{wid}.json"
         if p.exists():
@@ -68,6 +78,11 @@ def runs():
     cj = HALF / "runs" / "triage_crossjudge"            # cross-judgement of the triage verdicts (scripts/triage_crossjudge.py, 4 October 2026)
     if cj.is_dir():
         yield "triage_crossjudge", "triage", cj
+    iu = HALF / "runs" / "instrument_use"              # instrument-use case studies (scripts/instrument_restaurant.py, instrument_privacypr.py, December 2026)
+    if iu.is_dir():
+        for d in sorted(iu.iterdir()):
+            if d.is_dir() and re.match(r"\d+_", d.name):
+                yield "instrument_use", "zenodo-" + d.name.split("_")[0], d
     p3 = HALF / "runs" / "tierb_p3"
     if p3.is_dir():
         for arm in sorted(p3.iterdir()):
@@ -83,7 +98,7 @@ def main():
     for kind, wid, d in runs():
         red = redaction_for(d if d.name not in ("judge",) else d.parent)
         lic = licence_for(wid, kind)
-        for name in FILES:
+        for name in (INSTRUMENT_FILES if kind == "instrument_use" else FILES):
             p = d / name
             if not p.exists():
                 continue
